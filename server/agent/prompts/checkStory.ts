@@ -5,7 +5,7 @@ import {
   type SceneFromAi,
   type StoryFromAi,
 } from "../../../src/agent/run/3-script.js";
-import { callStructured, type StructuredResult } from "../llm.js";
+import { callStructured, type StructuredResult } from "../ai/llm.js";
 
 // Step 3, after the script is written: read it back the way a viewer hears it
 // – once, voice first, with no idea of what the creator meant – and say where
