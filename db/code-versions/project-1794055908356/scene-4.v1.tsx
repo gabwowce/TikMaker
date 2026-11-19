@@ -8,10 +8,10 @@ export const description =
   "A weekly planner flips through identical weeks, each with the same 'plan content' block on Monday; the flipping stops and that block gets circled in orange";
 
 export const schema = z.object({
-  step: field.number("Step number", 1, { min: 1, max: 9 }),
-  flips: field.number("Weeks flipped", 6, { min: 2, max: 10 }),
-  flipOn: field.word("Flipping starts on", "repetitive"),
-  circleOn: field.word("Circle drawn on", "planning"),
+  step: z.number().default(1),
+  flips: z.number().default(6),
+  flipOn: z.string().default("repetitive"),
+  circleOn: z.string().default("planning"),
 });
 type Params = z.infer<typeof schema>;
 

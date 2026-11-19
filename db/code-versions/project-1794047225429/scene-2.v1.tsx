@@ -26,10 +26,10 @@ export const description =
   "The pipe straightens into a six-step rail; in the agent panel one sentence types itself into the idea box, the big Start button is pressed and the sentence flies up as a token to tick step 1";
 
 export const schema = z.object({
-  button: field.text("Button", "Start"),
-  typeOn: field.word("Typing starts on", "type"),
-  typedBy: field.word("Typing ends on", "box"),
-  pressOn: field.word("Button pressed on", "Start"),
+  button: z.string().default("Start"),
+  typeOn: z.string().default("type"),
+  typedBy: z.string().default("box"),
+  pressOn: z.string().default("Start"),
 });
 type Params = z.infer<typeof schema>;
 

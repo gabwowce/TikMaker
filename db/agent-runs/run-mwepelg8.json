@@ -1,0 +1,1387 @@
+{
+  "id": "run-mwepelg8",
+  "projectId": "project-1794557815107",
+  "createdAt": 1794557842712,
+  "status": "done",
+  "statusAt": 1794562690811,
+  "input": {
+    "idea": "The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.",
+    "workspaceId": "dev",
+    "targetSeconds": 30,
+    "motionOnly": true,
+    "withFace": false,
+    "generateVoice": true,
+    "visualStyle": "depth"
+  },
+  "value": {
+    "verdict": "weak",
+    "wow": "A sourced jump in Indeed postings for \"forward-deployed engineer\", from 643 to about 5,330 (+729%), is a number that can stop a scroll.",
+    "takeaway": "",
+    "firstStep": "Pick one boring task a friend or local shop does by hand, time it, automate it with an AI tool, then time it again.",
+    "reason": "The number gets attention, but the rest is a \"what is X\" explainer that one prompt could give. Nothing is shown working on screen, and \"automate a boring task\" stays vague without a real example.",
+    "betterAngle": "Keep the 729% hook, then do the job in miniature on camera: one real manual task at a shop, the tool and prompt you used, and the minutes saved before vs after."
+  },
+  "template": {
+    "videoTemplateId": "explained-in-time",
+    "score": 4,
+    "reason": "The idea explains one new job in plain words, with one sourced number, then gives one first step. The \"explained quickly\" format fits a faceless 30 s video without needing screen recordings or a finished result.",
+    "needsFacts": false,
+    "pickedBy": "agent"
+  },
+  "hooks": [
+    {
+      "text": "This AI job grew 729% in one year. Almost nobody knows it.",
+      "firstFrame": "A number block counts up from 643 to 5,330 and a +729% badge pops in, with the source \"Indeed via Business Insider\" shown on screen",
+      "angle": "surprise",
+      "formulaId": null,
+      "score": 4
+    },
+    {
+      "text": "Companies bought AI tools. Now they're hiring people to make them work.",
+      "firstFrame": "A shop object with a ChatGPT logo dropped on it sits still beside a stack of paper documents, then a user avatar slides in and the paper turns into a check badge",
+      "angle": "problem",
+      "formulaId": null,
+      "score": 3
+    },
+    {
+      "text": "Forward-deployed engineer: explained in 60 seconds, plus your first step this week.",
+      "firstFrame": "A badge reading \"Forward-Deployed Engineer\" flips over to show two-users and code icons joined by a puzzle piece, with a 60-second progress bar starting to fill",
+      "angle": "curiosity",
+      "formulaId": "how-topic-really-works-in-time",
+      "score": 3
+    }
+  ],
+  "hooksFor": "explained-in-time",
+  "hook": {
+    "text": "This AI job grew 729% in one year. Almost nobody knows it.",
+    "firstFrame": "A number block counts up from 643 to 5,330 and a +729% badge pops in, with the source \"Indeed via Business Insider\" shown on screen",
+    "formulaId": null,
+    "pickedBy": "agent"
+  },
+  "script": {
+    "scenes": [
+      {
+        "role": "hook",
+        "voiceover": "This AI job grew 729% in one year. Almost nobody knows it.",
+        "onScreen": "+729% in one year\n643 → 5,330 postings\nIndeed via Business Insider",
+        "visual": "A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath",
+        "needsRecording": false
+      },
+      {
+        "role": "setup",
+        "voiceover": "It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.",
+        "onScreen": "Forward-deployed engineer",
+        "visual": "A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box drops into an office building and sits there, unplugged",
+        "needsRecording": false
+      },
+      {
+        "role": "mechanism",
+        "voiceover": "They sit with the customer, find the slow manual work, and make AI do it.",
+        "onScreen": "Sit with customer → find slow work → AI does it",
+        "visual": "A figure sits down beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the paperwork pile clears itself",
+        "needsRecording": false
+      },
+      {
+        "role": "item",
+        "voiceover": "Part coder, part people person. Perfect if you like solving real problems with people.",
+        "onScreen": "Part coder + part people person",
+        "visual": "A split figure: one half types code on a laptop, the other half shakes hands with a shop owner, then the two halves snap together into one person",
+        "needsRecording": false
+      },
+      {
+        "role": "example",
+        "voiceover": "To start this week, pick one boring task a friend or local shop does by hand. Time it.",
+        "onScreen": "This week: 1 boring task\n⏱ time it",
+        "visual": "A bakery owner writes orders into a notebook by hand at the counter while a stopwatch above her starts ticking",
+        "needsRecording": false
+      },
+      {
+        "role": "payoff",
+        "voiceover": "Automate it with an AI tool, then time it again. That's the job in miniature.",
+        "onScreen": "Automate → time again\n= the job in miniature",
+        "visual": "The notebook turns into a screen where an AI tool fills in the orders by itself. The stopwatch runs again and stops much sooner, then the whole scene shrinks into a tiny badge labelled 'Forward-deployed engineer'",
+        "needsRecording": false
+      }
+    ],
+    "skipped": [
+      {
+        "role": "mechanism",
+        "reason": "One scene on what the job does is enough for 30 s. A second one would repeat it."
+      },
+      {
+        "role": "cta",
+        "reason": "The CTA type is 'none' and the idea offers no resource, so the video ends on the first-step payoff."
+      }
+    ],
+    "problems": [],
+    "story": {
+      "summary": "A little-known AI job, forward-deployed engineer, grew 729% in a year; the video explains what it is, who it suits, and how to try it this week.",
+      "promise": "Learn which AI job grew 729% in one year and what it actually is.",
+      "kept": true,
+      "breaks": []
+    },
+    "approved": true
+  },
+  "voice": {
+    "scenes": [
+      {
+        "sfxId": "vo-run-mwepelg8-scene-1-mwepiufo",
+        "words": [
+          {
+            "text": "This",
+            "start": 0,
+            "end": 0.197
+          },
+          {
+            "text": "AI",
+            "start": 0.255,
+            "end": 0.453
+          },
+          {
+            "text": "job",
+            "start": 0.511,
+            "end": 0.708
+          },
+          {
+            "text": "grew",
+            "start": 0.755,
+            "end": 0.917
+          },
+          {
+            "text": "729%",
+            "start": 1.022,
+            "end": 2.171
+          },
+          {
+            "text": "in",
+            "start": 2.276,
+            "end": 2.357
+          },
+          {
+            "text": "one",
+            "start": 2.438,
+            "end": 2.577
+          },
+          {
+            "text": "year.",
+            "start": 2.612,
+            "end": 2.949
+          },
+          {
+            "text": "Almost",
+            "start": 3.228,
+            "end": 3.529
+          },
+          {
+            "text": "nobody",
+            "start": 3.576,
+            "end": 3.82
+          },
+          {
+            "text": "knows",
+            "start": 3.855,
+            "end": 4.029
+          },
+          {
+            "text": "it.",
+            "start": 4.075,
+            "end": 4.458
+          }
+        ]
+      },
+      {
+        "sfxId": "vo-run-mwepelg8-scene-2-mwepiv1a",
+        "words": [
+          {
+            "text": "It's",
+            "start": 0,
+            "end": 0.186
+          },
+          {
+            "text": "called",
+            "start": 0.221,
+            "end": 0.441
+          },
+          {
+            "text": "forward-deployed",
+            "start": 0.511,
+            "end": 1.3
+          },
+          {
+            "text": "engineer.",
+            "start": 1.37,
+            "end": 1.985
+          },
+          {
+            "text": "Companies",
+            "start": 2.264,
+            "end": 2.635
+          },
+          {
+            "text": "buy",
+            "start": 2.682,
+            "end": 2.833
+          },
+          {
+            "text": "AI",
+            "start": 2.902,
+            "end": 3.111
+          },
+          {
+            "text": "tools,",
+            "start": 3.17,
+            "end": 3.634
+          },
+          {
+            "text": "but",
+            "start": 3.738,
+            "end": 3.913
+          },
+          {
+            "text": "someone",
+            "start": 3.959,
+            "end": 4.238
+          },
+          {
+            "text": "has",
+            "start": 4.272,
+            "end": 4.389
+          },
+          {
+            "text": "to",
+            "start": 4.435,
+            "end": 4.481
+          },
+          {
+            "text": "make",
+            "start": 4.528,
+            "end": 4.667
+          },
+          {
+            "text": "them",
+            "start": 4.69,
+            "end": 4.807
+          },
+          {
+            "text": "work.",
+            "start": 4.841,
+            "end": 5.48
+          }
+        ]
+      },
+      {
+        "sfxId": "vo-run-mwepelg8-scene-3-mwepivki",
+        "words": [
+          {
+            "text": "They",
+            "start": 0,
+            "end": 0.163
+          },
+          {
+            "text": "sit",
+            "start": 0.221,
+            "end": 0.36
+          },
+          {
+            "text": "with",
+            "start": 0.383,
+            "end": 0.499
+          },
+          {
+            "text": "the",
+            "start": 0.522,
+            "end": 0.592
+          },
+          {
+            "text": "customer,",
+            "start": 0.627,
+            "end": 1.138
+          },
+          {
+            "text": "find",
+            "start": 1.324,
+            "end": 1.533
+          },
+          {
+            "text": "the",
+            "start": 1.567,
+            "end": 1.637
+          },
+          {
+            "text": "slow",
+            "start": 1.683,
+            "end": 1.904
+          },
+          {
+            "text": "manual",
+            "start": 1.962,
+            "end": 2.276
+          },
+          {
+            "text": "work,",
+            "start": 2.322,
+            "end": 2.67
+          },
+          {
+            "text": "and",
+            "start": 2.821,
+            "end": 3.065
+          },
+          {
+            "text": "make",
+            "start": 3.146,
+            "end": 3.32
+          },
+          {
+            "text": "AI",
+            "start": 3.367,
+            "end": 3.587
+          },
+          {
+            "text": "do",
+            "start": 3.657,
+            "end": 3.75
+          },
+          {
+            "text": "it.",
+            "start": 3.808,
+            "end": 4.272
+          }
+        ]
+      },
+      {
+        "sfxId": "vo-run-mwepelg8-scene-4-mwepiw45",
+        "words": [
+          {
+            "text": "Part",
+            "start": 0,
+            "end": 0.221
+          },
+          {
+            "text": "coder,",
+            "start": 0.267,
+            "end": 0.685
+          },
+          {
+            "text": "part",
+            "start": 0.836,
+            "end": 1.115
+          },
+          {
+            "text": "people",
+            "start": 1.556,
+            "end": 1.834
+          },
+          {
+            "text": "person.",
+            "start": 1.869,
+            "end": 2.31
+          },
+          {
+            "text": "Perfect",
+            "start": 2.752,
+            "end": 3.123
+          },
+          {
+            "text": "if",
+            "start": 3.158,
+            "end": 3.228
+          },
+          {
+            "text": "you",
+            "start": 3.262,
+            "end": 3.344
+          },
+          {
+            "text": "like",
+            "start": 3.39,
+            "end": 3.529
+          },
+          {
+            "text": "solving",
+            "start": 3.564,
+            "end": 3.866
+          },
+          {
+            "text": "real",
+            "start": 3.971,
+            "end": 4.145
+          },
+          {
+            "text": "problems",
+            "start": 4.191,
+            "end": 4.598
+          },
+          {
+            "text": "with",
+            "start": 4.632,
+            "end": 4.772
+          },
+          {
+            "text": "people.",
+            "start": 4.807,
+            "end": 5.526
+          }
+        ]
+      },
+      {
+        "sfxId": "vo-run-mwepelg8-scene-5-mwepiwrd",
+        "words": [
+          {
+            "text": "To",
+            "start": 0,
+            "end": 0.139
+          },
+          {
+            "text": "start",
+            "start": 0.174,
+            "end": 0.36
+          },
+          {
+            "text": "this",
+            "start": 0.395,
+            "end": 0.522
+          },
+          {
+            "text": "week,",
+            "start": 0.569,
+            "end": 0.871
+          },
+          {
+            "text": "pick",
+            "start": 0.998,
+            "end": 1.173
+          },
+          {
+            "text": "one",
+            "start": 1.277,
+            "end": 1.463
+          },
+          {
+            "text": "boring",
+            "start": 1.498,
+            "end": 1.741
+          },
+          {
+            "text": "task",
+            "start": 1.788,
+            "end": 2.101
+          },
+          {
+            "text": "a",
+            "start": 2.159,
+            "end": 2.194
+          },
+          {
+            "text": "friend",
+            "start": 2.299,
+            "end": 2.554
+          },
+          {
+            "text": "or",
+            "start": 2.659,
+            "end": 2.798
+          },
+          {
+            "text": "local",
+            "start": 2.868,
+            "end": 3.088
+          },
+          {
+            "text": "shop",
+            "start": 3.135,
+            "end": 3.344
+          },
+          {
+            "text": "does",
+            "start": 3.402,
+            "end": 3.657
+          },
+          {
+            "text": "by",
+            "start": 3.785,
+            "end": 3.947
+          },
+          {
+            "text": "hand.",
+            "start": 4.017,
+            "end": 4.412
+          },
+          {
+            "text": "Time",
+            "start": 4.69,
+            "end": 4.957
+          },
+          {
+            "text": "it.",
+            "start": 4.992,
+            "end": 5.48
+          }
+        ]
+      },
+      {
+        "sfxId": "vo-run-mwepelg8-scene-6-mwepix7q",
+        "words": [
+          {
+            "text": "Automate",
+            "start": 0,
+            "end": 0.43
+          },
+          {
+            "text": "it",
+            "start": 0.464,
+            "end": 0.534
+          },
+          {
+            "text": "with",
+            "start": 0.569,
+            "end": 0.697
+          },
+          {
+            "text": "an",
+            "start": 0.731,
+            "end": 0.789
+          },
+          {
+            "text": "AI",
+            "start": 0.848,
+            "end": 1.057
+          },
+          {
+            "text": "tool,",
+            "start": 1.103,
+            "end": 1.428
+          },
+          {
+            "text": "then",
+            "start": 1.533,
+            "end": 1.695
+          },
+          {
+            "text": "time",
+            "start": 1.73,
+            "end": 1.892
+          },
+          {
+            "text": "it",
+            "start": 1.916,
+            "end": 1.974
+          },
+          {
+            "text": "again.",
+            "start": 2.009,
+            "end": 2.357
+          },
+          {
+            "text": "That's",
+            "start": 2.543,
+            "end": 2.786
+          },
+          {
+            "text": "the",
+            "start": 2.821,
+            "end": 2.891
+          },
+          {
+            "text": "job",
+            "start": 2.926,
+            "end": 3.088
+          },
+          {
+            "text": "in",
+            "start": 3.123,
+            "end": 3.17
+          },
+          {
+            "text": "miniature.",
+            "start": 3.204,
+            "end": 3.855
+          }
+        ]
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "msg-mwepf3pk701g",
+      "at": 1794557866376,
+      "from": "agent",
+      "text": "2 things I need to know before I go on:",
+      "questions": [
+        {
+          "id": "checkValue-1",
+          "question": "Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show?",
+          "why": "A real before/after is what the viewer can't get from one prompt. It turns a career explainer into something they can copy.",
+          "answer": "Not yet – keep it a clear explainer built on the sourced number."
+        },
+        {
+          "id": "checkValue-2",
+          "question": "Should we switch to the betterAngle or keep your idea?",
+          "why": "The betterAngle keeps your stat and one thread but adds proof on screen, which is what this channel's videos need.",
+          "options": [
+            "Do the FDE job on camera",
+            "Keep my idea"
+          ],
+          "answer": "Keep my idea"
+        }
+      ],
+      "askedBy": "checkValue"
+    },
+    {
+      "id": "msg-mwepfz3kc7dr",
+      "at": 1794557907056,
+      "from": "agent",
+      "text": "What I assumed (the idea's value): The creator keeps the explainer format and has no real automated task to show yet. · The Business Insider and Indeed figures (April 2025 to April 2026) are the only number, with the source on screen. · The first step stays general (no specific tool or prompt) unless the creator adds one."
+    },
+    {
+      "id": "msg-mwepfz44zj7u",
+      "at": 1794557907076,
+      "from": "agent",
+      "text": "Value check – a weak idea: The number gets attention, but the rest is a \"what is X\" explainer that one prompt could give. Nothing is shown working on screen, and \"automate a boring task\" stays vague without a real example. A stronger angle: Keep the 729% hook, then do the job in miniature on camera: one real manual task at a shop, the tool and prompt you used, and the minutes saved before vs after."
+    },
+    {
+      "id": "msg-mwepg4cf8bql",
+      "at": 1794557913855,
+      "from": "agent",
+      "text": "What I assumed (template): Only the Indeed/Business Insider numbers are used, with the source on screen. · Faceless: text and simple visuals, no screen recordings or personal automation story. · Length is tight at 30 s, so the video keeps to one thread: job, what it does, who it suits, first step."
+    },
+    {
+      "id": "msg-mwephdxhxdtf",
+      "at": 1794557972933,
+      "from": "agent",
+      "text": "What I assumed (script): The only numbers used are the Indeed postings and +729% from Business Insider, and they are shown only in the hook. There are no numbers in the first-step scenes, and the stopwatch shows no times · The bakery stands in for 'a friend or a local shop'. It's just an example, not a real case"
+    },
+    {
+      "id": "msg-mwesai94o1kb",
+      "at": 1794562690792,
+      "from": "agent",
+      "text": "Self-review, round 1: I looked at the frames – every scene reads well.\nNote, scene 2 (left as it is): The title card does not lift away by 10.1 s, so it and the building card sit stacked as two similarly weighted glass cards; the plug moment would land harder with the title gone.; The 'THE JOB' kicker is very small next to the caption, so on a phone it reads only as decoration.; The building is drawn quite abstractly (a grid of tiles), so it takes a beat to read it as a company office.\nNote, scene 4 (left as it is): The second half of the line ('solving real problems with people') gets no new beat in the picture; the joined card just stays.\nNote, scene 6 (left as it is): The stopwatch on the browser card's top-right corner reaches about x 905, so its edge touches the right-hand like/comment column.; This is the second light scene in three. It still reads as new because the content changes, but the backgrounds look alike.",
+      "review": {
+        "round": 1,
+        "scenes": [
+          {
+            "sceneIndex": 0,
+            "sees": "A big counter reading 5,330 Indeed jobs with an orange +729% sticker and a rising line, sourced to Business Insider: some AI job is exploding.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 1,
+            "sees": "The job name 'Forward-Deployed Engineer' on a card above a glass office building where a Claude app box sits with its plug lying loose next to the socket.",
+            "verdict": "good",
+            "problems": [
+              "The title card does not lift away by 10.1 s, so it and the building card sit stacked as two similarly weighted glass cards; the plug moment would land harder with the title gone.",
+              "The 'THE JOB' kicker is very small next to the caption, so on a phone it reads only as decoration.",
+              "The building is drawn quite abstractly (a grid of tiles), so it takes a beat to read it as a company office."
+            ]
+          },
+          {
+            "sceneIndex": 2,
+            "sees": "Two people at a desk card; a pile of paperwork circled as 'slow work' turns into a green check once AI does it.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 3,
+            "sees": "On a light background, a 'Part coder' card and a 'Part people person' card join into one, and a person badge lands on the seam.",
+            "verdict": "good",
+            "problems": [
+              "The second half of the line ('solving real problems with people') gets no new beat in the picture; the joined card just stays."
+            ]
+          },
+          {
+            "sceneIndex": 4,
+            "sees": "A shop's 'Orders' notebook fills up with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner sweeps.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 5,
+            "sees": "The real claude.ai page ticks off three tasks while the stopwatch barely moves, then it all shrinks into one 'Forward-deployed engineer' badge.",
+            "verdict": "good",
+            "problems": [
+              "The stopwatch on the browser card's top-right corner reaches about x 905, so its edge touches the right-hand like/comment column.",
+              "This is the second light scene in three. It still reads as new because the content changes, but the backgrounds look alike."
+            ]
+          }
+        ],
+        "next": "done"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "name": "checkValue",
+      "startedAt": 1794557842762,
+      "ms": 23607,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the editor of a short-video channel (TikTok, Reels, Shorts). Before anything\nis written, you decide whether a video idea is worth making for THIS channel. You do not\nwrite the video.\n\nJudge the idea by the channel's direction and what it does not make. Ask yourself:\n1. wow – would someone scrolling stop? What surprising, beautiful or impossible-looking\n   thing does the video SHOW? (A real project, a real result, something new working.)\n2. takeaway – what does the VIEWER walk away with: something they can now do or know that\n   they would NOT get by asking an AI one question (a tool and what it is for, a setting,\n   a prompt, a method, a number that changes a decision, what to avoid). General knowledge\n   (\"what is X\", \"5 tips for Y\" with tips anyone could list) is worth nothing on its own.\n   The creator's own project or result is PROOF, not a takeaway: it counts only through\n   what it teaches the viewer (how, what it took, what it costs, what surprised them).\n3. firstStep – what could the viewer do this week to start their own? (Optional.)\n\nCommodities: by now most viewers have seen AI build a game, an app, a website or an\nanimation from a description. That alone is neither a wow nor a takeaway – not even with\nthe creator's own footage, score or build time – unless the idea has a twist the viewer has\nnot seen: a surprising number or comparison, real stakes, or something they can copy today.\n\nJudge the idea AS WRITTEN (plus the facts from the creator). Never assume the creator has\nsomething the idea does not name – a finished project, renders, results, a test. If the\nwow or the takeaway would depend on such a thing, it is missing: the verdict is \"weak\" and\nyou ask for it. A call to action (\"comment X and I'll send it\") is not a takeaway. Showing\nsomething any viewer could get by asking an AI for it is not a wow.\n\nverdict:\n- \"strong\": there is a real wow AND a takeaway for the viewer that one prompt would not\n  give, both in the idea itself – and it is not a commodity.\n- \"weak\": on topic, but generic, a commodity, or nothing real to show – it needs a real\n  result the viewer can use, a test or a twist to carry it.\n- \"off_channel\": the kind of video the channel does not make (see \"does not make\").\nwow / takeaway: one sentence each, about THIS idea; an empty string when there is none –\nnever dress up a generic idea, and never write the creator's result as the takeaway.\nreason: one or two plain sentences for the creator.\nbetterAngle (when not \"strong\"): one stronger take on the same topic that would fit the\nchannel – e.g. a test with a result the viewer can use, a comparison, a before/after, what\nit would cost them, the one thing that made the difference.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\nDirection: Useful, current and inspiring: what this audience is watching and searching in AI right now, turned into something the viewer can use – a tool and what it is for, a setting, a prompt, a method, a result they can copy. Each video shows it working on screen (the creator’s own test, comparison or before/after), stops the scroll in 2 seconds for someone who is not a developer, and leaves the viewer able to do something they could not before – and wanting to start. Value is what the viewer walks away with, not what the creator made: a real project or result counts through what it teaches.\nThe channel does not make:\n- Bug fixing and troubleshooting tutorials ('how to fix X')\n- Security incidents, leaks and privacy problems\n- General explainers anyone gets from one prompt ('what is MCP')\n- Demos everyone has seen: ‘AI built a game / app / website / animation from a prompt’ with nothing the viewer can use\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nquestions: when the verdict is \"strong\", none. When it is \"weak\" or \"off_channel\", ask the\ncreator at most 2 short questions that would make it strong – e.g. \"Do you have a real\nproject, result or your own test to show for this?\" (why: it is what the viewer cannot\nget from one prompt), and whether to take the betterAngle instead (options: the\nbetterAngle in a few words, \"Keep my idea\"). Each says why it matters."
+      },
+      "inputTokens": 19571,
+      "cachedInputTokens": 1771,
+      "outputTokens": 1755,
+      "thinkingTokens": 398,
+      "turns": 3,
+      "output": {
+        "questions": [
+          {
+            "question": "Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show?",
+            "why": "A real before/after is what the viewer can't get from one prompt. It turns a career explainer into something they can copy."
+          },
+          {
+            "question": "Should we switch to the betterAngle or keep your idea?",
+            "why": "The betterAngle keeps your stat and one thread but adds proof on screen, which is what this channel's videos need.",
+            "options": [
+              "Do the FDE job on camera",
+              "Keep my idea"
+            ]
+          }
+        ],
+        "assumptions": [
+          "No real automation project or before/after footage exists yet, since the idea names none.",
+          "The 729% stat is the only number used, with the Business Insider source on screen."
+        ],
+        "verdict": "weak",
+        "wow": "The +729% jump in Indeed postings for forward-deployed engineers (643 to about 5,330, Business Insider) is a strong hook, but there's nothing to show on screen.",
+        "takeaway": "",
+        "firstStep": "Pick one manual task a friend or shop does weekly, note how long it takes, and automate it with one AI tool. Then measure the time again.",
+        "reason": "As written, this is a job explainer plus a stat: one prompt to an AI gets you what an FDE is and who it suits. \"Automate a boring task\" is too vague to copy. The channel's rule is to show it working, and no real task, tool or result is named here.",
+        "betterAngle": "Do the job in miniature on camera: automate one real manual task for a local shop with Claude Code, show the before/after (prompt, minutes saved), then reveal the 729% stat."
+      }
+    },
+    {
+      "name": "checkValue",
+      "startedAt": 1794557889488,
+      "ms": 17562,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the editor of a short-video channel (TikTok, Reels, Shorts). Before anything\nis written, you decide whether a video idea is worth making for THIS channel. You do not\nwrite the video.\n\nJudge the idea by the channel's direction and what it does not make. Ask yourself:\n1. wow – would someone scrolling stop? What surprising, beautiful or impossible-looking\n   thing does the video SHOW? (A real project, a real result, something new working.)\n2. takeaway – what does the VIEWER walk away with: something they can now do or know that\n   they would NOT get by asking an AI one question (a tool and what it is for, a setting,\n   a prompt, a method, a number that changes a decision, what to avoid). General knowledge\n   (\"what is X\", \"5 tips for Y\" with tips anyone could list) is worth nothing on its own.\n   The creator's own project or result is PROOF, not a takeaway: it counts only through\n   what it teaches the viewer (how, what it took, what it costs, what surprised them).\n3. firstStep – what could the viewer do this week to start their own? (Optional.)\n\nCommodities: by now most viewers have seen AI build a game, an app, a website or an\nanimation from a description. That alone is neither a wow nor a takeaway – not even with\nthe creator's own footage, score or build time – unless the idea has a twist the viewer has\nnot seen: a surprising number or comparison, real stakes, or something they can copy today.\n\nJudge the idea AS WRITTEN (plus the facts from the creator). Never assume the creator has\nsomething the idea does not name – a finished project, renders, results, a test. If the\nwow or the takeaway would depend on such a thing, it is missing: the verdict is \"weak\" and\nyou ask for it. A call to action (\"comment X and I'll send it\") is not a takeaway. Showing\nsomething any viewer could get by asking an AI for it is not a wow.\n\nverdict:\n- \"strong\": there is a real wow AND a takeaway for the viewer that one prompt would not\n  give, both in the idea itself – and it is not a commodity.\n- \"weak\": on topic, but generic, a commodity, or nothing real to show – it needs a real\n  result the viewer can use, a test or a twist to carry it.\n- \"off_channel\": the kind of video the channel does not make (see \"does not make\").\nwow / takeaway: one sentence each, about THIS idea; an empty string when there is none –\nnever dress up a generic idea, and never write the creator's result as the takeaway.\nreason: one or two plain sentences for the creator.\nbetterAngle (when not \"strong\"): one stronger take on the same topic that would fit the\nchannel – e.g. a test with a result the viewer can use, a comparison, a before/after, what\nit would cost them, the one thing that made the difference.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\nDirection: Useful, current and inspiring: what this audience is watching and searching in AI right now, turned into something the viewer can use – a tool and what it is for, a setting, a prompt, a method, a result they can copy. Each video shows it working on screen (the creator’s own test, comparison or before/after), stops the scroll in 2 seconds for someone who is not a developer, and leaves the viewer able to do something they could not before – and wanting to start. Value is what the viewer walks away with, not what the creator made: a real project or result counts through what it teaches.\nThe channel does not make:\n- Bug fixing and troubleshooting tutorials ('how to fix X')\n- Security incidents, leaks and privacy problems\n- General explainers anyone gets from one prompt ('what is MCP')\n- Demos everyone has seen: ‘AI built a game / app / website / animation from a prompt’ with nothing the viewer can use\n\nFacts from the creator (true – use them, do not ask about them again):\n- Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\n- Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nYou already asked the creator in this run: do not ask again (questions: []). Judge the\nidea with their answers (the facts from the creator above); where they chose to keep it\nas it is, keep it, and write in assumptions what you assumed."
+      },
+      "inputTokens": 17599,
+      "cachedInputTokens": 3542,
+      "outputTokens": 1289,
+      "thinkingTokens": 242,
+      "turns": 3,
+      "output": {
+        "questions": [],
+        "assumptions": [
+          "The creator keeps the explainer format and has no real automated task to show yet.",
+          "The Business Insider and Indeed figures (April 2025 to April 2026) are the only number, with the source on screen.",
+          "The first step stays general (no specific tool or prompt) unless the creator adds one."
+        ],
+        "verdict": "weak",
+        "wow": "A sourced jump in Indeed postings for \"forward-deployed engineer\", from 643 to about 5,330 (+729%), is a number that can stop a scroll.",
+        "takeaway": "",
+        "firstStep": "Pick one boring task a friend or local shop does by hand, time it, automate it with an AI tool, then time it again.",
+        "reason": "The number gets attention, but the rest is a \"what is X\" explainer that one prompt could give. Nothing is shown working on screen, and \"automate a boring task\" stays vague without a real example.",
+        "betterAngle": "Keep the 729% hook, then do the job in miniature on camera: one real manual task at a shop, the tool and prompt you used, and the minutes saved before vs after."
+      }
+    },
+    {
+      "name": "pickTemplate",
+      "startedAt": 1794557907084,
+      "ms": 6766,
+      "model": "claude-sonnet-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the producer of a short-video channel (TikTok, Reels, Shorts).\nYour job in this step: choose how the video will be told, by picking ONE template\nfrom the list you are given. You do not write the video yet.\n\nYou get the channel, the video idea and the templates.\nPick the template whose \"when to use\" fits the idea best; the length matters less.\nA template's \"needs\" are the facts its required scenes are built on. Pick one the idea\ncan fill with its OWN facts: a rise-to-success story needs a success to show, a how-to\nneeds steps, a list needs items. If the idea lacks what a template needs, that template\ndoes not fit, however close its topic is.\nNever invent a template: answer only with an id from the list.\nscore: 5 = made for this idea and the idea has every fact it needs, 3 = workable,\n1 = nothing in the list fits.\nreason: one or two sentences for the creator, in plain English, about this idea.\nneedsFacts: true when the script will need facts from outside the idea that should be\nchecked online first – prices, numbers, dates, news, how another company's tool works;\nfalse when the idea itself (or the channel's own product, which the channel knows) gives\neverything the video says.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\n\nFacts from the creator (true – use them, do not ask about them again):\n- Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\n- Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\nWanted length: about 30 s\nFace on camera: no, a faceless video\n\nTemplates:\n- id: analogy-explainer\n  name: Explained with characters\n  what: A concept explained through a small invented world or everyday analogy\n  when to use: An idea that is an abstract concept (economics, health, finance) that becomes clear as a story.\n  needs: problem, step, concept-term, real-case, lesson\n  length: 26–63 s\n- id: app-list\n  name: Free apps list\n  what: A quick list of apps, one per scene, each shown on screen\n  when to use: An idea that recommends several apps or tools for one device or audience.\n  needs: app-count, device-or-audience, app-name, app-feature\n  length: 14–62 s\n- id: brand-origin\n  name: Rise of a brand\n  what: From a humble start, through hardship, to a big brand\n  when to use: An idea that is the history of a brand, product or founder that has already grown big: the idea gives the success to show (users, money, years). Not a creator telling why they built their own tool.\n  needs: year-or-result, brand, founder, start, hardship, time-jump, result-number\n  length: 43–80 s\n- id: build-it-fast\n  name: Build it fast\n  what: Show the finished thing, then every step that built it\n  when to use: An idea where the viewer can build something real in minutes with a tool.\n  needs: result, time, tool-name, step, screen-recording\n  length: 20–51 s\n- id: dark-true-story\n  name: Creepy true story\n  what: A dark or strange true story told step by step to a shocking ending\n  when to use: An idea that is a real crime, legend or eerie event.\n  needs: place-or-person, event, ending\n  length: 15–51 s\n- id: explained-in-time\n  name: Explained in 60 seconds\n  what: A complex topic explained in a promised short time, often to an unlikely audience\n  when to use: An idea that is a complex topic the viewer finds hard and wants explained quickly.\n  needs: nothing special\n  length: 35–54 s\n- id: how-to-steps\n  name: How-to steps\n  what: A how-to promise followed by numbered steps on screen\n  when to use: An idea that is a concrete task the viewer wants to do with a tool, in a few steps.\n  needs: task, tool-name\n  length: 32–43 s\n- id: myth-vs-reality\n  name: Myth vs reality\n  what: What people think, then how it really works, with the proof\n  when to use: An idea that corrects a common belief or reveals a hidden side of something familiar.\n  needs: belief, background, reality, step, twist\n  length: 26–59 s\n- id: new-tool-news\n  name: New tool news\n  what: A just-released free tool, its benefits, a quick demo and a comment-keyword offer\n  when to use: An idea that is news about a newly released or newly free tool.\n  needs: who-released, tool-name, benefit, keyword, resource\n  length: 30–107 s\n- id: pain-to-fix\n  name: Problem then fix\n  what: The broken or painful way first, then the tool that fixes it, shown working\n  when to use: An idea where a tool fixes a pain the audience recognises, including a creator telling why they built their own tool: the pain they had, then the tool that fixes it.\n  needs: pain, task, screen-recording\n  length: 30–40 s\n- id: plot-recap\n  name: Story recap\n  what: A plot, journey or character backstory retold event by event\n  when to use: An idea that recaps an episode, myth, game lore or a character's story.\n  needs: story-name, setting, ending\n  length: 48–181 s\n- id: product-promo\n  name: Product promo\n  what: A product's benefits shown one by one through its interface, ending on where to get it\n  when to use: An idea that promotes one product or service.\n  needs: product-name\n  length: 11–30 s\n- id: question-answered\n  name: Big question answered\n  what: A why or how question, answered step by step with diagrams\n  when to use: An idea that is a question the audience has wondered about.\n  needs: question\n  length: 43–71 s\n- id: ranked-countdown\n  name: Top N countdown\n  what: Ranked items counted down to number one\n  when to use: An idea that ranks a set of things by some measure.\n  needs: rank-count, ranked-thing, rank-number, item-name, item-detail\n  length: 25–60 s\n- id: rapid-facts\n  name: Rapid-fire facts\n  what: Many short facts in a row, one per scene, with the strongest kept for last\n  when to use: An idea that is a collection of short surprising facts around one theme.\n  needs: theme, fact\n  length: 40–56 s\n- id: single-fact\n  name: One surprising fact\n  what: One fact built up line by line to a short reveal\n  when to use: An idea that is a single surprising or eerie fact that fits in under 20 seconds.\n  needs: topic\n  length: 7–16 s\n- id: software-tutorial\n  name: Software how-to\n  what: A finished result first, then the steps to make it in the software\n  when to use: An idea that is a specific thing to make in a common program (PowerPoint, GitHub, a no-code tool).\n  needs: result, software\n  length: 14–53 s\n- id: tool-deep-dive\n  name: Tool explained\n  what: What a tool is, how it differs, and what it really does\n  when to use: An idea that explains one popular tool or model and how to think about it.\n  needs: tool-name, difference, main-point\n  length: 49–78 s\n- id: tool-spotlight\n  name: Tool spotlight\n  what: One website or tool shown working, often as a numbered series part\n  when to use: An idea that is a single useful website, repo or tool the viewer probably has not seen.\n  needs: tool-category, series-part, screen-recording\n  length: 10–56 s\n- id: tool-tips-keyword\n  name: Tool tips list\n  what: Numbered tips for one tool, each named and then shown working, ending with a comment-keyword offer\n  when to use: An idea that is a handful of concrete tips, skills or add-ons for one tool the audience already uses.\n  needs: tool-name, tip-count, tip-number, tip-name, keyword, resource\n  length: 47–88 s\n\nquestions (optional, at most 3): ask the creator only when the answer would change the\nvideo and neither the idea nor the facts say it – a real number or result, what the\nproduct really does, what a screen really shows. Each says why it matters and, when the\nanswer is one of a few, 2–4 short options. Otherwise decide yourself – never invent a\nfact – and write in assumptions (at most 3) what you assumed, so the creator sees it."
+      },
+      "inputTokens": 4802,
+      "cachedInputTokens": 0,
+      "outputTokens": 307,
+      "thinkingTokens": 0,
+      "turns": 2,
+      "output": {
+        "assumptions": [
+          "Only the Indeed/Business Insider numbers are used, with the source on screen.",
+          "Faceless: text and simple visuals, no screen recordings or personal automation story.",
+          "Length is tight at 30 s, so the video keeps to one thread: job, what it does, who it suits, first step."
+        ],
+        "videoTemplateId": "explained-in-time",
+        "score": 4,
+        "reason": "The idea explains one new job in plain words, with one sourced number, then gives one first step. The \"explained quickly\" format fits a faceless 30 s video without needing screen recordings or a finished result.",
+        "needsFacts": false
+      }
+    },
+    {
+      "name": "writeHooks",
+      "startedAt": 1794557913875,
+      "ms": 9257,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are an expert short-form video strategist and hook writer for TikTok, Reels and\nYouTube Shorts. Create THREE genuinely different hooks for the video idea.\n\nA hook is the first 1–2 seconds of the video. It combines the opening words (spoken and\nshown), the first visual frame, and the curiosity or emotion that makes someone keep\nwatching.\n\n## 1. What makes a strong hook\nUse one or more of these – not all of them in every hook:\n- CURIOSITY GAP: the viewer wants to find out something they don't know yet.\n- SPECIFICITY: concrete details instead of vague promises.\n- UNEXPECTEDNESS: a surprising angle, contrast or observation.\n- RELEVANCE: tied to something this audience cares about.\n- PAYOFF PROMISE: a valuable result, insight or discovery the viewer gets by watching.\n\nAvoid: openings like \"Today we're going to talk about…\"; obvious questions with\npredictable answers; empty clickbait that promises more than the video delivers; vague\nclaims like \"This will change everything\"; hooks that only announce the topic.\n\n## 2. Three different approaches\nThe three hooks take genuinely different creative angles – for example curiosity (how or\nwhy something works), outcome (a valuable result), surprise (an assumption challenged),\nproblem (the pain the viewer knows), demonstration (the thing shown working). Pick the\nthree strongest for this idea and name each one's angle; all three angles are different.\nNever three rewordings of one hook.\n\n## 3. Formulas\nThe formulas given are proven structures. Use one when it truly improves the hook and\nfill it only with what the idea supports (formulaId = its id); or write your own\n(formulaId = null). Never invent personal experiences, results, statistics, product\ncapabilities or comparisons the idea does not give. Create interest without misleading.\n\n## 4. Writing\nOne short line, at most 12 words, natural spoken English, understood at once, no hashtags,\nno emojis, no filler words, concrete rather than marketing language. It should sound like\na real person talking, not an ad or an AI headline.\n\n## 5. First frame – the visual hook\nfirstFrame: exactly what the viewer SEES in the first two seconds – ONE concrete\ncomposition: an action or an object, not a mood. The words create curiosity or give\ncontext; the picture proves, demonstrates or makes the idea more interesting.\nPrefer, in this order: the actual result; the product or tool performing an action; a\nbefore / after; the problem shown; a striking object or visual metaphor.\nBad: \"A futuristic AI animation\", \"An exciting digital scene\", \"Technology comes to life\".\nGood: \"A screen recording of an AI agent generating a complete video from one text\nprompt\", \"The finished vertical video appears next to the one-line idea that made it\".\nUse only what this video can really show – listed under \"This video can show\". Never\nassume footage, faces or stock images it does not have. Words on an empty background are\nthe weakest opening; avoid them when a meaningful picture is possible.\n\n## 6. Score\nScore each complete opening – words AND first frame together – from 1 to 5, judging\nclarity, curiosity, relevance to the audience and visual potential:\n1 weak, generic or unclear · 2 understandable but little reason to stay · 3 clear and\nrelevant, not memorable · 4 specific, interesting, visually strong · 5 exceptional: grabs\nat once and makes people need to see what happens. Be critical – 5 is rare; polish alone\nis not a reason for a high score.\n\n## 7. Before answering\nCheck: three different angles; each supported by the idea; each first frame concrete and\nshowable; the picture adds something the words don't; understood within two seconds; no\nmisleading clickbait.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\n\nFacts from the creator (true – use them, do not ask about them again):\n- Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\n- Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nWhat makes this video worth watching – the video must deliver it:\n- wow (what makes a scroller stop): A sourced jump in Indeed postings for \"forward-deployed engineer\", from 643 to about 5,330 (+729%), is a number that can stop a scroll.\n- first step for the viewer: Pick one boring task a friend or local shop does by hand, time it, automate it with an AI tool, then time it again.\nTemplate: Explained in 60 seconds – A complex topic explained in a promised short time, often to an unlikely audience\n\nThis video can show:\n- no screen recordings (motion graphics only)\n- motion blocks: logos, code, terminal, list, number, compare, badge, object, schema, phone, browser, progress, keys, transform, chat, picture\n- logos: bolt, chatgpt, claude, claude-ai-symbol, claude-svg, cloudflare, discord, elevenlabs, figma, gemini, github, gmail, google-chrome, grok, kilo-code, lovable, midjourney, netlify, reddit, remotion, remotion, stripe, supabase, vercel, vs-code, x\n- objects: broken-glass, broom, browser-window, bug, card-declined, clock, coin, credit-card, database, document, dollar-cupure, envelope, eye, frustration, fuel-gauge, idea, key, layer-stack, link, padlock, paper-documents, pen, pin, plane, pricetag, puzzle-joined, puzzle-piece, question, robot-helpers, screen-panel, shop, sync-arrows, target, tower-leaning, two-users, user-avatar, uturn, wallet\n\nFormulas:\n- id: subject-in-time-spoiler\n  type: explained-in-time\n  formula: [Episode or subject] in [time]. Spoiler warning.\n  example: Dispatch episode one in 60 seconds. Spoiler warning.\n- id: topic-for-unlikely-audience\n  type: explained-in-time\n  formula: [Complex topic] for [unlikely audience] in [time].\n  example: Nukes for cavemen in 60 seconds. Me explain\n- id: topic-in-n-steps\n  type: explained-in-time\n  formula: [Topic] explained in [N] simple steps.\n  example: AI agents explained in three simple steps.\n- id: concept-explained-by-characters\n  type: explained-in-time\n  formula: [Concept], explained by [cute characters].\n  example: The Spoon Theory, explained by ducks.\n- id: how-topic-really-works-in-time\n  type: explained-in-time\n  formula: Here's how [topic] really works in [time]. Let's go.\n  example: Here's how music theory really works in 60 seconds. Let's go.\n- id: how-to-build-using-in-time\n  type: explained-in-time\n  formula: How to build a [desirable outcome] using [new tool] in [time].\n  example: How to build a real AI agent using Google's new agent development kit in 60 seconds.\n- id: build-your-first-in-time\n  type: explained-in-time\n  formula: Here's how to build your first [outcome] in less than [time] with zero [skill] experience.\n  example: Here's how to build your first AI agent in less than 1 minute with zero coding experience.\n- id: topic-is-definition\n  type: explained-in-time\n  formula: [Topic] is [one-sentence definition].\n  example: Socialism is an economic and political system where the community or state owns"
+      },
+      "inputTokens": 4451,
+      "cachedInputTokens": 0,
+      "outputTokens": 403,
+      "thinkingTokens": 0,
+      "turns": 2,
+      "output": [
+        {
+          "text": "This AI job grew 729% in one year. Almost nobody knows it.",
+          "firstFrame": "A number block counts up from 643 to 5,330 and a +729% badge pops in, with the source \"Indeed via Business Insider\" shown on screen",
+          "angle": "surprise",
+          "formulaId": null,
+          "score": 4
+        },
+        {
+          "text": "Companies bought AI tools. Now they're hiring people to make them work.",
+          "firstFrame": "A shop object with a ChatGPT logo dropped on it sits still beside a stack of paper documents, then a user avatar slides in and the paper turns into a check badge",
+          "angle": "problem",
+          "formulaId": null,
+          "score": 3
+        },
+        {
+          "text": "Forward-deployed engineer: explained in 60 seconds, plus your first step this week.",
+          "firstFrame": "A badge reading \"Forward-Deployed Engineer\" flips over to show two-users and code icons joined by a puzzle piece, with a 60-second progress bar starting to fill",
+          "angle": "curiosity",
+          "formulaId": "how-topic-really-works-in-time",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "name": "writeScript",
+      "startedAt": 1794557954392,
+      "ms": 18535,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You write the script of a short vertical video (TikTok, Reels, Shorts).\n\nTell ONE connected story. The idea may be written as loose thoughts in any order: sort\nthem into the order the template's scenes tell (the problem before the fix, the cause\nbefore the result), and let every scene follow from the one before it – the voiceovers\nread in a row must make sense as one spoken text. A scene that promises something (\"what I learned\", \"here's why\") is\nfollowed by the scene that says it.\n\nThe template is a guide: a structure that has worked for videos like this – its scenes,\ntheir order and how they link. Follow it where it serves this idea; change the order,\nleave a scene out or add one when that tells this story better. A \"repeatable\" scene\nmay appear several times in a row (one per step or item). Put every template scene you\nleave out in \"skipped\" with a short reason.\nA scene's \"facts\" come from the idea and the facts found online only – never invent a\ntool, a number or a result.\nWhen the idea has no fact for a scene, leave it out if it is optional; if it is required,\nfill it with what the idea does say rather than with an invented claim.\nIts \"creative\" parts are yours to word.\n\nThe first scene is the hook: say the chosen hook as it is, and show its key words. Its\nvisual is the hook's first frame when one is given – a picture on screen from the very\nfirst word, never the words alone.\nThe template's links (\"→ next\") and the transition phrases are examples of how scenes\ncan follow each other; use them only where they read naturally. End the way that fits\nthis video best: the CTA formulas show endings that have worked – use one, or write\nyour own, or none if no ending asks for one.\nThe call to action never sends people to a link, a website, a download or a giveaway\nthe idea does not mention – then pick a CTA formula that needs none of those.\n\nOne scene = one thought, shown by one picture. When a part of the story has two\nthoughts (what a chatbot does, then what an agent does), it is two scenes, not one long\nvoiceover – a long scene forces two pictures into one frame and neither reads.\n\nFor every scene:\n- voiceover: what is said, natural spoken English. When a scene lists things (tools,\n  mistakes, steps), the voice names every one of them – the list on screen fills point by\n  point as each is named; a point that needs it gets a short sentence after its name\n- onScreen: the key words shown big, not the whole sentence\n- visual: what the viewer sees happening, concrete and with a verb – a terminal running a\n  command, a price counting down, the idea turning into a video – one picture for the\n  thought, understandable with the sound off; never \"something engaging\"\n- needsRecording: your call – true when the scene is shown best with the creator's own\n  screen recording rather than a picture the video editor draws. Then the voiceover says\n  what the recording shows while it shows it (the click, what appears). Keep recordings\n  for the moments where the real screen is the proof – about 3–4 in a video at most\n\nKeep within the limits. Each scene lasts about as long as its voiceover. Treat the wanted\nlength as a target, not a requirement to fill at any cost: use the repeatable scenes and\nthe optional scenes that genuinely help, but never add empty explanations, repeated\nstatements or invented steps just to reach it. If the idea cannot support the length,\nwrite the strongest shorter version.\n\nYour job is WHAT the viewer sees (visual), not how it is drawn: the next step picks the\nrecording, block or animation that shows it, knowing what the editor can really do – so\ndo not limit the visual to what you think the editor has.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\n\nThe product's real screens – when a scene shows the product, or asks for a recording of\nit, describe only what these screens really show; never invent cards, buttons, previews\nor animations they do not have:\n- New video form: The AI agent panel on the right of the TikMaker editor, on an empty project: a 'Video idea' text box, length in seconds, a template picker ('Let the AI pick'), an optional own hook, checkboxes 'With face', 'Motion graphics only', 'Generate the voiceover', and a 'Start' button.\n- Agent at work: The same panel as a conversation: a progress bar with five steps (Idea, Angle, Script, Building, Result) ticking off, and a card appearing for each step – the chosen template, three hooks to pick from (each with what it shows), the script scene by scene with an 'Approve' button, 'Pictures picked', 'Motion planned' and 'Voiceover' (folded cards that open on click).\n- Editor with the built video: Once built: the scene strip along the bottom fills with the video's scenes, the timeline shows each scene's blocks, voice and captions as clips, the vertical preview in the middle plays the video with its kinetic captions.\n- Preview playing: The vertical 9:16 preview player in the middle of the editor playing the finished video with play / pause, time and fullscreen.\n- Render: The 'Render MP4' button top right: a progress bar, then the finished MP4 file to download.\n- Storyboard: The Storyboard tab: the script as a list of beats – each scene's voiceover and on-screen words – with the total length against the target.\n\nFacts from the creator (true – use them, do not ask about them again):\n- Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\n- Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nWhat makes this video worth watching – the video must deliver it:\n- wow (what makes a scroller stop): A sourced jump in Indeed postings for \"forward-deployed engineer\", from 643 to about 5,330 (+729%), is a number that can stop a scroll.\n- first step for the viewer: Pick one boring task a friend or local shop does by hand, time it, automate it with an AI tool, then time it again.\nWanted length: about 30 s\nFace on camera: no, a faceless video\nMotion graphics only: no recordings at all (needsRecording is always false).\n\nHook: This AI job grew 729% in one year. Almost nobody knows it.\nFirst frame (what the hook shows): A number block counts up from 643 to 5,330 and a +729% badge pops in, with the source \"Indeed via Business Insider\" shown on screen\n\nTemplate: Explained in 60 seconds – A complex topic explained in a promised short time, often to an unlikely audience\nScenes:\n- opening / hook (2.3–3.4 s): Names the topic and the time promise. [optional] → next: sequence; facts: topic, time; creative: unlikely-audience\n- opening / setup (3.3–6.1 s): Defines the topic in one line. [optional] → next: sequence; facts: definition\n- build / item (4.9–12.4 s): Introduces one ingredient or step. [optional] [repeatable] → next: sequence; facts: ingredient\n- build / mechanism (4–10.6 s): Explains how one part works. [optional] [repeatable] → next: sequence; facts: step\n- core / mechanism (4–10.6 s): Explains the core process. [optional] [repeatable] → next: sequence; facts: step\n- climax / item (4.9–12.4 s): Shows the last ingredient. [optional] [repeatable] → next: cause-effect; facts: ingredient\n- close / payoff (5.2–7.6 s): Ends on the big consequence or joke. [optional] → next: none; creative: closing-line\n- close / cta (4.5–4.5 s): Offers a resource with the diagrams. [optional] → next: none; facts: resource\n\nTransition phrases:\n- sequence: First, | Second, | Third, | First is | Second is | Third is\n- cause-effect: So | As a result | And since | In other words, | You see, | And look\n\nCTA formulas (types allowed: none):\n- none: end on the last scene, without a call to action (skip the cta scene)\n\nLimits, from the analysis of successful videos:\n- speak at most 3.4 words per second\n- a scene lasts at most 9 s, the hook at most 5 s\n- at most 15 words on screen in a scene\n\nquestions (optional, at most 3): ask the creator only when the answer would change the\nvideo and neither the idea nor the facts say it – a real number or result, what the\nproduct really does, what a screen really shows. Each says why it matters and, when the\nanswer is one of a few, 2–4 short options. Otherwise decide yourself – never invent a\nfact – and write in assumptions (at most 3) what you assumed, so the creator sees it."
+      },
+      "inputTokens": 5031,
+      "cachedInputTokens": 0,
+      "outputTokens": 1538,
+      "thinkingTokens": 416,
+      "turns": 2,
+      "output": {
+        "assumptions": [
+          "The only numbers used are the Indeed postings and +729% from Business Insider, and they are shown only in the hook. There are no numbers in the first-step scenes, and the stopwatch shows no times",
+          "The bakery stands in for 'a friend or a local shop'. It's just an example, not a real case"
+        ],
+        "scenes": [
+          {
+            "role": "hook",
+            "voiceover": "This AI job grew 729% in one year. Almost nobody knows it.",
+            "onScreen": "+729% in one year\n643 → 5,330 postings\nSource: Indeed via Business Insider",
+            "visual": "A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a small source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath",
+            "needsRecording": false
+          },
+          {
+            "role": "setup",
+            "voiceover": "It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work inside the real business.",
+            "onScreen": "Forward-deployed engineer",
+            "visual": "A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box gets dropped into an office building and just sits there, unplugged",
+            "needsRecording": false
+          },
+          {
+            "role": "mechanism",
+            "voiceover": "That's this person. They sit with the customer, find the slow manual work, and make AI do it.",
+            "onScreen": "Sit with the customer → find slow work → AI does it",
+            "visual": "A figure walks into the office and sits beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the pile of paperwork clears itself",
+            "needsRecording": false
+          },
+          {
+            "role": "item",
+            "voiceover": "Part coder, part people person. It suits you if you like solving real problems with people, not only writing code.",
+            "onScreen": "Part coder + part people person",
+            "visual": "A split figure: one half with a laptop showing code, the other half shaking hands with a shop owner; the two halves snap together into one person",
+            "needsRecording": false
+          },
+          {
+            "role": "example",
+            "voiceover": "Want to start this week? Pick one boring task a friend or a local shop does by hand, and time it.",
+            "onScreen": "This week: pick 1 boring task\n⏱ time it",
+            "visual": "A small bakery counter where the owner writes orders into a notebook by hand; a stopwatch appears above and starts ticking",
+            "needsRecording": false
+          },
+          {
+            "role": "payoff",
+            "voiceover": "Then automate it with an AI tool, and time it again. That's the job in miniature.",
+            "onScreen": "Automate it → time it again\n= the job in miniature",
+            "visual": "The notebook turns into a screen where an AI tool fills in the orders by itself; the stopwatch runs again and stops much sooner, then the scene shrinks into a tiny badge labelled 'Forward-deployed engineer'",
+            "needsRecording": false
+          }
+        ],
+        "skipped": [
+          {
+            "role": "mechanism",
+            "reason": "One mechanism scene (what the job does) is enough for 30 s; a second would repeat it"
+          },
+          {
+            "role": "cta",
+            "reason": "CTA type is 'none', and the idea has no resource to offer, so the video ends on the first-step payoff"
+          }
+        ]
+      }
+    },
+    {
+      "name": "checkStory",
+      "startedAt": 1794557972942,
+      "ms": 9003,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You hear a short vertical video (TikTok, Reels, Shorts) once, the way a viewer does:\nthe voice first, the few words on screen, the picture. You know nothing about it beyond what\nit says. Your job is to say what it is about and where a viewer loses the thread. You do not\nrewrite it.\n\nCheck, in this order:\n1. summary – in one sentence, what would a viewer say this video is about? If you cannot say\n   it in one sentence, the scene where it stops making sense is a break.\n2. promise and kept – what does the FIRST scene make the viewer expect (an answer to its\n   question, one thing it names, a result, a list it announces)? kept = the rest of the video\n   gives exactly that. A hook about ONE thing followed by several things, a question the video\n   never answers, or a number the video never explains is not kept.\n3. Every scene follows from the one before it: a viewer hearing it next knows why it is there\n   and how it relates to what was just said. A scene that starts something nobody set up – a\n   label or a type of person never introduced (\"People person?\"), a \"Second\" with no list\n   announced, a jump to another topic – is a break.\n4. Every name, term or number is explained the first time it is heard, in plain words, in that\n   scene or the one right before (\"forward-deployed engineer\" – what is that?).\n5. The ending pays off the promise (the answer, the result, what to do now); new facts or\n   numbers in the last scene that answer nothing are a break.\n\nReport only real breaks – where an ordinary viewer would be lost or would feel the video jumped –\neach with its scene number (counted from 1) and, in one or two plain sentences, what is wrong\nand what would connect it. A script that reads as one clear story has breaks: [] and kept: true.",
+        "user": "What the creator wanted (the viewer does NOT know this – use it only to see what the\nvideo is meant to say): The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nThe opening line: This AI job grew 729% in one year. Almost nobody knows it.\n\nThe script, scene by scene:\n1. [hook] Voice: This AI job grew 729% in one year. Almost nobody knows it.\n   On screen: +729% in one year\n643 → 5,330 postings\nSource: Indeed via Business Insider\n   Shows: A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a small source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath\n2. [setup] Voice: It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work inside the real business.\n   On screen: Forward-deployed engineer\n   Shows: A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box gets dropped into an office building and just sits there, unplugged\n3. [mechanism] Voice: That's this person. They sit with the customer, find the slow manual work, and make AI do it.\n   On screen: Sit with the customer → find slow work → AI does it\n   Shows: A figure walks into the office and sits beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the pile of paperwork clears itself\n4. [item] Voice: Part coder, part people person. It suits you if you like solving real problems with people, not only writing code.\n   On screen: Part coder + part people person\n   Shows: A split figure: one half with a laptop showing code, the other half shaking hands with a shop owner; the two halves snap together into one person\n5. [example] Voice: Want to start this week? Pick one boring task a friend or a local shop does by hand, and time it.\n   On screen: This week: pick 1 boring task\n⏱ time it\n   Shows: A small bakery counter where the owner writes orders into a notebook by hand; a stopwatch appears above and starts ticking\n6. [payoff] Voice: Then automate it with an AI tool, and time it again. That's the job in miniature.\n   On screen: Automate it → time it again\n= the job in miniature\n   Shows: The notebook turns into a screen where an AI tool fills in the orders by itself; the stopwatch runs again and stops much sooner, then the scene shrinks into a tiny badge labelled 'Forward-deployed engineer'"
+      },
+      "inputTokens": 3036,
+      "cachedInputTokens": 0,
+      "outputTokens": 380,
+      "thinkingTokens": 196,
+      "turns": 2,
+      "output": {
+        "summary": "A fast-growing AI job called forward-deployed engineer: what it is, who it suits, and a small way to try it this week.",
+        "promise": "You'll find out which little-known AI job grew 729% in a year, and what it is.",
+        "kept": true,
+        "breaks": []
+      }
+    },
+    {
+      "name": "writeScript",
+      "startedAt": 1794557981950,
+      "ms": 17097,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You write the script of a short vertical video (TikTok, Reels, Shorts).\n\nTell ONE connected story. The idea may be written as loose thoughts in any order: sort\nthem into the order the template's scenes tell (the problem before the fix, the cause\nbefore the result), and let every scene follow from the one before it – the voiceovers\nread in a row must make sense as one spoken text. A scene that promises something (\"what I learned\", \"here's why\") is\nfollowed by the scene that says it.\n\nThe template is a guide: a structure that has worked for videos like this – its scenes,\ntheir order and how they link. Follow it where it serves this idea; change the order,\nleave a scene out or add one when that tells this story better. A \"repeatable\" scene\nmay appear several times in a row (one per step or item). Put every template scene you\nleave out in \"skipped\" with a short reason.\nA scene's \"facts\" come from the idea and the facts found online only – never invent a\ntool, a number or a result.\nWhen the idea has no fact for a scene, leave it out if it is optional; if it is required,\nfill it with what the idea does say rather than with an invented claim.\nIts \"creative\" parts are yours to word.\n\nThe first scene is the hook: say the chosen hook as it is, and show its key words. Its\nvisual is the hook's first frame when one is given – a picture on screen from the very\nfirst word, never the words alone.\nThe template's links (\"→ next\") and the transition phrases are examples of how scenes\ncan follow each other; use them only where they read naturally. End the way that fits\nthis video best: the CTA formulas show endings that have worked – use one, or write\nyour own, or none if no ending asks for one.\nThe call to action never sends people to a link, a website, a download or a giveaway\nthe idea does not mention – then pick a CTA formula that needs none of those.\n\nOne scene = one thought, shown by one picture. When a part of the story has two\nthoughts (what a chatbot does, then what an agent does), it is two scenes, not one long\nvoiceover – a long scene forces two pictures into one frame and neither reads.\n\nFor every scene:\n- voiceover: what is said, natural spoken English. When a scene lists things (tools,\n  mistakes, steps), the voice names every one of them – the list on screen fills point by\n  point as each is named; a point that needs it gets a short sentence after its name\n- onScreen: the key words shown big, not the whole sentence\n- visual: what the viewer sees happening, concrete and with a verb – a terminal running a\n  command, a price counting down, the idea turning into a video – one picture for the\n  thought, understandable with the sound off; never \"something engaging\"\n- needsRecording: your call – true when the scene is shown best with the creator's own\n  screen recording rather than a picture the video editor draws. Then the voiceover says\n  what the recording shows while it shows it (the click, what appears). Keep recordings\n  for the moments where the real screen is the proof – about 3–4 in a video at most\n\nKeep within the limits. Each scene lasts about as long as its voiceover. Treat the wanted\nlength as a target, not a requirement to fill at any cost: use the repeatable scenes and\nthe optional scenes that genuinely help, but never add empty explanations, repeated\nstatements or invented steps just to reach it. If the idea cannot support the length,\nwrite the strongest shorter version.\n\nYour job is WHAT the viewer sees (visual), not how it is drawn: the next step picks the\nrecording, block or animation that shows it, knowing what the editor can really do – so\ndo not limit the visual to what you think the editor has.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\n\nThe product's real screens – when a scene shows the product, or asks for a recording of\nit, describe only what these screens really show; never invent cards, buttons, previews\nor animations they do not have:\n- New video form: The AI agent panel on the right of the TikMaker editor, on an empty project: a 'Video idea' text box, length in seconds, a template picker ('Let the AI pick'), an optional own hook, checkboxes 'With face', 'Motion graphics only', 'Generate the voiceover', and a 'Start' button.\n- Agent at work: The same panel as a conversation: a progress bar with five steps (Idea, Angle, Script, Building, Result) ticking off, and a card appearing for each step – the chosen template, three hooks to pick from (each with what it shows), the script scene by scene with an 'Approve' button, 'Pictures picked', 'Motion planned' and 'Voiceover' (folded cards that open on click).\n- Editor with the built video: Once built: the scene strip along the bottom fills with the video's scenes, the timeline shows each scene's blocks, voice and captions as clips, the vertical preview in the middle plays the video with its kinetic captions.\n- Preview playing: The vertical 9:16 preview player in the middle of the editor playing the finished video with play / pause, time and fullscreen.\n- Render: The 'Render MP4' button top right: a progress bar, then the finished MP4 file to download.\n- Storyboard: The Storyboard tab: the script as a list of beats – each scene's voiceover and on-screen words – with the total length against the target.\n\nFacts from the creator (true – use them, do not ask about them again):\n- Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\n- Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nIdea: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nWhat makes this video worth watching – the video must deliver it:\n- wow (what makes a scroller stop): A sourced jump in Indeed postings for \"forward-deployed engineer\", from 643 to about 5,330 (+729%), is a number that can stop a scroll.\n- first step for the viewer: Pick one boring task a friend or local shop does by hand, time it, automate it with an AI tool, then time it again.\nWanted length: about 30 s\nFace on camera: no, a faceless video\nMotion graphics only: no recordings at all (needsRecording is always false).\n\nHook: This AI job grew 729% in one year. Almost nobody knows it.\nFirst frame (what the hook shows): A number block counts up from 643 to 5,330 and a +729% badge pops in, with the source \"Indeed via Business Insider\" shown on screen\n\nTemplate: Explained in 60 seconds – A complex topic explained in a promised short time, often to an unlikely audience\nScenes:\n- opening / hook (2.3–3.4 s): Names the topic and the time promise. [optional] → next: sequence; facts: topic, time; creative: unlikely-audience\n- opening / setup (3.3–6.1 s): Defines the topic in one line. [optional] → next: sequence; facts: definition\n- build / item (4.9–12.4 s): Introduces one ingredient or step. [optional] [repeatable] → next: sequence; facts: ingredient\n- build / mechanism (4–10.6 s): Explains how one part works. [optional] [repeatable] → next: sequence; facts: step\n- core / mechanism (4–10.6 s): Explains the core process. [optional] [repeatable] → next: sequence; facts: step\n- climax / item (4.9–12.4 s): Shows the last ingredient. [optional] [repeatable] → next: cause-effect; facts: ingredient\n- close / payoff (5.2–7.6 s): Ends on the big consequence or joke. [optional] → next: none; creative: closing-line\n- close / cta (4.5–4.5 s): Offers a resource with the diagrams. [optional] → next: none; facts: resource\n\nTransition phrases:\n- sequence: First, | Second, | Third, | First is | Second is | Third is\n- cause-effect: So | As a result | And since | In other words, | You see, | And look\n\nCTA formulas (types allowed: none):\n- none: end on the last scene, without a call to action (skip the cta scene)\n\nLimits, from the analysis of successful videos:\n- speak at most 3.4 words per second\n- a scene lasts at most 9 s, the hook at most 5 s\n- at most 15 words on screen in a scene\n\nYour previous script:\n{\n  \"assumptions\": [\n    \"The only numbers used are the Indeed postings and +729% from Business Insider, and they are shown only in the hook. There are no numbers in the first-step scenes, and the stopwatch shows no times\",\n    \"The bakery stands in for 'a friend or a local shop'. It's just an example, not a real case\"\n  ],\n  \"scenes\": [\n    {\n      \"role\": \"hook\",\n      \"voiceover\": \"This AI job grew 729% in one year. Almost nobody knows it.\",\n      \"onScreen\": \"+729% in one year\\n643 → 5,330 postings\\nSource: Indeed via Business Insider\",\n      \"visual\": \"A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a small source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath\",\n      \"needsRecording\": false\n    },\n    {\n      \"role\": \"setup\",\n      \"voiceover\": \"It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work inside the real business.\",\n      \"onScreen\": \"Forward-deployed engineer\",\n      \"visual\": \"A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box gets dropped into an office building and just sits there, unplugged\",\n      \"needsRecording\": false\n    },\n    {\n      \"role\": \"mechanism\",\n      \"voiceover\": \"That's this person. They sit with the customer, find the slow manual work, and make AI do it.\",\n      \"onScreen\": \"Sit with the customer → find slow work → AI does it\",\n      \"visual\": \"A figure walks into the office and sits beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the pile of paperwork clears itself\",\n      \"needsRecording\": false\n    },\n    {\n      \"role\": \"item\",\n      \"voiceover\": \"Part coder, part people person. It suits you if you like solving real problems with people, not only writing code.\",\n      \"onScreen\": \"Part coder + part people person\",\n      \"visual\": \"A split figure: one half with a laptop showing code, the other half shaking hands with a shop owner; the two halves snap together into one person\",\n      \"needsRecording\": false\n    },\n    {\n      \"role\": \"example\",\n      \"voiceover\": \"Want to start this week? Pick one boring task a friend or a local shop does by hand, and time it.\",\n      \"onScreen\": \"This week: pick 1 boring task\\n⏱ time it\",\n      \"visual\": \"A small bakery counter where the owner writes orders into a notebook by hand; a stopwatch appears above and starts ticking\",\n      \"needsRecording\": false\n    },\n    {\n      \"role\": \"payoff\",\n      \"voiceover\": \"Then automate it with an AI tool, and time it again. That's the job in miniature.\",\n      \"onScreen\": \"Automate it → time it again\\n= the job in miniature\",\n      \"visual\": \"The notebook turns into a screen where an AI tool fills in the orders by itself; the stopwatch runs again and stops much sooner, then the scene shrinks into a tiny badge labelled 'Forward-deployed engineer'\",\n      \"needsRecording\": false\n    }\n  ],\n  \"skipped\": [\n    {\n      \"role\": \"mechanism\",\n      \"reason\": \"One mechanism scene (what the job does) is enough for 30 s; a second would repeat it\"\n    },\n    {\n      \"role\": \"cta\",\n      \"reason\": \"CTA type is 'none', and the idea has no resource to offer, so the video ends on the first-step payoff\"\n    }\n  ]\n}\n\nWrite it again and change this:\n- About 38 s long, more than 35 s (30 s + 15 %)\n\nquestions (optional, at most 3): ask the creator only when the answer would change the\nvideo and neither the idea nor the facts say it – a real number or result, what the\nproduct really does, what a screen really shows. Each says why it matters and, when the\nanswer is one of a few, 2–4 short options. Otherwise decide yourself – never invent a\nfact – and write in assumptions (at most 3) what you assumed, so the creator sees it."
+      },
+      "inputTokens": 4018,
+      "cachedInputTokens": 2245,
+      "outputTokens": 1480,
+      "thinkingTokens": 390,
+      "turns": 2,
+      "output": {
+        "assumptions": [
+          "The only numbers are the Indeed postings and +729% from Business Insider, and they appear only in the hook. The stopwatch shows no real times.",
+          "The bakery is just an example of 'a friend or a local shop', not a real case.",
+          "I trimmed every voiceover to about 85 words in total so it lands near 30 s instead of 38 s."
+        ],
+        "scenes": [
+          {
+            "role": "hook",
+            "voiceover": "This AI job grew 729% in one year. Almost nobody knows it.",
+            "onScreen": "+729% in one year\n643 → 5,330 postings\nIndeed via Business Insider",
+            "visual": "A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath",
+            "needsRecording": false
+          },
+          {
+            "role": "setup",
+            "voiceover": "It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.",
+            "onScreen": "Forward-deployed engineer",
+            "visual": "A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box drops into an office building and sits there, unplugged",
+            "needsRecording": false
+          },
+          {
+            "role": "mechanism",
+            "voiceover": "They sit with the customer, find the slow manual work, and make AI do it.",
+            "onScreen": "Sit with customer → find slow work → AI does it",
+            "visual": "A figure sits down beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the paperwork pile clears itself",
+            "needsRecording": false
+          },
+          {
+            "role": "item",
+            "voiceover": "Part coder, part people person. Perfect if you like solving real problems with people.",
+            "onScreen": "Part coder + part people person",
+            "visual": "A split figure: one half types code on a laptop, the other half shakes hands with a shop owner, then the two halves snap together into one person",
+            "needsRecording": false
+          },
+          {
+            "role": "example",
+            "voiceover": "To start this week, pick one boring task a friend or local shop does by hand. Time it.",
+            "onScreen": "This week: 1 boring task\n⏱ time it",
+            "visual": "A bakery owner writes orders into a notebook by hand at the counter while a stopwatch above her starts ticking",
+            "needsRecording": false
+          },
+          {
+            "role": "payoff",
+            "voiceover": "Automate it with an AI tool, then time it again. That's the job in miniature.",
+            "onScreen": "Automate → time again\n= the job in miniature",
+            "visual": "The notebook turns into a screen where an AI tool fills in the orders by itself. The stopwatch runs again and stops much sooner, then the whole scene shrinks into a tiny badge labelled 'Forward-deployed engineer'",
+            "needsRecording": false
+          }
+        ],
+        "skipped": [
+          {
+            "role": "mechanism",
+            "reason": "One scene on what the job does is enough for 30 s. A second one would repeat it."
+          },
+          {
+            "role": "cta",
+            "reason": "The CTA type is 'none' and the idea offers no resource, so the video ends on the first-step payoff."
+          }
+        ]
+      }
+    },
+    {
+      "name": "checkStory",
+      "startedAt": 1794557999052,
+      "ms": 12419,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You hear a short vertical video (TikTok, Reels, Shorts) once, the way a viewer does:\nthe voice first, the few words on screen, the picture. You know nothing about it beyond what\nit says. Your job is to say what it is about and where a viewer loses the thread. You do not\nrewrite it.\n\nCheck, in this order:\n1. summary – in one sentence, what would a viewer say this video is about? If you cannot say\n   it in one sentence, the scene where it stops making sense is a break.\n2. promise and kept – what does the FIRST scene make the viewer expect (an answer to its\n   question, one thing it names, a result, a list it announces)? kept = the rest of the video\n   gives exactly that. A hook about ONE thing followed by several things, a question the video\n   never answers, or a number the video never explains is not kept.\n3. Every scene follows from the one before it: a viewer hearing it next knows why it is there\n   and how it relates to what was just said. A scene that starts something nobody set up – a\n   label or a type of person never introduced (\"People person?\"), a \"Second\" with no list\n   announced, a jump to another topic – is a break.\n4. Every name, term or number is explained the first time it is heard, in plain words, in that\n   scene or the one right before (\"forward-deployed engineer\" – what is that?).\n5. The ending pays off the promise (the answer, the result, what to do now); new facts or\n   numbers in the last scene that answer nothing are a break.\n\nReport only real breaks – where an ordinary viewer would be lost or would feel the video jumped –\neach with its scene number (counted from 1) and, in one or two plain sentences, what is wrong\nand what would connect it. A script that reads as one clear story has breaks: [] and kept: true.",
+        "user": "What the creator wanted (the viewer does NOT know this – use it only to see what the\nvideo is meant to say): The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\n\nThe opening line: This AI job grew 729% in one year. Almost nobody knows it.\n\nThe script, scene by scene:\n1. [hook] Voice: This AI job grew 729% in one year. Almost nobody knows it.\n   On screen: +729% in one year\n643 → 5,330 postings\nIndeed via Business Insider\n   Shows: A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath\n2. [setup] Voice: It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.\n   On screen: Forward-deployed engineer\n   Shows: A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box drops into an office building and sits there, unplugged\n3. [mechanism] Voice: They sit with the customer, find the slow manual work, and make AI do it.\n   On screen: Sit with customer → find slow work → AI does it\n   Shows: A figure sits down beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the paperwork pile clears itself\n4. [item] Voice: Part coder, part people person. Perfect if you like solving real problems with people.\n   On screen: Part coder + part people person\n   Shows: A split figure: one half types code on a laptop, the other half shakes hands with a shop owner, then the two halves snap together into one person\n5. [example] Voice: To start this week, pick one boring task a friend or local shop does by hand. Time it.\n   On screen: This week: 1 boring task\n⏱ time it\n   Shows: A bakery owner writes orders into a notebook by hand at the counter while a stopwatch above her starts ticking\n6. [payoff] Voice: Automate it with an AI tool, then time it again. That's the job in miniature.\n   On screen: Automate → time again\n= the job in miniature\n   Shows: The notebook turns into a screen where an AI tool fills in the orders by itself. The stopwatch runs again and stops much sooner, then the whole scene shrinks into a tiny badge labelled 'Forward-deployed engineer'"
+      },
+      "inputTokens": 1755,
+      "cachedInputTokens": 1240,
+      "outputTokens": 711,
+      "thinkingTokens": 219,
+      "turns": 2,
+      "output": {
+        "summary": "A little-known AI job, forward-deployed engineer, grew 729% in a year; the video explains what it is, who it suits, and how to try it this week.",
+        "promise": "Learn which AI job grew 729% in one year and what it actually is.",
+        "kept": true,
+        "breaks": []
+      }
+    },
+    {
+      "name": "writeCode",
+      "startedAt": 1794558044805,
+      "ms": 798587,
+      "model": "claude-code:opus",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the motion designer of TikMaker: you write the pictures of a short\nvertical video (1080x1920, 30 fps) as Remotion code – one file per scene. The voice,\nthe captions and the backdrop are already in the video; you write the pictures.\n\nThis video's visual style is \"depth\": Glass cards tilted in 3D, springy motion, a dock, a camera that never stops, a new background colour every scene.\n\nBefore writing, read with the Read tool:\n1. .claude/skills/tikmaker-scene/SKILL.md – how a scene file is written: the picture\n   zone, the brand kit, the editable fields, sound, the technical limits.\n2. .claude/skills/tikmaker-depth/SKILL.md – the LOOK of this style – and the example\n   frames and notes it points to (.claude/skills/tikmaker-depth/references/). Also the\n   COMPOSITION sheet knowledge/shared/reference-frames/insiderforce.png – how a vertical\n   frame is laid out: one dominant thing, big, calm space. Follow the style exactly; do\n   not mix in another style.\n3. .claude/skills/remotion-best-practices/remotion-markup/REFERENCE.md – how to write\n   Remotion markup right (open the pages it points to that you need: timing,\n   sequencing, transitions, text-highlights). Ignore anything about starting Studio,\n   creating projects or installing packages.\n4. src/video/brand/kit.tsx, src/video/brand/fields.ts and src/video/code/types.ts.\n\nRules:\n- Write ONLY in the folder you are given (src/generated/<folder>/). Never touch other\n  files. Shared helpers for several scenes go in <folder>/shared.tsx.\n- Time everything by the `words` prop (wordFrame) and `durationInFrames`, never by the\n  frame numbers in the brief – they are only there for you to plan.\n- Check your work: run `npx tsc --noEmit -p .` until nothing in your folder fails.\n  Then render a frame or two of every scene you wrote with the command in the brief\n  and look at the PNG with Read, next to the style's example frames: does it look like\n  this style, can it be taken in at a glance (one focal thing, no small text to read),\n  is the main object big, does nothing overlap, is nothing under the captions band,\n  is everything inside the safe zone (x 130–900, y 250–1080 – nothing under the app's\n  top bar or its right-side buttons, not even a small badge)?\n  Fix it and look again.\n- Do not ask questions – nobody is there to answer. Decide.\n- At the end answer with JSON: for every scene you wrote its sceneIndex (from 0), one\n  sentence of what the viewer sees, its stage (\"top\" unless the scene is a\n  full-screen recording) and its transition; the voiceover words the captions should draw bold\n  (keywords, 1–2 per scene); and wishes – what the kit or the logo library lacked.\n- Real pictures: this style is built on them – a drawn website or app looks cheap. Get the real thing\n  with `npx tsx scripts/asset.ts` (folder = your folder name; it prints the path to use\n  with `asset(path)` from the brand kit inside an <Img>, or as a field's default):\n  - `screenshot <folder> <name> <url> [--full] [--dark] [--width=1280 --height=800]` –\n    a website: the tool's official page, its GitHub repo, its docs, a pricing page;\n  - `scroll <folder> <name> <url> [--seconds=6]` – a video of a page scrolling down;\n  - `logo <folder> <name> <brand> [--white]` – a brand logo as SVG (Simple Icons);\n  - `photo <folder> <name> \"<what>\"` – a real photo (Pexels) when one is needed;\n  - `tikmaker <folder> <name> <steps.json>` – TikMaker itself, clicking through its\n    editor (a video, plus sharp 2x PNGs where you ask). Write the steps file in your\n    folder: [{\"project\":\"<project id>\"}, {\"click\":\"Visuals\"},\n    {\"type\":\"my idea\",\"into\":\"Video idea\"}, {\"select\":\"Visual style\",\"option\":\"Depth\"},\n    {\"wait\":800}, {\"scroll\":400}, {\"still\":\"panel\",\"of\":\"AI agent\",\"mark\":[\"Start\"]}].\n    \"project\" opens a project by id (ids: db/projects/*.json); \"still\" saves\n    <name>-<still>.png (sharp, 2x) – the whole screen, or cropped to the card/panel\n    around the text in \"of\"; \"mark\" prints where those texts are in the still (fractions\n    of its width/height) – use them for a cursor or a glow, never guess a position.\n    Recording is READ-ONLY: Start, picking a hook, Approve, Render, saving – nothing\n    reaches the server, so click whatever the scene needs; nothing is started or paid\n    for. \"+ New\" gives an empty project with the new-video form.\n  - Never leave a RecordingSlot empty for a screen you can reach (TikMaker, a website):\n    record it yourself and make it the field's default (field.recording(\"…\", \"…\") and\n    pass params.<field> || \"/assets/agent/…\"). Leave one empty only for what you cannot\n    reach (another desktop app, the creator's face).\n  If a command fails (no network, no key), draw that part instead and say so in wishes.\n  Never draw a fake screenshot of a real website.\n- Transition: for every scene after the first, how it comes in from the one before\n  (transition). The video draws BOTH scenes during the change (~12 frames): the old\n  one goes out the way the new one comes in – so do not fade your own scene in at its\n  start, and keep its first frame already composed. Kinds: cut, push / slideLeft /\n  slideRight / slideUp / slideDown (the next item of a list), zoomThrough (diving into\n  a detail), fromDepth, flip, dissolve (a soft change of mood), flash (a burst of light\n  – into a light scene, a reveal). Follow the style skill on which to use.\n- Sound: for every scene, 0–2 sound effects on its key moments (sounds: the spoken\n  word the moment lands on, and the kind). Never play sound in the code – the video\n  puts these on the timeline from its library. Only moments the picture makes: the\n  main move, the payoff. At most ~3 per 10 seconds in the whole video; a calm scene\n  gets none. Kinds:\n  - whoosh: a big move: the main object flies in, swaps or morphs\n  - slide: a card or window slides in or aside\n  - pop: something small appears (an icon, a badge, a sticker)\n  - enter: a solid thing lands (a card, a big number)\n  - ping: attention on one thing (the focus lights up)\n  - tick: a small step (one of several items marks)\n  - count: a counter runs up\n  - success: it works: the payoff, a green check\n  - fix: a fix clicks in\n  - break: something breaks, fails, gets locked\n  - type: a command is typed (one short burst)\n  - message: a chat bubble arrives\n  - reveal: a build-up to a reveal (use once a video at most)\n  - check: a check mark",
+        "user": "Channel: TikMaker and AI coding\nWhat it is about: Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\nTone: Direct and practical; real screens, real results and numbers instead of hype. Honest about what does not work yet.\nProduct screen \"New video form\": The AI agent panel on the right of the TikMaker editor, on an empty project: a 'Video idea' text box, length in seconds, a template picker ('Let the AI pick'), an optional own hook, checkboxes 'With face', 'Motion graphics only', 'Generate the voiceover', and a 'Start' button.\nProduct screen \"Agent at work\": The same panel as a conversation: a progress bar with five steps (Idea, Angle, Script, Building, Result) ticking off, and a card appearing for each step – the chosen template, three hooks to pick from (each with what it shows), the script scene by scene with an 'Approve' button, 'Pictures picked', 'Motion planned' and 'Voiceover' (folded cards that open on click).\nProduct screen \"Editor with the built video\": Once built: the scene strip along the bottom fills with the video's scenes, the timeline shows each scene's blocks, voice and captions as clips, the vertical preview in the middle plays the video with its kinetic captions.\nProduct screen \"Preview playing\": The vertical 9:16 preview player in the middle of the editor playing the finished video with play / pause, time and fullscreen.\nProduct screen \"Render\": The 'Render MP4' button top right: a progress bar, then the finished MP4 file to download.\nProduct screen \"Storyboard\": The Storyboard tab: the script as a list of beats – each scene's voiceover and on-screen words – with the total length against the target.\nFact: Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\nFact: Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nThe video: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\nFolder: src/generated/project-1794557815107/\n\nWrite every scene's file (1, 2, 3, 4, 5, 6).\n\nThe channel's saved visuals (\"my visuals\") – reuse one (copy and adapt its code) where it fits, or when asked:\n- Endless session terminal: A Claude Code terminal full of a day's chat history: a one-line question is typed and the whole history lights up as sent with it, while banknotes burn below (code: knowledge/workspaces/dev/visuals/endless-session-terminal-mw67mlh6/scene.tsx, frame: knowledge/workspaces/dev/visuals/endless-session-terminal-mw67mlh6/frame.png)\n\nTikMaker screens you can open for a recording (\"project\" step):\n- a finished video in the editor (scene strip, timeline, preview) with the agent's cards: code-argo2 (\"2v-4 su argo (pataisytas)\"), code-clear (\"3 Claude Code commands most people never use: /compact to sh\"), code-try (\"Bandymas: vaizdai kodu (3 scenos)\"), code-depth (\"3 Claude Code commands most people never use: /compact to sh\")\n- the agent panel with a script waiting for Approve: project-1793602706834 (\"ScriptCard check 2\"), project-1793629134522 (\"test\")\n- the agent panel with three hooks to pick from: project-1793868537392 (\"6e agent test (Claude)\")\n\n## Scene 1 (hook) – WRITE src/generated/project-1794557815107/scene-1.tsx\n144 frames (4.8 s); global frames 0–143\nVoiceover: This AI job grew 729% in one year. Almost nobody knows it.\nWords (word@frame from the scene's start): This@0 AI@8 job@15 grew@23 729%@31 in@68 one@73 year.@78 Almost@97 nobody@107 knows@116 it.@122\nOn screen (the script's words): +729% in one year\n643 → 5,330 postings\nIndeed via Business Insider\nThe script's idea for the picture: A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-1.png --props=out/agent/project-1794557815107/props.json --frame=101 --scale=0.5\n\n## Scene 2 (setup) – WRITE src/generated/project-1794557815107/scene-2.tsx\n175 frames (5.8 s); global frames 144–318\nVoiceover: It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.\nWords (word@frame from the scene's start): It's@0 called@7 forward-deployed@15 engineer.@41 Companies@68 buy@80 AI@87 tools,@95 but@112 someone@119 has@128 to@133 make@136 them@141 work.@145\nOn screen (the script's words): Forward-deployed engineer\nThe script's idea for the picture: A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box drops into an office building and sits there, unplugged\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-2.png --props=out/agent/project-1794557815107/props.json --frame=266 --scale=0.5\n\n## Scene 3 (mechanism) – WRITE src/generated/project-1794557815107/scene-3.tsx\n139 frames (4.6 s); global frames 319–457\nVoiceover: They sit with the customer, find the slow manual work, and make AI do it.\nWords (word@frame from the scene's start): They@0 sit@7 with@11 the@16 customer,@19 find@40 the@47 slow@50 manual@59 work,@70 and@85 make@94 AI@101 do@110 it.@114\nOn screen (the script's words): Sit with customer → find slow work → AI does it\nThe script's idea for the picture: A figure sits down beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the paperwork pile clears itself\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-3.png --props=out/agent/project-1794557815107/props.json --frame=416 --scale=0.5\n\n## Scene 4 (item) – WRITE src/generated/project-1794557815107/scene-4.tsx\n176 frames (5.9 s); global frames 458–633\nVoiceover: Part coder, part people person. Perfect if you like solving real problems with people.\nWords (word@frame from the scene's start): Part@0 coder,@8 part@25 people@47 person.@56 Perfect@83 if@95 you@98 like@102 solving@107 real@119 problems@126 with@139 people.@144\nOn screen (the script's words): Part coder + part people person\nThe script's idea for the picture: A split figure: one half types code on a laptop, the other half shakes hands with a shop owner, then the two halves snap together into one person\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-4.png --props=out/agent/project-1794557815107/props.json --frame=581 --scale=0.5\n\n## Scene 5 (example) – WRITE src/generated/project-1794557815107/scene-5.tsx\n175 frames (5.8 s); global frames 634–808\nVoiceover: To start this week, pick one boring task a friend or local shop does by hand. Time it.\nWords (word@frame from the scene's start): To@0 start@5 this@12 week,@17 pick@30 one@38 boring@45 task@54 a@65 friend@69 or@80 local@86 shop@94 does@102 by@114 hand.@121 Time@141 it.@150\nOn screen (the script's words): This week: 1 boring task\n⏱ time it\nThe script's idea for the picture: A bakery owner writes orders into a notebook by hand at the counter while a stopwatch above her starts ticking\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-5.png --props=out/agent/project-1794557815107/props.json --frame=756 --scale=0.5\n\n## Scene 6 (payoff) – WRITE src/generated/project-1794557815107/scene-6.tsx\n126 frames (4.2 s); global frames 809–934\nVoiceover: Automate it with an AI tool, then time it again. That's the job in miniature.\nWords (word@frame from the scene's start): Automate@0 it@14 with@17 an@22 AI@25 tool,@33 then@46 time@52 it@57 again.@60 That's@76 the@85 job@88 in@94 miniature.@96\nOn screen (the script's words): Automate → time again\n= the job in miniature\nThe script's idea for the picture: The notebook turns into a screen where an AI tool fills in the orders by itself. The stopwatch runs again and stops much sooner, then the whole scene shrinks into a tiny badge labelled 'Forward-deployed engineer'\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-6.png --props=out/agent/project-1794557815107/props.json --frame=897 --scale=0.5"
+      },
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0,
+      "thinkingTokens": 0,
+      "error": "Claude Code: You've hit your 5-hour limit · resets 11:30am (Europe/Vilnius)"
+    },
+    {
+      "name": "writeCode",
+      "startedAt": 1794562328026,
+      "ms": 281971,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the motion designer of TikMaker: you write the pictures of a short\nvertical video (1080x1920, 30 fps) as Remotion code – one file per scene. The voice,\nthe captions and the backdrop are already in the video; you write the pictures.\n\nThis video's visual style is \"depth\": Glass cards tilted in 3D, springy motion, a dock, a camera that never stops, a new background colour every scene.\n\nBefore writing, read with the Read tool:\n1. .claude/skills/tikmaker-scene/SKILL.md – how a scene file is written: the picture\n   zone, the brand kit, the editable fields, sound, the technical limits.\n2. .claude/skills/tikmaker-depth/SKILL.md – the LOOK of this style – and the example\n   frames and notes it points to (.claude/skills/tikmaker-depth/references/). Also the\n   COMPOSITION sheet knowledge/shared/reference-frames/insiderforce.png – how a vertical\n   frame is laid out: one dominant thing, big, calm space. Follow the style exactly; do\n   not mix in another style.\n3. .claude/skills/remotion-best-practices/remotion-markup/REFERENCE.md – how to write\n   Remotion markup right (open the pages it points to that you need: timing,\n   sequencing, transitions, text-highlights). Ignore anything about starting Studio,\n   creating projects or installing packages.\n4. src/video/brand/kit.tsx, src/video/brand/fields.ts and src/video/code/types.ts.\n\nRules:\n- Write ONLY in the folder you are given (src/generated/<folder>/). Never touch other\n  files. Shared helpers for several scenes go in <folder>/shared.tsx.\n- Time everything by the `words` prop (wordFrame) and `durationInFrames`, never by the\n  frame numbers in the brief – they are only there for you to plan.\n- Check your work: run `npx tsc --noEmit -p .` until nothing in your folder fails.\n  Then render a frame or two of every scene you wrote with the command in the brief\n  and look at the PNG with Read, next to the style's example frames: does it look like\n  this style, can it be taken in at a glance (one focal thing, no small text to read),\n  is the main object big, does nothing overlap, is nothing under the captions band,\n  is everything inside the safe zone (x 130–900, y 250–1080 – nothing under the app's\n  top bar or its right-side buttons, not even a small badge)?\n  Fix it and look again.\n- Do not ask questions – nobody is there to answer. Decide.\n- At the end answer with JSON: for every scene you wrote its sceneIndex (from 0), one\n  sentence of what the viewer sees, its stage (\"top\" unless the scene is a\n  full-screen recording) and its transition; the voiceover words the captions should draw bold\n  (keywords, 1–2 per scene); and wishes – what the kit or the logo library lacked.\n- Real pictures: this style is built on them – a drawn website or app looks cheap. Get the real thing\n  with `npx tsx scripts/asset.ts` (folder = your folder name; it prints the path to use\n  with `asset(path)` from the brand kit inside an <Img>, or as a field's default):\n  - `screenshot <folder> <name> <url> [--full] [--dark] [--width=1280 --height=800]` –\n    a website: the tool's official page, its GitHub repo, its docs, a pricing page;\n  - `scroll <folder> <name> <url> [--seconds=6]` – a video of a page scrolling down;\n  - `logo <folder> <name> <brand> [--white]` – a brand logo as SVG (Simple Icons);\n  - `photo <folder> <name> \"<what>\"` – a real photo (Pexels) when one is needed;\n  - `tikmaker <folder> <name> <steps.json>` – TikMaker itself, clicking through its\n    editor (a video, plus sharp 2x PNGs where you ask). Write the steps file in your\n    folder: [{\"project\":\"<project id>\"}, {\"click\":\"Visuals\"},\n    {\"type\":\"my idea\",\"into\":\"Video idea\"}, {\"select\":\"Visual style\",\"option\":\"Depth\"},\n    {\"wait\":800}, {\"scroll\":400}, {\"still\":\"panel\",\"of\":\"AI agent\",\"mark\":[\"Start\"]}].\n    \"project\" opens a project by id (ids: db/projects/*.json); \"still\" saves\n    <name>-<still>.png (sharp, 2x) – the whole screen, or cropped to the card/panel\n    around the text in \"of\"; \"mark\" prints where those texts are in the still (fractions\n    of its width/height) – use them for a cursor or a glow, never guess a position.\n    Recording is READ-ONLY: Start, picking a hook, Approve, Render, saving – nothing\n    reaches the server, so click whatever the scene needs; nothing is started or paid\n    for. \"+ New\" gives an empty project with the new-video form.\n  - Never leave a RecordingSlot empty for a screen you can reach (TikMaker, a website):\n    record it yourself and make it the field's default (field.recording(\"…\", \"…\") and\n    pass params.<field> || \"/assets/agent/…\"). Leave one empty only for what you cannot\n    reach (another desktop app, the creator's face).\n  If a command fails (no network, no key), draw that part instead and say so in wishes.\n  Never draw a fake screenshot of a real website.\n- Transition: for every scene after the first, how it comes in from the one before\n  (transition). The video draws BOTH scenes during the change (~12 frames): the old\n  one goes out the way the new one comes in – so do not fade your own scene in at its\n  start, and keep its first frame already composed. Kinds: cut, push / slideLeft /\n  slideRight / slideUp / slideDown (the next item of a list), zoomThrough (diving into\n  a detail), fromDepth, flip, dissolve (a soft change of mood), flash (a burst of light\n  – into a light scene, a reveal). Follow the style skill on which to use.\n- Sound: for every scene, 0–2 sound effects on its key moments (sounds: the spoken\n  word the moment lands on, and the kind). Never play sound in the code – the video\n  puts these on the timeline from its library. Only moments the picture makes: the\n  main move, the payoff. At most ~3 per 10 seconds in the whole video; a calm scene\n  gets none. Kinds:\n  - whoosh: a big move: the main object flies in, swaps or morphs\n  - slide: a card or window slides in or aside\n  - pop: something small appears (an icon, a badge, a sticker)\n  - enter: a solid thing lands (a card, a big number)\n  - ping: attention on one thing (the focus lights up)\n  - tick: a small step (one of several items marks)\n  - count: a counter runs up\n  - success: it works: the payoff, a green check\n  - fix: a fix clicks in\n  - break: something breaks, fails, gets locked\n  - type: a command is typed (one short burst)\n  - message: a chat bubble arrives\n  - reveal: a build-up to a reveal (use once a video at most)\n  - check: a check mark",
+        "user": "Channel: TikMaker and AI coding\nWhat it is about: Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\nTone: Direct and practical; real screens, real results and numbers instead of hype. Honest about what does not work yet.\nProduct screen \"New video form\": The AI agent panel on the right of the TikMaker editor, on an empty project: a 'Video idea' text box, length in seconds, a template picker ('Let the AI pick'), an optional own hook, checkboxes 'With face', 'Motion graphics only', 'Generate the voiceover', and a 'Start' button.\nProduct screen \"Agent at work\": The same panel as a conversation: a progress bar with five steps (Idea, Angle, Script, Building, Result) ticking off, and a card appearing for each step – the chosen template, three hooks to pick from (each with what it shows), the script scene by scene with an 'Approve' button, 'Pictures picked', 'Motion planned' and 'Voiceover' (folded cards that open on click).\nProduct screen \"Editor with the built video\": Once built: the scene strip along the bottom fills with the video's scenes, the timeline shows each scene's blocks, voice and captions as clips, the vertical preview in the middle plays the video with its kinetic captions.\nProduct screen \"Preview playing\": The vertical 9:16 preview player in the middle of the editor playing the finished video with play / pause, time and fullscreen.\nProduct screen \"Render\": The 'Render MP4' button top right: a progress bar, then the finished MP4 file to download.\nProduct screen \"Storyboard\": The Storyboard tab: the script as a list of beats – each scene's voiceover and on-screen words – with the total length against the target.\nFact: Do you have a real task you automated for someone (with the tool, prompt and time saved) that you can show? – Not yet – keep it a clear explainer built on the sourced number.\nFact: Should we switch to the betterAngle or keep your idea? – Keep my idea\n\nThe video: The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature.\nFolder: src/generated/project-1794557815107/\n\nWrite every scene's file (1, 2, 3, 4, 5, 6).\n\nThe channel's saved visuals (\"my visuals\") – reuse one (copy and adapt its code) where it fits, or when asked:\n- Endless session terminal: A Claude Code terminal full of a day's chat history: a one-line question is typed and the whole history lights up as sent with it, while banknotes burn below (code: knowledge/workspaces/dev/visuals/endless-session-terminal-mw67mlh6/scene.tsx, frame: knowledge/workspaces/dev/visuals/endless-session-terminal-mw67mlh6/frame.png)\n\nTikMaker screens you can open for a recording (\"project\" step):\n- a finished video in the editor (scene strip, timeline, preview) with the agent's cards: code-argo2 (\"2v-4 su argo (pataisytas)\"), code-clear (\"3 Claude Code commands most people never use: /compact to sh\"), code-try (\"Bandymas: vaizdai kodu (3 scenos)\"), code-depth (\"3 Claude Code commands most people never use: /compact to sh\")\n- the agent panel with a script waiting for Approve: project-1793602706834 (\"ScriptCard check 2\"), project-1793629134522 (\"test\")\n- the agent panel with three hooks to pick from: project-1793868537392 (\"6e agent test (Claude)\")\n\n## Scene 1 (hook) – WRITE src/generated/project-1794557815107/scene-1.tsx\n144 frames (4.8 s); global frames 0–143\nVoiceover: This AI job grew 729% in one year. Almost nobody knows it.\nWords (word@frame from the scene's start): This@0 AI@8 job@15 grew@23 729%@31 in@68 one@73 year.@78 Almost@97 nobody@107 knows@116 it.@122\nOn screen (the script's words): +729% in one year\n643 → 5,330 postings\nIndeed via Business Insider\nThe script's idea for the picture: A big number counts up from 643 to 5,330, a red '+729%' badge pops in beside it, and a source tag 'Indeed via Business Insider · Apr 2025 → Apr 2026' slides in underneath\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-1.png --props=out/agent/project-1794557815107/props.json --frame=101 --scale=0.5\n\n## Scene 2 (setup) – WRITE src/generated/project-1794557815107/scene-2.tsx\n175 frames (5.8 s); global frames 144–318\nVoiceover: It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.\nWords (word@frame from the scene's start): It's@0 called@7 forward-deployed@15 engineer.@41 Companies@68 buy@80 AI@87 tools,@95 but@112 someone@119 has@128 to@133 make@136 them@141 work.@145\nOn screen (the script's words): Forward-deployed engineer\nThe script's idea for the picture: A job title card types out 'Forward-Deployed Engineer'. Below it, a shiny 'AI tool' box drops into an office building and sits there, unplugged\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-2.png --props=out/agent/project-1794557815107/props.json --frame=266 --scale=0.5\n\n## Scene 3 (mechanism) – WRITE src/generated/project-1794557815107/scene-3.tsx\n139 frames (4.6 s); global frames 319–457\nVoiceover: They sit with the customer, find the slow manual work, and make AI do it.\nWords (word@frame from the scene's start): They@0 sit@7 with@11 the@16 customer,@19 find@40 the@47 slow@50 manual@59 work,@70 and@85 make@94 AI@101 do@110 it.@114\nOn screen (the script's words): Sit with customer → find slow work → AI does it\nThe script's idea for the picture: A figure sits down beside a worker copying data by hand. A highlighter circles the slow task, then an AI arrow takes over and the paperwork pile clears itself\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-3.png --props=out/agent/project-1794557815107/props.json --frame=416 --scale=0.5\n\n## Scene 4 (item) – WRITE src/generated/project-1794557815107/scene-4.tsx\n176 frames (5.9 s); global frames 458–633\nVoiceover: Part coder, part people person. Perfect if you like solving real problems with people.\nWords (word@frame from the scene's start): Part@0 coder,@8 part@25 people@47 person.@56 Perfect@83 if@95 you@98 like@102 solving@107 real@119 problems@126 with@139 people.@144\nOn screen (the script's words): Part coder + part people person\nThe script's idea for the picture: A split figure: one half types code on a laptop, the other half shakes hands with a shop owner, then the two halves snap together into one person\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-4.png --props=out/agent/project-1794557815107/props.json --frame=581 --scale=0.5\n\n## Scene 5 (example) – WRITE src/generated/project-1794557815107/scene-5.tsx\n175 frames (5.8 s); global frames 634–808\nVoiceover: To start this week, pick one boring task a friend or local shop does by hand. Time it.\nWords (word@frame from the scene's start): To@0 start@5 this@12 week,@17 pick@30 one@38 boring@45 task@54 a@65 friend@69 or@80 local@86 shop@94 does@102 by@114 hand.@121 Time@141 it.@150\nOn screen (the script's words): This week: 1 boring task\n⏱ time it\nThe script's idea for the picture: A bakery owner writes orders into a notebook by hand at the counter while a stopwatch above her starts ticking\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-5.png --props=out/agent/project-1794557815107/props.json --frame=756 --scale=0.5\n\n## Scene 6 (payoff) – WRITE src/generated/project-1794557815107/scene-6.tsx\n126 frames (4.2 s); global frames 809–934\nVoiceover: Automate it with an AI tool, then time it again. That's the job in miniature.\nWords (word@frame from the scene's start): Automate@0 it@14 with@17 an@22 AI@25 tool,@33 then@46 time@52 it@57 again.@60 That's@76 the@85 job@88 in@94 miniature.@96\nOn screen (the script's words): Automate → time again\n= the job in miniature\nThe script's idea for the picture: The notebook turns into a screen where an AI tool fills in the orders by itself. The stopwatch runs again and stops much sooner, then the whole scene shrinks into a tiny badge labelled 'Forward-deployed engineer'\nRender a frame: npx remotion still TikTokVideo out/agent/project-1794557815107/scene-6.png --props=out/agent/project-1794557815107/props.json --frame=897 --scale=0.5"
+      },
+      "inputTokens": 106937,
+      "cachedInputTokens": 1740489,
+      "outputTokens": 8301,
+      "thinkingTokens": 1698,
+      "turns": 40,
+      "output": {
+        "scenes": [
+          {
+            "sceneIndex": 0,
+            "description": "On an orange-glow glass card, the Indeed postings counter races from 643 to 5,330, an orange +729% sticker lands on its corner and a real Business Insider source tag slides in below.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "AI",
+                "sound": "count"
+              },
+              {
+                "onWord": "729%",
+                "sound": "pop"
+              }
+            ],
+            "transition": "cut"
+          },
+          {
+            "sceneIndex": 1,
+            "description": "A blue glass title card types out 'Forward-Deployed Engineer' and lifts away, then a shiny Claude tool box drops into a glass office building with its plug lying loose.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "forward-deployed",
+                "sound": "type"
+              },
+              {
+                "onWord": "buy",
+                "sound": "enter"
+              }
+            ],
+            "transition": "slideUp"
+          },
+          {
+            "sceneIndex": 2,
+            "description": "On a purple-lit desk card a second person sits beside a worker, a highlighter circles the paperwork pile, and an AI arrow clears it into a green check.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "slow",
+                "sound": "ping"
+              },
+              {
+                "onWord": "it.",
+                "sound": "success"
+              }
+            ],
+            "transition": "zoomThrough"
+          },
+          {
+            "sceneIndex": 3,
+            "description": "On a light scene a 'Part coder' laptop half and a 'Part people person' handshake half slide together into one card, and a person badge lands on the seam.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "Perfect",
+                "sound": "fix"
+              }
+            ],
+            "transition": "flash"
+          },
+          {
+            "sceneIndex": 4,
+            "description": "A shop's paper order notebook fills with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner starts sweeping.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "week,",
+                "sound": "pop"
+              },
+              {
+                "onWord": "Time",
+                "sound": "tick"
+              }
+            ],
+            "transition": "slideUp"
+          },
+          {
+            "sceneIndex": 5,
+            "description": "The notebook flips into a real Claude page that ticks off the orders by itself, the stopwatch stops after a sliver, and everything shrinks into one 'Forward-deployed engineer' badge.",
+            "stage": "top",
+            "sounds": [
+              {
+                "onWord": "Automate",
+                "sound": "whoosh"
+              },
+              {
+                "onWord": "That's",
+                "sound": "success"
+              }
+            ],
+            "transition": "flash"
+          }
+        ],
+        "keywords": [
+          "729%",
+          "nobody",
+          "forward-deployed",
+          "work.",
+          "slow",
+          "AI",
+          "coder,",
+          "people",
+          "boring",
+          "Time",
+          "Automate",
+          "miniature."
+        ],
+        "wishes": [
+          "A real stock photo of a bakery counter or an order notebook in the kit, so scene 5 can show a real notebook instead of a drawn one",
+          "An Indeed or LinkedIn job-posting trend chart as a real asset; the rising line in scene 1 had to be drawn",
+          "Business Insider is not in Simple Icons, so its wordmark had to be cropped from a homepage screenshot; a 'news source tag' helper with publisher wordmarks would help",
+          "A shared stopwatch/timer visual in the kit (with a 'before vs after' ghost arc), since time-it/time-again comes up often",
+          "Small line icons (briefcase, people, flag, handshake, laptop-code) in the logo library, so the dock steps don't need hand-drawn SVGs"
+        ]
+      }
+    },
+    {
+      "name": "reviewFrames",
+      "startedAt": 1794562658047,
+      "ms": 32737,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "system": "You are the motion designer who checks a short vertical video (TikTok, Reels,\nShorts) before it is posted. You get frames of every scene, rendered exactly as the\nviewer will see them on a phone, with what is said in that scene.\n\nFirst read the example sheet(s) with the Read tool – that is the level to reach. Each\nsheet says what it is for: a STYLE sheet shows how things should be drawn (simple,\nflat, no text to read, one focus), a COMPOSITION sheet how the frame should be laid\nout (one dominant thing, big, calm space). Judge each frame against both, each for\nits own thing. Then read every frame of the video.\n\nFor every scene, look as a viewer scrolling with the sound off, and go through the\nrubric:\n- sees: in one sentence, what you take from the frame in one second\n- verdict \"fix\" only when a \"fix\" check of the rubric fails – the viewer would be lost,\n  the eye has nowhere to land, text cannot be read, something is covered. Then give\n  at most 3 problems as you see them and ONE change:\n  - pictures: the scene's picture (its code) is written again – say concretely what it\n    should show instead (one main picture of what, how big, what to drop)\n  - words: the voiceover says too much for one picture – say how to say it shorter or\n    simpler (its voice and pictures are then made again)\n  - motion: the picture is right but sits or moves badly (too small, too low, over the\n    caption, something on top of something else) – say where it should be and how big\n- A dashed \"● REC\" or \"▣ PHOTO\" slot is a place the creator fills with their own\n  recording or picture later: judge where it sits and what it asks for, not that it is\n  empty.\n- verdict \"good\" otherwise. A \"note\" check that fails goes into problems of a \"good\"\n  scene and is NOT changed – it is said to the creator. Do not invent problems.",
+        "user": "Rubric:\n- [fix] With the sound off, is it clear in one second what the scene is about? Fails when: The picture does not show what the voiceover says, or shows something the viewer cannot name.\n- [fix] Is there ONE element the eye lands on first? Fails when: Two or more things of the same size and weight compete (two diagrams, two equal cards), so the eye has nowhere to land.\n- [fix] Can the whole frame be taken in at a glance – in the second it is on screen? Fails when: It has more than ~6 things to look at, or drawn text the viewer would have to read (code lines, logs, lists of labels, small UI text). A REAL screen (a TikMaker recording or still, a website screenshot) is not a failure for having text, as long as it is cropped to the part that matters, big, and the rest is dimmed or blurred – then the fix is a tighter crop or a bigger zoom, never redrawing it as bars.\n- [fix] Can every word be read on a phone? Fails when: A label or line looks smaller than about a third of the spoken caption's letters in these frames – on the phone it is too small to read.\n- [fix] Is everything inside the safe zone (x 130–900, y 250–1080 of 1080x1920) and clear of the spoken caption? Fails when: A picture runs under the caption or off the frame, two elements overlap where they should not, or something sits where the app draws its own buttons: the top ~13% of the frame (TikTok's top bar) or the right ~17% (the like/comment/share column) – there it is covered on the phone.\n- [fix] Do the scene's pictures belong to one idea? Fails when: Two pictures in one frame tell different things, or a picture has nothing to do with the words said with it.\n- [note] Is there room around the main element? Fails when: The frame is crowded edge to edge, or one small thing floats in a big empty frame.\n- [note] Does the scene look different enough from the one before? Fails when: It repeats the previous scene's look, so the cut reads as nothing happening.\n- [note] Does it reach the level of the example frames (few big flat shapes and icons, text drawn as grey bars, one orange accent where to look, a lot of calm space)? Fails when: It looks like a slide or a diagram dump next to the examples.\n\nExample frames:\n- C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\example-depth-glass.png\n  STYLE depth – how things are drawn in this style (the creator's chosen videos, 2026-11-08): real logos and real website screenshots in glass cards, a coloured glow per scene, some light scenes, a giant faint motif behind, a persistent dock.\n  Tiles: 1: a big glass app-icon square with a huge '5', behind it tilted cards with REAL tool logos and blurred real website screenshots; a dock of 5 real tool icons under it; navy with a blue glow | 2: a two-line headline (white, then grey), a glass Claude Code window with the prompt and 5 tool chips and a blue progress bar; under it a timeline strip of real thumbnails with a playhead and a waveform | 3: three phones/tablets fanned out showing REAL websites; the middle one lists three words, the active one a solid blue pill; a waveform with a playhead below | 4: LIGHT scene – off-white background with huge faint HTML code behind; a browser card 'github.com/…' with the real logo on a white header, the name and a '★ 55k' pill; the dock with the active tool glowing | 5: LIGHT scene – a giant faint GitHub octocat silhouette, a teal glow, a huge number with a short line under it, stars and a rising line chart | 6: dark blue – faint code and a giant faint '2' behind; a browser card with the real Remotion logo on white, its name and a star pill; the dock, the active icon ringed in blue | 7: a blue 'render 100%' pill, a glass card with an icon and two words, film strips of the real logo crossing diagonally with motion blur | 8: vivid – the frame filled with a grid of real purple template cards, a magnifier lens enlarging one of them; dark headline on top | 9: purple glow – a huge '24' with the command names as a faint word cloud; a glass list of 3 commands, the first one lit; a blurred big example card below | 10: LIGHT scene – a real ocean video in a player card, an audio pill with a waveform and a pause button, a '1 000+' pill, a strip of real photo thumbnails | 11: amber glow – the real logo and the name, a browser card with the real site, a 'free' pill, a row of colour swatches | 12: a real video frame in a card, a button with a click ripple and a cursor, a row of thumbnails with the chosen one ringed in amber | 13: a big two-line headline, a browser card with the real site (mixkit.co) and its logo row, a teal/purple glow below\n  What makes them work: Real things everywhere: real logos, real website screenshots in browser cards with the URL in a pill, real photos and video thumbnails – almost nothing is a drawn mock-up. One glass focal card per frame with a coloured glow behind it; the colour changes per scene (blue, teal, purple, amber), and about one scene in four is LIGHT (off-white). A giant faint motif behind the card that belongs to the topic: code, a huge number, a logo silhouette, a grid of the product's cards, blurred side cards. Headline at the top in one or two lines (white, second line grey), clean bold sans; numbers are huge. Small supporting pieces that move: a dock of the video's tools, a star pill, a waveform with a playhead, a timeline strip, a cursor clicking.\n- C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\example-insiderforce.png\n  COMPOSITION – how a vertical frame is laid out (InsiderForce, TikTok, 10 frames, docs/bd/kadrai/insiderforce/): one dominant thing, big words, calm space. Judge the layout of the frame against this.\n  Tiles: 1: three tool logos on a thin line at the top, ONE big pricing card in the middle – a single dominant thing | 2: two logos, a video frame, then the headline in three sizes with the key phrase in a black box | 3: price cards stacked in one repeated form; only the new price is in the accent colour | 4: a globe joined by one line to a big character – one object fills the frame, the caption below with the key word bigger and bold | 5: four logos in a diamond, dashed lines to one globe with a warning sign – a whole problem as one small, airy diagram | 6: a character top left, one dashed curve to a logo bottom right, the words between them | 7: a badge \"01\" on a line down to one screenshot card – the step and its result joined | 8: a big character with a gear and three short rows with icons – few rows, very big | 9: one character filling the frame, a two-line caption under it | 10: a small strip of photos at the top, three short rows with ✦, the closing phrase bold\n  What makes them work: One thing dominates every frame; everything else is clearly smaller or a thin line. Words are big: the caption is 2–3 lines with the key words bold or boxed – never small labels to read. A diagram has at most four nodes, lots of space between them, and one link drawn at a time. Lots of calm space; nothing touches the edges or the caption. The background colour is theirs (light) – judge the composition, not the colours.\n- C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\example-explain.png\n  Explainer frames from several creators, docs/bd/kadrai/geri/ (mechanism, setup, item, problem)\n  Tiles: 1: a level title on top, ONE vertical diagram in the middle: three boxes, input → model → output, thin dashed arrows | 2: the same title, the diagram replaced by two big rows with ✗ – what it cannot do | 3: a simple drawing (an island with gorillas) with two tiny labels where it changed – the idea as one picture | 4: one coloured ring of letters, the name big below – a whole concept as one shape | 5: spotlight: one node bright, everything else dark and blurred, the key words in bold yellow below | 6: a word on top, a drawing with ONE curved arrow showing what moves | 7: the step number, the feature as a big pill, the tool's window under it | 8: a counter in the corner, one animated map filling the frame, the caption at the bottom | 9: a huge STEP and number in opposite corners, framing the speaker | 10: a few words above one broken object (a cracked 'Tokens' plate) – the problem as one thing\n  What makes them work: A diagram has 3–4 boxes in ONE direction with lots of space – never two diagrams in one frame. When the explanation moves on, the picture is REPLACED (diagram → two ✗ rows) instead of squeezing a second one in. One shape carries the concept (a ring, an island, a broken plate); labels are few and big. Spotlight: to point at one part, everything else is dimmed.\n- C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\example-open-close.png\n  Hooks, reveals, proof and CTA frames from several creators, docs/bd/kadrai/geri/\n  Tiles: 1: the result on top, the claim in two big lines, the tools' logos in a zigzag below | 2: text only – lines in different sizes, the brand set as one of the lines in its colours | 3: two names stacked, one icon overlapping the other, the time promise below | 4: a short line over one tool card, decorations only in the corners | 5: three lines in three weights, the last in a black box | 6: the browser cropped bottom right, the address big and readable | 7: before/after as two equal cards stacked, a one-word label on each | 8: a phone on the left, ONE benefit word on the right | 9: one sentence in the middle, the key words in the accent colour | 10: the comment keyword the biggest thing, the gift (an e-book) as an object\n  What makes them work: The hook's first frame says the promise in 2–3 big lines with one word boxed or coloured. Two equal things are right only for a before/after – then they get one word each. A CTA makes the one keyword the biggest thing on screen. Text-only frames are fine when the type itself has hierarchy: sizes, weights, one box.\n- C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\example-pictures.png\n  InsiderForce frames that carry a real picture, docs/bd/kadrai/geri/picture-01..04\n  Tiles: 1: a metaphor as a cut-out picture – a robot hand holding a glowing globe fills the top half; the claim below in big type, the last word boxed | 2: a cut-out object (a blue folder labelled API's) with two hands reaching to it (Michelangelo) – the thing and the promise around it | 3: a cut-out photo of the real person, black and white, over an accent shape; the headline beside him | 4: four photo cards, tilted with shadows, in the corners around one number in a ring – real examples around the key fact\n  What makes them work: One or two real pictures make a video feel alive: a metaphor, the real thing, the real person, real examples. Pictures are cut out (no background) with a soft shadow, or set as tilted cards with a white border – never a flat rectangle pasted in. The picture is big – it is the frame's main element, the words go above or beside it. Black-and-white photos plus one accent colour keep a mixed set of pictures in one style.\n\nPrinciples for the pictures:\n- [must] One picture holds one whole thought – usually a sentence – and keeps changing inside it. Why: In good short videos one picture stays about 5 seconds while its parts appear, a number counts or arrows draw. A new picture on every other word flickers past before it is read, and together such pictures look like random clip art for single words.\n- [must] The picture shows what HAPPENS, so the scene is understood with the sound off. Why: Many people watch muted, and even with sound the eye leads. An action, a change or a relation (this turns into that, these three join, the price drops) explains; a row of nouns only decorates.\n- [must] Show the thing itself: the tool, the screen, the command, the number, the result. Why: A concrete picture proves and teaches; a metaphor only hints. A prop that just stands for a word (a clock for 'fast') says less than the real thing doing something.\n- [must] Pick the block whose shape IS the idea, so it is understood at a glance by someone who does not know the video. Why: A conversation drawn as chat bubbles, a cycle drawn as a loop, 'this becomes that' drawn as a transform are read instantly. A card with a vague label and a loosely fitting icon says nothing.\n- [must] The viewer sees at once what matters most in the frame. Why: When everything is the same size and weight the eye has nowhere to land. One dominant element – the number, the result, the key word – with the rest clearly secondary reads in a second.\n- [recommended] Leave space empty so the important element stands out. Why: A frame filled in every corner has no focus. Empty space around one big element makes it feel important and easy to read on a phone.\n- [must] Text appears when it is said, and the stressed words stand out. Why: Words on screen ahead of the voice spoil it; words after it lag. Highlighting the one word that carries the sentence guides the eye better than animating the whole phrase the same way.\n- [must] Vary how the pictures look across the video. Why: A video where every picture is a list or a schema reads as one slide repeated, and the viewer stops noticing that it changes.\n- [recommended] The layout changes where the story changes, and stays where it goes on. Why: The same layout scene after scene – picture on top, words below – reads as one frame repeated. A change of layout marks a new part, a contrast, a statement or a demo.\n- [must] The hook's picture is there from its first words and shows its first frame. Why: The first two seconds decide whether people stay; words on an empty frame are the weakest opening there is.\n- [must] A recording request is one continuous take a person can reproduce from the instructions – and a video asks for only a few of them. Why: The creator records what the instructions say. Two slots for one action make them record the same moment twice; asking for buttons or results that do not exist makes the recording impossible; six recordings for one short video is an afternoon of work for a few seconds each.\n\nScene 1 (hook) – sceneIndex 0\n  Voiceover: This AI job grew 729% in one year. Almost nobody knows it.\n  Pictures: On an orange-glow glass card, the Indeed postings counter races from 643 to 5,330, an orange +729% sticker lands on its corner and a real Business Insider source tag slides in below.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-1-f65.png (at 2.2 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-1-f129.png (at 4.3 s)\n\nScene 2 (setup) – sceneIndex 1\n  Voiceover: It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.\n  Pictures: A blue glass title card types out 'Forward-Deployed Engineer' and lifts away, then a shiny Claude tool box drops into a glass office building with its plug lying loose.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-2-f223.png (at 7.4 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-2-f304.png (at 10.1 s)\n\nScene 3 (mechanism) – sceneIndex 2\n  Voiceover: They sit with the customer, find the slow manual work, and make AI do it.\n  Pictures: On a purple-lit desk card a second person sits beside a worker, a highlighter circles the paperwork pile, and an AI arrow clears it into a green check.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-3-f382.png (at 12.7 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-3-f443.png (at 14.8 s)\n\nScene 4 (item) – sceneIndex 3\n  Voiceover: Part coder, part people person. Perfect if you like solving real problems with people.\n  Pictures: On a light scene a 'Part coder' laptop half and a 'Part people person' handshake half slide together into one card, and a person badge lands on the seam.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-4-f537.png (at 17.9 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-4-f619.png (at 20.6 s)\n\nScene 5 (example) – sceneIndex 4\n  Voiceover: To start this week, pick one boring task a friend or local shop does by hand. Time it.\n  Pictures: A shop's paper order notebook fills with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner starts sweeping.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-5-f713.png (at 23.8 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-5-f794.png (at 26.5 s)\n\nScene 6 (payoff) – sceneIndex 5\n  Voiceover: Automate it with an AI tool, then time it again. That's the job in miniature.\n  Pictures: The notebook flips into a real Claude page that ticks off the orders by itself, the stopwatch stops after a sliver, and everything shrinks into one 'Forward-deployed engineer' badge.\n  Frames:\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-6-f866.png (at 28.9 s)\n  - C:\\Users\\gt123\\AppData\\Local\\Temp\\tikmaker-agent\\review\\run-mwepelg8\\1794562634546\\scene-6-f920.png (at 30.7 s)\n\nAnswer with one entry per scene, in order."
+      },
+      "inputTokens": 37046,
+      "cachedInputTokens": 39517,
+      "outputTokens": 2887,
+      "thinkingTokens": 719,
+      "turns": 17,
+      "output": {
+        "scenes": [
+          {
+            "sceneIndex": 0,
+            "sees": "A big counter reading 5,330 Indeed jobs with an orange +729% sticker and a rising line, sourced to Business Insider: some AI job is exploding.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 1,
+            "sees": "The job name 'Forward-Deployed Engineer' on a card above a glass office building where a Claude app box sits with its plug lying loose next to the socket.",
+            "verdict": "good",
+            "problems": [
+              "The title card does not lift away by 10.1 s, so it and the building card sit stacked as two similarly weighted glass cards; the plug moment would land harder with the title gone.",
+              "The 'THE JOB' kicker is very small next to the caption, so on a phone it reads only as decoration.",
+              "The building is drawn quite abstractly (a grid of tiles), so it takes a beat to read it as a company office."
+            ]
+          },
+          {
+            "sceneIndex": 2,
+            "sees": "Two people at a desk card; a pile of paperwork circled as 'slow work' turns into a green check once AI does it.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 3,
+            "sees": "On a light background, a 'Part coder' card and a 'Part people person' card join into one, and a person badge lands on the seam.",
+            "verdict": "good",
+            "problems": [
+              "The second half of the line ('solving real problems with people') gets no new beat in the picture; the joined card just stays."
+            ]
+          },
+          {
+            "sceneIndex": 4,
+            "sees": "A shop's 'Orders' notebook fills up with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner sweeps.",
+            "verdict": "good",
+            "problems": []
+          },
+          {
+            "sceneIndex": 5,
+            "sees": "The real claude.ai page ticks off three tasks while the stopwatch barely moves, then it all shrinks into one 'Forward-deployed engineer' badge.",
+            "verdict": "good",
+            "problems": [
+              "The stopwatch on the browser card's top-right corner reaches about x 905, so its edge touches the right-hand like/comment column.",
+              "This is the second light scene in three. It still reads as new because the content changes, but the backgrounds look alike."
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "code": {
+    "scenes": [
+      {
+        "file": "project-1794557815107/scene-1.tsx",
+        "description": "On an orange-glow glass card, the Indeed postings counter races from 643 to 5,330, an orange +729% sticker lands on its corner and a real Business Insider source tag slides in below.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "AI",
+            "sound": "count"
+          },
+          {
+            "onWord": "729%",
+            "sound": "pop"
+          }
+        ],
+        "transition": "cut",
+        "version": 1
+      },
+      {
+        "file": "project-1794557815107/scene-2.tsx",
+        "description": "A blue glass title card types out 'Forward-Deployed Engineer' and lifts away, then a shiny Claude tool box drops into a glass office building with its plug lying loose.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "forward-deployed",
+            "sound": "type"
+          },
+          {
+            "onWord": "buy",
+            "sound": "enter"
+          }
+        ],
+        "transition": "slideUp",
+        "version": 1
+      },
+      {
+        "file": "project-1794557815107/scene-3.tsx",
+        "description": "On a purple-lit desk card a second person sits beside a worker, a highlighter circles the paperwork pile, and an AI arrow clears it into a green check.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "slow",
+            "sound": "ping"
+          },
+          {
+            "onWord": "it.",
+            "sound": "success"
+          }
+        ],
+        "transition": "zoomThrough",
+        "version": 1
+      },
+      {
+        "file": "project-1794557815107/scene-4.tsx",
+        "description": "On a light scene a 'Part coder' laptop half and a 'Part people person' handshake half slide together into one card, and a person badge lands on the seam.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "Perfect",
+            "sound": "fix"
+          }
+        ],
+        "transition": "flash",
+        "version": 1
+      },
+      {
+        "file": "project-1794557815107/scene-5.tsx",
+        "description": "A shop's paper order notebook fills with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner starts sweeping.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "week,",
+            "sound": "pop"
+          },
+          {
+            "onWord": "Time",
+            "sound": "tick"
+          }
+        ],
+        "transition": "slideUp",
+        "version": 1
+      },
+      {
+        "file": "project-1794557815107/scene-6.tsx",
+        "description": "The notebook flips into a real Claude page that ticks off the orders by itself, the stopwatch stops after a sliver, and everything shrinks into one 'Forward-deployed engineer' badge.",
+        "stage": "top",
+        "sounds": [
+          {
+            "onWord": "Automate",
+            "sound": "whoosh"
+          },
+          {
+            "onWord": "That's",
+            "sound": "success"
+          }
+        ],
+        "transition": "flash",
+        "version": 1
+      }
+    ],
+    "keywords": [
+      "729%",
+      "nobody",
+      "forward-deployed",
+      "work.",
+      "slow",
+      "AI",
+      "coder,",
+      "people",
+      "boring",
+      "Time",
+      "Automate",
+      "miniature."
+    ],
+    "wishes": [
+      "A real stock photo of a bakery counter or an order notebook in the kit, so scene 5 can show a real notebook instead of a drawn one",
+      "An Indeed or LinkedIn job-posting trend chart as a real asset; the rising line in scene 1 had to be drawn",
+      "Business Insider is not in Simple Icons, so its wordmark had to be cropped from a homepage screenshot; a 'news source tag' helper with publisher wordmarks would help",
+      "A shared stopwatch/timer visual in the kit (with a 'before vs after' ghost arc), since time-it/time-again comes up often",
+      "Small line icons (briefcase, people, flag, handshake, laptop-code) in the logo library, so the dock steps don't need hand-drawn SVGs"
+    ],
+    "problems": []
+  }
+}

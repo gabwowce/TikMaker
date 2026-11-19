@@ -20,15 +20,11 @@ export const description =
   "A big glass Claude Code window: the prompt 'Turn this 3D city into a game…' types itself, is sent, and colourful code streams down; a 'zero code' pill pops below";
 
 export const schema = z.object({
-  prompt: field.text(
-    "Prompt",
-    "Turn this 3D city into a game I can play on my phone – a paper plane, lights to collect, rings for speed, fireworks at the finish",
-    { long: true },
-  ),
-  headline: field.text("Headline", "3D city → *phone* *game*"),
-  pill: field.text("Pill", "*zero* code by me"),
-  sendOn: field.word("Prompt is sent on", "phone"),
-  pillOn: field.word("Pill on", "no"),
+  prompt: z.string().default("Turn this 3D city into a game I can play on my phone – a paper plane, lights to collect, rings for speed, fireworks at the finish"),
+  headline: z.string().default("3D city → *phone* *game*"),
+  pill: z.string().default("*zero* code by me"),
+  sendOn: z.string().default("phone"),
+  pillOn: z.string().default("no"),
 });
 type Params = z.infer<typeof schema>;
 

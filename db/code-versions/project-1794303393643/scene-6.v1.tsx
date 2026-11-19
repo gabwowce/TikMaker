@@ -8,16 +8,16 @@ export const description =
   "An empty Claude Code prompt in a big glass window; a three-line checklist – what you fly, what you collect, how you win – ticks off point by point";
 
 export const schema = z.object({
-  headline: field.text("Headline", "Open *Claude* *Code*"),
-  one: field.text("Point 1", "What you fly"),
-  two: field.text("Point 2", "What you collect"),
-  three: field.text("Point 3", "How you win"),
-  oneHint: field.text("Example 1", "a paper plane"),
-  twoHint: field.text("Example 2", "22 lights"),
-  threeHint: field.text("Example 3", "all of them, fast"),
-  oneOn: field.word("Point 1 on", "fly"),
-  twoOn: field.word("Point 2 on", "collect"),
-  threeOn: field.word("Point 3 on", "win"),
+  headline: z.string().default("Open *Claude* *Code*"),
+  one: z.string().default("What you fly"),
+  two: z.string().default("What you collect"),
+  three: z.string().default("How you win"),
+  oneHint: z.string().default("a paper plane"),
+  twoHint: z.string().default("22 lights"),
+  threeHint: z.string().default("all of them, fast"),
+  oneOn: z.string().default("fly"),
+  twoOn: z.string().default("collect"),
+  threeOn: z.string().default("win"),
 });
 type Params = z.infer<typeof schema>;
 

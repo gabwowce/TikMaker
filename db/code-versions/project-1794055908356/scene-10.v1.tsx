@@ -8,9 +8,9 @@ export const description =
   "In front of the finished, blurred calendar the chat bubble gets struck through in orange and falls away; the 'Content Strategist' ID badge slides in and takes its place";
 
 export const schema = z.object({
-  title: field.text("Badge title", "Content Strategist"),
-  strikeOn: field.word("Strike-through on", "not"),
-  badgeOn: field.word("Badge lands on", "employee"),
+  title: z.string().default("Content Strategist"),
+  strikeOn: z.string().default("not"),
+  badgeOn: z.string().default("employee"),
 });
 type Params = z.infer<typeof schema>;
 

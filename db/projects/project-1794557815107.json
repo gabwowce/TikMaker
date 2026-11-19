@@ -1,0 +1,750 @@
+{
+  "id": "project-1794557815107",
+  "title": "AI job 729 – live demo",
+  "workspaceId": "dev",
+  "videoTemplateId": "explained-in-time",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "storyPlan": {
+    "premise": "The AI job whose postings grew 729% in one year – what it is, and how to start this week.\nFact (put the source on screen, use no other numbers): Indeed postings for \"forward-deployed engineer\" went from 643 (April 2025) to about 5,330 (April 2026), +729% (Business Insider).\nWhat the job is, in plain words: companies buy AI tools, but someone has to make them work inside the real business. A forward-deployed engineer sits with the customer, finds the slow manual work and makes AI do it – part coder, part people person.\nWho it suits: people who like solving real problems with people, not only writing code.\nThe promise of the video: by the end the viewer knows what this job is and one thing they can do this week to start. Keep ONE thread: the job → what it does → who it suits → the first step. No list of other jobs, no new numbers at the end.\nFirst step for the viewer: pick one boring task a friend or a local shop does by hand and automate it with an AI tool – that is the job in miniature."
+  },
+  "scenes": [
+    {
+      "id": "scene-run-mwepelg8-1",
+      "plan": {
+        "role": "hook",
+        "visualBrief": "On an orange-glow glass card, the Indeed postings counter races from 643 to 5,330, an orange +729% sticker lands on its corner and a real Business Insider source tag slides in below."
+      },
+      "durationSeconds": 4.666666666666667,
+      "vo": "This AI job grew 729% in one year. Almost nobody knows it.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-1.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mwepelg8-2",
+      "plan": {
+        "role": "setup",
+        "visualBrief": "A blue glass title card types out 'Forward-Deployed Engineer' and lifts away, then a shiny Claude tool box drops into a glass office building with its plug lying loose."
+      },
+      "durationSeconds": 5.333333333333333,
+      "vo": "It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-2.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideUp"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mwepelg8-3",
+      "plan": {
+        "role": "mechanism",
+        "visualBrief": "On a purple-lit desk card a second person sits beside a worker, a highlighter circles the paperwork pile, and an AI arrow clears it into a green check."
+      },
+      "durationSeconds": 4.2,
+      "vo": "They sit with the customer, find the slow manual work, and make AI do it.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-3.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "zoomThrough"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mwepelg8-4",
+      "plan": {
+        "role": "item",
+        "visualBrief": "On a light scene a 'Part coder' laptop half and a 'Part people person' handshake half slide together into one card, and a person badge lands on the seam."
+      },
+      "durationSeconds": 4.9,
+      "vo": "Part coder, part people person. Perfect if you like solving real problems with people.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-4.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "flash"
+      },
+      "type": "code",
+      "captionInk": "dark"
+    },
+    {
+      "id": "scene-run-mwepelg8-5",
+      "plan": {
+        "role": "example",
+        "visualBrief": "A shop's paper order notebook fills with handwriting under a 'This week · 1 boring task' pill while a stopwatch on its corner starts sweeping."
+      },
+      "durationSeconds": 4.833333333333333,
+      "vo": "To start this week, pick one boring task a friend or local shop does by hand. Time it.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-5.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code",
+      "captionInk": "dark"
+    },
+    {
+      "id": "scene-run-mwepelg8-6",
+      "plan": {
+        "role": "payoff",
+        "visualBrief": "The notebook flips into a real Claude page that ticks off the orders by itself, the stopwatch stops after a sliver, and everything shrinks into one 'Forward-deployed engineer' badge."
+      },
+      "durationSeconds": 4.166666666666667,
+      "vo": "Automate it with an AI tool, then time it again. That's the job in miniature.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794557815107/scene-6.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code",
+      "captionInk": "dark"
+    }
+  ],
+  "captions": {
+    "style": "kinetic",
+    "keywords": [
+      "729%",
+      "nobody",
+      "forward-deployed",
+      "work.",
+      "slow",
+      "AI",
+      "coder,",
+      "people",
+      "boring",
+      "Time",
+      "Automate",
+      "miniature."
+    ]
+  },
+  "savedAt": 1794562692067,
+  "audioClips": [
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-1",
+      "sfxId": "vo-project-1794557815107-one-1-mwetu4vh",
+      "from": 0,
+      "durationInFrames": 140,
+      "volume": 1,
+      "voiceText": "This AI job grew 729% in one year. Almost nobody knows it.",
+      "words": [
+        {
+          "text": "This",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "AI",
+          "start": 0.255,
+          "end": 0.453
+        },
+        {
+          "text": "job",
+          "start": 0.511,
+          "end": 0.708
+        },
+        {
+          "text": "grew",
+          "start": 0.766,
+          "end": 0.952
+        },
+        {
+          "text": "729%",
+          "start": 1.103,
+          "end": 2.276
+        },
+        {
+          "text": "in",
+          "start": 2.403,
+          "end": 2.531
+        },
+        {
+          "text": "one",
+          "start": 2.612,
+          "end": 2.763
+        },
+        {
+          "text": "year.",
+          "start": 2.798,
+          "end": 3.17
+        },
+        {
+          "text": "Almost",
+          "start": 3.448,
+          "end": 3.773
+        },
+        {
+          "text": "nobody",
+          "start": 3.82,
+          "end": 4.063
+        },
+        {
+          "text": "knows",
+          "start": 4.098,
+          "end": 4.284
+        },
+        {
+          "text": "it.",
+          "start": 4.331,
+          "end": 4.574
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-2",
+      "sfxId": "vo-project-1794557815107-one-2-mwetu4vh",
+      "from": 140,
+      "durationInFrames": 160,
+      "volume": 1,
+      "voiceText": "It's called forward-deployed engineer. Companies buy AI tools, but someone has to make them work.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 0.105,
+          "end": 0.279
+        },
+        {
+          "text": "called",
+          "start": 0.314,
+          "end": 0.546
+        },
+        {
+          "text": "forward-deployed",
+          "start": 0.651,
+          "end": 1.371
+        },
+        {
+          "text": "engineer.",
+          "start": 1.429,
+          "end": 2.056
+        },
+        {
+          "text": "Companies",
+          "start": 2.333,
+          "end": 2.683
+        },
+        {
+          "text": "buy",
+          "start": 2.729,
+          "end": 2.868
+        },
+        {
+          "text": "AI",
+          "start": 2.938,
+          "end": 3.147
+        },
+        {
+          "text": "tools,",
+          "start": 3.194,
+          "end": 3.623
+        },
+        {
+          "text": "but",
+          "start": 3.728,
+          "end": 3.889
+        },
+        {
+          "text": "someone",
+          "start": 3.947,
+          "end": 4.226
+        },
+        {
+          "text": "has",
+          "start": 4.261,
+          "end": 4.377
+        },
+        {
+          "text": "to",
+          "start": 4.424,
+          "end": 4.47
+        },
+        {
+          "text": "make",
+          "start": 4.517,
+          "end": 4.655
+        },
+        {
+          "text": "them",
+          "start": 4.68,
+          "end": 4.796
+        },
+        {
+          "text": "work.",
+          "start": 4.841,
+          "end": 5.202
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-3",
+      "sfxId": "vo-project-1794557815107-one-3-mwetu4vh",
+      "from": 300,
+      "durationInFrames": 126,
+      "volume": 1,
+      "voiceText": "They sit with the customer, find the slow manual work, and make AI do it.",
+      "words": [
+        {
+          "text": "They",
+          "start": 0.139,
+          "end": 0.278
+        },
+        {
+          "text": "sit",
+          "start": 0.336,
+          "end": 0.464
+        },
+        {
+          "text": "with",
+          "start": 0.499,
+          "end": 0.603
+        },
+        {
+          "text": "the",
+          "start": 0.638,
+          "end": 0.708
+        },
+        {
+          "text": "customer,",
+          "start": 0.742,
+          "end": 1.253
+        },
+        {
+          "text": "find",
+          "start": 1.358,
+          "end": 1.567
+        },
+        {
+          "text": "the",
+          "start": 1.602,
+          "end": 1.671
+        },
+        {
+          "text": "slow",
+          "start": 1.718,
+          "end": 1.938
+        },
+        {
+          "text": "manual",
+          "start": 1.986,
+          "end": 2.275
+        },
+        {
+          "text": "work,",
+          "start": 2.321,
+          "end": 2.659
+        },
+        {
+          "text": "and",
+          "start": 2.809,
+          "end": 3.064
+        },
+        {
+          "text": "make",
+          "start": 3.146,
+          "end": 3.32
+        },
+        {
+          "text": "AI",
+          "start": 3.378,
+          "end": 3.633
+        },
+        {
+          "text": "do",
+          "start": 3.715,
+          "end": 3.807
+        },
+        {
+          "text": "it.",
+          "start": 3.865,
+          "end": 4.086
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-4",
+      "sfxId": "vo-project-1794557815107-one-4-mwetu4vh",
+      "from": 426,
+      "durationInFrames": 147,
+      "volume": 1,
+      "voiceText": "Part coder, part people person. Perfect if you like solving real problems with people.",
+      "words": [
+        {
+          "text": "Part",
+          "start": 0.122,
+          "end": 0.308
+        },
+        {
+          "text": "coder,",
+          "start": 0.343,
+          "end": 0.738
+        },
+        {
+          "text": "part",
+          "start": 0.889,
+          "end": 1.179
+        },
+        {
+          "text": "people",
+          "start": 1.214,
+          "end": 1.62
+        },
+        {
+          "text": "person.",
+          "start": 1.725,
+          "end": 2.224
+        },
+        {
+          "text": "Perfect",
+          "start": 2.561,
+          "end": 2.921
+        },
+        {
+          "text": "if",
+          "start": 2.954,
+          "end": 3.024
+        },
+        {
+          "text": "you",
+          "start": 3.059,
+          "end": 3.129
+        },
+        {
+          "text": "like",
+          "start": 3.175,
+          "end": 3.315
+        },
+        {
+          "text": "solving",
+          "start": 3.35,
+          "end": 3.605
+        },
+        {
+          "text": "real",
+          "start": 3.663,
+          "end": 3.803
+        },
+        {
+          "text": "problems",
+          "start": 3.838,
+          "end": 4.174
+        },
+        {
+          "text": "with",
+          "start": 4.198,
+          "end": 4.325
+        },
+        {
+          "text": "people.",
+          "start": 4.36,
+          "end": 4.755
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-5",
+      "sfxId": "vo-project-1794557815107-one-5-mwetu4vh",
+      "from": 573,
+      "durationInFrames": 145,
+      "volume": 1,
+      "voiceText": "To start this week, pick one boring task a friend or local shop does by hand. Time it.",
+      "words": [
+        {
+          "text": "To",
+          "start": 0.14,
+          "end": 0.232
+        },
+        {
+          "text": "start",
+          "start": 0.267,
+          "end": 0.43
+        },
+        {
+          "text": "this",
+          "start": 0.465,
+          "end": 0.592
+        },
+        {
+          "text": "week,",
+          "start": 0.627,
+          "end": 0.871
+        },
+        {
+          "text": "pick",
+          "start": 0.941,
+          "end": 1.103
+        },
+        {
+          "text": "one",
+          "start": 1.184,
+          "end": 1.359
+        },
+        {
+          "text": "boring",
+          "start": 1.393,
+          "end": 1.614
+        },
+        {
+          "text": "task",
+          "start": 1.66,
+          "end": 1.951
+        },
+        {
+          "text": "a",
+          "start": 2.009,
+          "end": 2.044
+        },
+        {
+          "text": "friend",
+          "start": 2.148,
+          "end": 2.392
+        },
+        {
+          "text": "or",
+          "start": 2.473,
+          "end": 2.589
+        },
+        {
+          "text": "local",
+          "start": 2.659,
+          "end": 2.868
+        },
+        {
+          "text": "shop",
+          "start": 2.914,
+          "end": 3.112
+        },
+        {
+          "text": "does",
+          "start": 3.181,
+          "end": 3.355
+        },
+        {
+          "text": "by",
+          "start": 3.414,
+          "end": 3.506
+        },
+        {
+          "text": "hand.",
+          "start": 3.564,
+          "end": 3.959
+        },
+        {
+          "text": "Time",
+          "start": 4.238,
+          "end": 4.47
+        },
+        {
+          "text": "it.",
+          "start": 4.505,
+          "end": 4.679
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mwepelg8-scene-run-mwepelg8-6",
+      "sfxId": "vo-project-1794557815107-one-6-mwetu4vh",
+      "from": 718,
+      "durationInFrames": 125,
+      "volume": 1,
+      "voiceText": "Automate it with an AI tool, then time it again. That's the job in miniature.",
+      "words": [
+        {
+          "text": "Automate",
+          "start": 0.169,
+          "end": 0.552
+        },
+        {
+          "text": "it",
+          "start": 0.587,
+          "end": 0.633
+        },
+        {
+          "text": "with",
+          "start": 0.655,
+          "end": 0.771
+        },
+        {
+          "text": "an",
+          "start": 0.806,
+          "end": 0.864
+        },
+        {
+          "text": "AI",
+          "start": 0.912,
+          "end": 1.12
+        },
+        {
+          "text": "tool,",
+          "start": 1.167,
+          "end": 1.481
+        },
+        {
+          "text": "then",
+          "start": 1.539,
+          "end": 1.701
+        },
+        {
+          "text": "time",
+          "start": 1.736,
+          "end": 1.887
+        },
+        {
+          "text": "it",
+          "start": 1.91,
+          "end": 1.968
+        },
+        {
+          "text": "again.",
+          "start": 1.991,
+          "end": 2.34
+        },
+        {
+          "text": "That's",
+          "start": 2.526,
+          "end": 2.758
+        },
+        {
+          "text": "the",
+          "start": 2.793,
+          "end": 2.861
+        },
+        {
+          "text": "job",
+          "start": 2.896,
+          "end": 3.047
+        },
+        {
+          "text": "in",
+          "start": 3.082,
+          "end": 3.129
+        },
+        {
+          "text": "miniature.",
+          "start": 3.164,
+          "end": 3.803
+        }
+      ]
+    },
+    {
+      "id": "sfx-run-mwepelg8-1-1",
+      "sfxId": "d-count-short",
+      "from": 6,
+      "durationInFrames": 39,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mwepelg8-1-2",
+      "sfxId": "d-pop",
+      "from": 28,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwepelg8-2-1",
+      "sfxId": "type-word",
+      "from": 152,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-run-mwepelg8-2-2",
+      "sfxId": "d-enter",
+      "from": 211,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwepelg8-3-1",
+      "sfxId": "d-ping",
+      "from": 344,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mwepelg8-3-2",
+      "sfxId": "d-done",
+      "from": 402,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwepelg8-4-1",
+      "sfxId": "d-fix",
+      "from": 494,
+      "durationInFrames": 6,
+      "lane": 1,
+      "volume": 0.45
+    },
+    {
+      "id": "sfx-run-mwepelg8-5-1",
+      "sfxId": "d-pop",
+      "from": 585,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwepelg8-5-2",
+      "sfxId": "d-tick",
+      "from": 688,
+      "durationInFrames": 2,
+      "lane": 1,
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-run-mwepelg8-6-1",
+      "sfxId": "soft-whoosh",
+      "from": 718,
+      "durationInFrames": 17,
+      "lane": 1,
+      "volume": 0.45
+    },
+    {
+      "id": "sfx-run-mwepelg8-6-2",
+      "sfxId": "d-done",
+      "from": 791,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    }
+  ]
+}

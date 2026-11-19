@@ -9,11 +9,11 @@ export const description =
 
 export const schema = z.object({
   gameplay: field.recording("Gameplay", GAME_RECORD),
-  startSec: field.number("Recording starts at (s)", 16.6, { min: 0, max: 19 }),
-  word: field.text("Comment word", "PLAY"),
-  beat: field.text("Pill", "beat *14.2 s*"),
-  showOn: field.word("Card on", "PLAY"),
-  beatOn: field.word("Pill on", "Beat"),
+  startSec: z.number().default(16.6),
+  word: z.string().default("PLAY"),
+  beat: z.string().default("beat *14.2 s*"),
+  showOn: z.string().default("PLAY"),
+  beatOn: z.string().default("Beat"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,9 +8,9 @@ export const description =
   "An endless calendar scrolls smoothly upward, week after week carrying the same 'plan content' task; it glides to a stop and that week's task lights up orange and gets circled";
 
 export const schema = z.object({
-  step: field.number("Step number", 1, { min: 1, max: 9 }),
-  weeks: field.number("Weeks scrolled past", 6, { min: 2, max: 10 }),
-  circleOn: field.word("Stops and circles on", "planning"),
+  step: z.number().default(1),
+  weeks: z.number().default(6),
+  circleOn: z.string().default("planning"),
 });
 type Params = z.infer<typeof schema>;
 

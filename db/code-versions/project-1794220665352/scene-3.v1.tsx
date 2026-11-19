@@ -37,13 +37,13 @@ export const schema = z.object({
     "Reference storyboard",
     "Your reference storyboard image (the sheet you gave Claude Code), landscape or square",
   ),
-  head1: field.text("Headline 1", "+ a *storyboard*"),
-  head2: field.text("Headline 2", "Then all *code*"),
-  flipOn: field.word("Sheet flips on", "Claude"),
-  remotionOn: field.word("Remotion logo on", "Remotion"),
-  threeOn: field.word("three.js logo on", "three.js"),
-  blenderOn: field.word("Blender struck on", "Blender"),
-  aeOn: field.word("After Effects struck on", "Effects"),
+  head1: z.string().default("+ a *storyboard*"),
+  head2: z.string().default("Then all *code*"),
+  flipOn: z.string().default("Claude"),
+  remotionOn: z.string().default("Remotion"),
+  threeOn: z.string().default("three.js"),
+  blenderOn: z.string().default("Blender"),
+  aeOn: z.string().default("Effects"),
 });
 type Params = z.infer<typeof schema>;
 

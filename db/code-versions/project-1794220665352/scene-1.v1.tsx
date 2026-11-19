@@ -12,11 +12,11 @@ export const schema = z.object({
     "3D clip (seconds 1.8–4.6)",
     "Your finished 12-s bulb→city clip (9:16 MP4). This scene plays seconds 1.8–4.6 at 0.7× speed: the cracks, the burst into shards and sparks, the city rising gold",
   ),
-  line1: field.text("Headline", "3D took *YEARS*"),
-  line2: field.text("Second headline", "Now just *ask*"),
-  chip: field.text("Chip", "Claude Code"),
-  swapOn: field.word("Headline swaps on", "Now"),
-  chipOn: field.word("Chip pops on", "Claude"),
+  line1: z.string().default("3D took *YEARS*"),
+  line2: z.string().default("Now just *ask*"),
+  chip: z.string().default("Claude Code"),
+  swapOn: z.string().default("Now"),
+  chipOn: z.string().default("Claude"),
 });
 type Params = z.infer<typeof schema>;
 

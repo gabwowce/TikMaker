@@ -26,10 +26,10 @@ export const description =
   "An employee ID badge prints itself – robot photo, name, title – while a thin orange 60s timeline fills under it; when it is full the badge lights up as hired and a clock and a coin pop out";
 
 export const schema = z.object({
-  seconds: field.number("Timeline length (s)", 60, { min: 5, max: 99 }),
-  timerOn: field.word("60s label lights on", "60"),
-  photoOn: field.word("Photo prints on", "AI"),
-  doneOn: field.word("Badge is done on", "seconds"),
+  seconds: z.number().default(60),
+  timerOn: z.string().default("60"),
+  photoOn: z.string().default("AI"),
+  doneOn: z.string().default("seconds"),
 });
 type Params = z.infer<typeof schema>;
 

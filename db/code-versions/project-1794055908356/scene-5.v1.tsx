@@ -8,11 +8,11 @@ export const description =
   "A Claude Code terminal opens and an orange prompt line types out; the line flies down into the empty ID badge, which now reads 'Content Strategist'";
 
 export const schema = z.object({
-  step: field.number("Step number", 2, { min: 1, max: 9 }),
-  title: field.text("Badge title", "Content Strategist"),
-  openOn: field.word("Terminal opens on", "open"),
-  typeOn: field.word("Prompt typed from", "you"),
-  landOn: field.word("Title lands on", "strategist"),
+  step: z.number().default(2),
+  title: z.string().default("Content Strategist"),
+  openOn: z.string().default("open"),
+  typeOn: z.string().default("you"),
+  landOn: z.string().default("strategist"),
 });
 type Params = z.infer<typeof schema>;
 

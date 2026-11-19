@@ -28,15 +28,15 @@ export const description =
   "A Claude Code terminal opens, a CLAUDE.md file slides out under it and an orange role line types into it; every time the terminal restarts the line flies up into it by itself, and the file gets a check";
 
 export const schema = z.object({
-  step: field.number("Step number", 2, { min: 1, max: 9 }),
-  fileName: field.text("File name", "CLAUDE.md"),
-  openOn: field.word("Terminal opens on", "open"),
-  fileOn: field.word("File slides out on", "save"),
-  typeOn: field.word("Role typed from", "you"),
-  doneOn: field.word("Role typed by", "strategist"),
-  readsOn: field.word("Terminal reads the file on", "reads"),
-  restarts: field.number("Restarts shown", 3, { min: 1, max: 4 }),
-  onceOn: field.word("File checked on", "once"),
+  step: z.number().default(2),
+  fileName: z.string().default("CLAUDE.md"),
+  openOn: z.string().default("open"),
+  fileOn: z.string().default("save"),
+  typeOn: z.string().default("you"),
+  doneOn: z.string().default("strategist"),
+  readsOn: z.string().default("reads"),
+  restarts: z.number().default(3),
+  onceOn: z.string().default("once"),
 });
 type Params = z.infer<typeof schema>;
 

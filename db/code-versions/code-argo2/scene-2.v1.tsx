@@ -12,8 +12,8 @@ export const schema = z.object({
     "The new video form (optional)",
     "TikMaker, + New: type one sentence into 'Video idea', leave 40 s and 'Let the AI pick', click Start – the AI agent panel only, 5 s",
   ),
-  typeOn: field.word("Idea typed on", "type"),
-  startOn: field.word("Start clicked on", "Start"),
+  typeOn: z.string().default("type"),
+  startOn: z.string().default("Start"),
 });
 type Params = z.infer<typeof schema>;
 

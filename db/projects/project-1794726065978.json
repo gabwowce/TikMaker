@@ -1,0 +1,133 @@
+{
+  "id": "project-1794726065978",
+  "title": "new-test",
+  "workspaceId": "dev",
+  "videoTemplateId": "pain-to-fix",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "storyPlan": {
+    "premise": "Permissions in Claude Code: stop clicking “allow” 50 times. Pain: every new session Claude asks “Can I run npm test?”, “Can I edit this file?” again and again, and you lose your flow approving the same safe commands. Fix: add an allow list to .claude/settings.json once – for example “Bash(npm test:*)”, “Bash(git status)”, “Edit(src/**)” – and those run without asking, while risky commands like rm or git push still ask. Show the before (a stack of permission prompts) and the after (the same task running straight through). One takeaway: allow the boring safe commands, keep asking for the dangerous ones."
+  },
+  "scenes": [
+    {
+      "id": "scene-run-mwhhnbdx-1",
+      "plan": {
+        "role": "hook",
+        "visualBrief": "Terminal mockup where \"Can I run npm test?\" permission prompts stack on top of each other until they fill the screen"
+      },
+      "vo": "Claude Code asked me \"Can I run npm test?\" again. Never again.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "\"Can I run npm test?\" … again"
+      },
+      "type": "hook-centered"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-2",
+      "plan": {
+        "role": "setup",
+        "visualBrief": "A fresh terminal session opens and two prompts pop up one after the other: \"Can I run npm test?\" then \"Can I edit this file?\""
+      },
+      "vo": "Every new session: can I run npm test? Can I edit this file?",
+      "background": "solid-dark",
+      "content": {
+        "headline": "Every session. Same questions."
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-3",
+      "plan": {
+        "role": "problem",
+        "visualBrief": "A cursor clicks \"Allow\" on one prompt after another while a click counter in the corner climbs and a \"flow\" bar drains to empty"
+      },
+      "vo": "You approve the same safe commands over and over. Your flow, gone.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "Allow. Allow. Allow. Flow: gone"
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-4",
+      "plan": {
+        "role": "reveal",
+        "visualBrief": "A file tree opens to .claude/settings.json and an empty \"allow\": [ ] array gets highlighted"
+      },
+      "vo": "Instead, add an allow list to .claude/settings.json, once.",
+      "background": "solid-dark",
+      "content": {
+        "headline": ".claude/settings.json → \"allow\""
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-5",
+      "plan": {
+        "role": "demo",
+        "visualBrief": "The three entries type themselves into the allow array line by line as each one is named"
+      },
+      "vo": "Bash npm test. Bash git status. Edit src, your whole source folder.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "Bash(npm test:*)\nBash(git status)\nEdit(src/**)"
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-6",
+      "plan": {
+        "role": "demo",
+        "visualBrief": "The same terminal task plays again: the tests run, files get edited, the log scrolls straight through and the click counter stays at zero"
+      },
+      "vo": "Same task again. Tests, edits, start to finish. Not one click.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "0 prompts"
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-7",
+      "plan": {
+        "role": "benefit",
+        "visualBrief": "An \"rm\" command and a \"git push\" command each stop on a red permission prompt, while npm test above them carries a green check"
+      },
+      "vo": "Risky ones like rm or git push? Those still ask.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "rm, git push → still ask"
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-8",
+      "plan": {
+        "role": "payoff",
+        "visualBrief": "A split screen: green checks stack on the safe side (npm test, git status, edits) and red locks on the dangerous side (rm, git push)"
+      },
+      "vo": "Allow the boring safe commands. Keep asking for the dangerous ones.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "Allow boring. Ask dangerous."
+      },
+      "type": "visual-explainer"
+    },
+    {
+      "id": "scene-run-mwhhnbdx-9",
+      "plan": {
+        "role": "payoff",
+        "visualBrief": "settings.json gets three allow entries, then the terminal runs the task straight through to a green \"done\""
+      },
+      "vo": "Try it: add three commands you approve daily. Rerun.",
+      "background": "solid-dark",
+      "content": {
+        "headline": "Add 3 safe commands. Rerun."
+      },
+      "type": "visual-explainer"
+    }
+  ],
+  "savedAt": 1794726338269,
+  "audioClips": []
+}

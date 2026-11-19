@@ -8,9 +8,9 @@ export const description =
   "Light scene: the real agent panel shows the step bar on Angle, then glides down to the template card the agent picked, which lights up with a green check";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Picks the *template*"),
-  panOn: field.word("View moves to the template on", "template"),
-  checkOn: field.word("Green check on", "fits"),
+  line1: z.string().default("Picks the *template*"),
+  panOn: z.string().default("template"),
+  checkOn: z.string().default("fits"),
 });
 type Params = z.infer<typeof schema>;
 

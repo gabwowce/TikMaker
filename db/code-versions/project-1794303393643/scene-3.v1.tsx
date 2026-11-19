@@ -9,13 +9,13 @@ export const description =
 
 export const schema = z.object({
   gameplay: field.recording("Gameplay", GAME_RECORD),
-  startSec: field.number("Recording starts at (s)", 7.7, { min: 0, max: 18 }),
-  one: field.text("Point 1", "Paper plane"),
-  two: field.text("Point 2", "*22* lights"),
-  three: field.text("Point 3", "Rings = *speed*"),
-  oneOn: field.word("Point 1 on", "plane"),
-  twoOn: field.word("Point 2 on", "22"),
-  threeOn: field.word("Point 3 on", "rings"),
+  startSec: z.number().default(7.7),
+  one: z.string().default("Paper plane"),
+  two: z.string().default("*22* lights"),
+  three: z.string().default("Rings = *speed*"),
+  oneOn: z.string().default("plane"),
+  twoOn: z.string().default("22"),
+  threeOn: z.string().default("rings"),
 });
 type Params = z.infer<typeof schema>;
 
