@@ -32,22 +32,19 @@ export function QuestionsCard({
 
   if (!open)
     return (
-      <ul className="m-0 flex flex-col gap-1 pl-4">
+      <div className="flex flex-col gap-2">
         {questions.map((q) => (
-          <li key={q.id}>
-            {q.question}{" "}
-            <span className="text-editor-muted">
-              →{" "}
-              {q.answer ? (
-                <span className="text-editor-text">{q.answer}</span>
-              ) : (
-                "the agent decides"
-              )}
-              {q.remember ? " · remembered" : ""}
+          <div key={q.id} className="flex flex-col gap-0.5">
+            <span className="text-[11px] leading-snug text-editor-muted">{q.question}</span>
+            <span className="text-xs text-editor-text">
+              ↳ {q.answer ?? <span className="text-editor-muted">the agent decides</span>}
+              {q.remember ? (
+                <span className="ml-1 text-[11px] text-editor-muted">· remembered</span>
+              ) : null}
             </span>
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
     );
 
   const send = (skip: boolean) =>

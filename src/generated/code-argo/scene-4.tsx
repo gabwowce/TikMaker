@@ -11,11 +11,11 @@ const RECORD =
   "TikMaker agent panel on the 'Pick the opening line' card: the three hooks, each with what it shows. Move the mouse over them and click one. Crop to the card. About 3 s.";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "*3* hooks"),
+  line1: z.string().default("*3* hooks"),
   demo: field.recording("Your recording (optional)", RECORD),
-  picked: field.number("Hook that gets picked (1–3)", 2, { min: 1, max: 3 }),
-  threeOn: field.word("Number punches on", "three"),
-  pickOn: field.word("Hook is clicked on", "pick"),
+  picked: z.number().default(2),
+  threeOn: z.string().default("three"),
+  pickOn: z.string().default("pick"),
 });
 type Params = z.infer<typeof schema>;
 

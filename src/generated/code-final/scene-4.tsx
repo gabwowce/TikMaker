@@ -18,18 +18,18 @@ export const description =
   "Slot 2 fills with /compact; a long scrolling chat history squeezes into a short summary block while the thread line from start to now stays unbroken and the context drops from 182k to 14k";
 
 export const schema = z.object({
-  pill: field.text("Strip", "COMMAND 02"),
-  headline: field.text("Headline (*word* – key word)", "*/compact* = shrink"),
-  command: field.text("Command", "/compact"),
-  tokensStart: field.number("Context before (tokens)", 120000, { min: 0 }),
-  tokensHeavy: field.number("Context when heavy (tokens)", 182000, { min: 0 }),
-  tokensAfter: field.number("Context after /compact (tokens)", 14000, { min: 0 }),
-  summary: field.text("Summary line", "Building: auth refresh + sticky navbar"),
-  sticker: field.text("Sticker", "THREAD KEPT"),
-  slotOn: field.word("Slot fills on", "slash"),
-  heavyOn: field.word("History piles up on", "long"),
-  shrinkOn: field.word("Squeezes on", "shrinks"),
-  threadOn: field.word("Thread glows on", "thread"),
+  pill: z.string().default("COMMAND 02"),
+  headline: z.string().default("*/compact* = shrink"),
+  command: z.string().default("/compact"),
+  tokensStart: z.number().default(120000),
+  tokensHeavy: z.number().default(182000),
+  tokensAfter: z.number().default(14000),
+  summary: z.string().default("Building: auth refresh + sticky navbar"),
+  sticker: z.string().default("THREAD KEPT"),
+  slotOn: z.string().default("slash"),
+  heavyOn: z.string().default("long"),
+  shrinkOn: z.string().default("shrinks"),
+  threadOn: z.string().default("thread"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,11 +8,11 @@ export const description =
   "Three real agent cards pop in one after another – voiceover for all scenes, pictures written as code, and the self-review that checked every scene's frames – and the last one gets a green check";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Builds *every* scene"),
-  line2: field.text("Second line", "+ checks its frames"),
-  card2On: field.word("Second card on", "every"),
-  card3On: field.word("Self-review card on", "checks"),
-  checkOn: field.word("Green check on", "frames"),
+  line1: z.string().default("Builds *every* scene"),
+  line2: z.string().default("+ checks its frames"),
+  card2On: z.string().default("every"),
+  card3On: z.string().default("checks"),
+  checkOn: z.string().default("frames"),
 });
 type Params = z.infer<typeof schema>;
 

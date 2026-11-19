@@ -6,7 +6,7 @@ description: TikMaker visual style "depth" – real logos, real website screensh
 # TikMaker style: depth
 
 This skill is the LOOK. How a scene file is written (zone, brand kit,
-fields, sound, technical) is in `.claude/skills/tikmaker-scene/SKILL.md`.
+slots, sound, technical) is in `.claude/skills/tikmaker-scene/SKILL.md`.
 
 **Read the example frames first** – they ARE the style:
 `.claude/skills/tikmaker-depth/references/01-…13-*.jpg` (the creator's

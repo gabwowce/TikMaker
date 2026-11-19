@@ -8,10 +8,10 @@ export const description =
   "A vertical phone card plays the real TikMaker agent log scrolling by, flanked by blurred real screens; an orange Follow button pops over it and is clicked";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Building in *public*"),
-  line2: field.text("Second line", "follow along"),
-  button: field.text("Button", "Follow"),
-  followOn: field.word("Follow button pops on", "Follow"),
+  line1: z.string().default("Building in *public*"),
+  line2: z.string().default("follow along"),
+  button: z.string().default("Follow"),
+  followOn: z.string().default("Follow"),
 });
 type Params = z.infer<typeof schema>;
 

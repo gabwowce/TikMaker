@@ -12,12 +12,12 @@ export const schema = z.object({
     "Reference picture",
     "The picture you gave Claude Code of the look you wanted (the storyboard sheet)",
   ),
-  headline: field.text("Headline", "+ a *picture*"),
-  badge: field.text("Badge on the picture", "ChatGPT · free"),
-  badgeOn: field.word("Badge pops on", "ChatGPT"),
-  prompt: field.text("Prompt text", "the look I want"),
-  walkFrom: field.word("Frame starts walking on", "picture"),
-  dropOn: field.word("Picture drops into Claude on", "Claude"),
+  headline: z.string().default("+ a *picture*"),
+  badge: z.string().default("ChatGPT · free"),
+  badgeOn: z.string().default("ChatGPT"),
+  prompt: z.string().default("the look I want"),
+  walkFrom: z.string().default("picture"),
+  dropOn: z.string().default("Claude"),
 });
 type Params = z.infer<typeof schema>;
 

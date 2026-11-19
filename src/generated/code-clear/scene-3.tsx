@@ -27,12 +27,12 @@ export const description =
   "Slot 1 fills with /rewind; the command runs in the terminal, three edit lines roll back one by one, and the three broken files below snap back clean";
 
 export const schema = z.object({
-  command: field.text("The command", "/rewind"),
-  slotOn: field.word("Slot fills on", "rewind"),
-  typeOn: field.word("Typed on", "Type"),
-  undoOn: field.word("Edits roll back from", "undoes"),
-  filesOn: field.word("Files light up on", "Those"),
-  cleanOn: field.word("Files clean on", "Clean"),
+  command: z.string().default("/rewind"),
+  slotOn: z.string().default("rewind"),
+  typeOn: z.string().default("Type"),
+  undoOn: z.string().default("undoes"),
+  filesOn: z.string().default("Those"),
+  cleanOn: z.string().default("Clean"),
 });
 type Params = z.infer<typeof schema>;
 

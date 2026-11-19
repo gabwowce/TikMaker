@@ -8,11 +8,11 @@ export const description =
   "The editor folds away and three empty numbered slots drop in under a headline whose counter clicks up to 3; on 'never' each slot is tagged '0 uses'";
 
 export const schema = z.object({
-  pill: field.text("Strip", "CLAUDE CODE"),
-  headline: field.text("Headline ({n} – the counter, *word* – key word)", "*{n}* unused commands"),
-  oneOn: field.word("Counter at 1 on", "one"),
-  threeOn: field.word("Counter at 3 on", "three"),
-  neverOn: field.word("'0 uses' tags on", "never"),
+  pill: z.string().default("CLAUDE CODE"),
+  headline: z.string().default("*{n}* unused commands"),
+  oneOn: z.string().default("one"),
+  threeOn: z.string().default("three"),
+  neverOn: z.string().default("never"),
 });
 type Params = z.infer<typeof schema>;
 

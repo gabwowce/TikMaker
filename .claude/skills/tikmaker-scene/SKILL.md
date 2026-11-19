@@ -1,6 +1,6 @@
 ---
 name: tikmaker-scene
-description: How to write a TikMaker code scene (src/generated/<project>/scene-N.tsx) – the picture zone, the brand kit, the file contract (component, editable fields, description), sound cues and the technical limits. Shared by every TikMaker visual style (tikmaker-explainer = clear, tikmaker-depth = depth).
+description: How to write a TikMaker code scene (src/generated/<project>/scene-N.tsx) – the picture zone, the brand kit, the file contract (component, photo/recording slots, description), sound cues and the technical limits. Shared by every TikMaker visual style (tikmaker-explainer = clear, tikmaker-depth = depth).
 ---
 
 # A TikMaker code scene
@@ -69,8 +69,8 @@ Import from `src/video/brand/kit.tsx` (relative path from the scene file:
 - `asset(path)` – the URL of a file the agent fetched with
   `scripts/asset.ts` (it prints `/assets/agent/<folder>/<name>.png|svg|jpg|mp4`)
   for `<Img src={asset(...)}>` or `<OffthreadVideo src={asset(...)}>`.
-- `field` – the editable fields (below); `wordFrame(words, word, fallback)` –
-  the frame a word is said on.
+- `field.photo` / `field.recording` – the slots for the creator's own files
+  (below); `wordFrame(words, word, fallback)` – the frame a word is said on.
 
 Never draw the spoken words as captions (the captions are there). Whether
 you draw your own background is the style's choice: the "clear" style
@@ -87,18 +87,17 @@ import type { CodeSceneProps } from "../../video/code/types";
 // One line: what the viewer sees (shown in the editor and to the reviewer).
 export const description = "One chat window grows taller and taller; its fuel bar drains to red";
 
-// What the creator may change without code – every field with a default.
+// Only the slots for the creator's own files – a scene without one has no schema.
 export const schema = z.object({
-  label: field.text("The one label", "/clear"),
-  messages: field.number("Chat bubbles", 8, { min: 2, max: 12 }),
-  drainsOn: field.word("Fuel drains on", "everything"),
+  photo: field.photo("Burning dollar", "a dollar bill on fire, cut out"),
 });
 type Params = z.infer<typeof schema>;
 
 export default function Scene3({ words, durationInFrames, params }: CodeSceneProps<Params>) {
   const frame = useCurrentFrame();
   const c = useBrand();
-  const drain = wordFrame(words, params.drainsOn, 30) - 3;
+  const label = "/clear"; // texts and numbers are plain values in the code
+  const drain = wordFrame(words, "everything", 30) - 3;
   // … one window (grey bars for the messages), one orange fuel bar
   return <AbsoluteFill>{/* the main object centred in x 130–900, y 250–1080 */}</AbsoluteFill>;
 }
@@ -107,12 +106,12 @@ export default function Scene3({ words, durationInFrames, params }: CodeScenePro
 The contract:
 - `export default` the component; it gets `index`, `durationInFrames`,
   `voiceover`, `words` (every spoken word: `text`, `frame`, `endFrame`, frames
-  from the scene's start) and `params` (the schema's values).
-- `export const schema` – the few words on screen (the one label), the
-  numbers that matter, the photo / recording slots and the words things
-  happen on, made with `field.*`
-  (`text`, `number`, `toggle`, `choice`, `photo`, `recording`, `word`). The
-  creator edits them in a form; everything else (layout, motion) stays in code.
+  from the scene's start) and `params` (the slots' files).
+- `export const schema` – ONLY when the scene has a slot for the creator's own
+  file: `field.photo` / `field.recording`. The creator puts the file in from
+  the editor. Texts, numbers and the words things happen on are plain values
+  in the code – the creator changes them by writing to the agent, who rewrites
+  the scene. Do not invent other editable fields.
 - `export const description` – one sentence, what the picture shows.
 - Self-contained: imports only `remotion`, `react`, `zod`, the brand kit,
   `../../video/code/types` and files in its own folder (`./shared`).

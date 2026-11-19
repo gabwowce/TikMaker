@@ -3,6 +3,7 @@ import { useState } from "react";
 import { MIN_FIT_SCORE, TEMPLATE_CHANGEABLE } from "../../agent/run/2-angle";
 import type { AgentRun } from "../../agent/run/run";
 import { useChangeTemplate, useTemplates } from "../../api/agent";
+import { AgentCard, Details } from "./AgentCard";
 import { StepLog } from "./StepLog";
 import { WorkingLine } from "./WorkingLine";
 
@@ -29,38 +30,38 @@ export function TemplateCard({ run }: { run: AgentRun }) {
   const step = [...run.steps].reverse().find((s) => s.name === "pickTemplate");
 
   return (
-    <div className="flex flex-col gap-1 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3">
-      <div className="flex items-center justify-between gap-2">
-        <span className="text-xs text-editor-muted">
-          <span className="text-green-400">✓</span> Template ·{" "}
-          {byAgent ? `picked by the AI · fit ${choice.score}/5` : "your choice"}
-        </span>
-        {canChange ? (
-          <Button
-            variant="subtle"
-            size="compact-xs"
-            onClick={() => setPicking(!picking)}
-          >
+    <AgentCard
+      done
+      label={`Template · ${byAgent ? `AI pick · fit ${choice.score}/5` : "your choice"}`}
+      action={
+        canChange ? (
+          <Button variant="subtle" size="compact-xs" onClick={() => setPicking(!picking)}>
             {picking ? "Cancel" : "Change"}
           </Button>
+        ) : null
+      }
+    >
+      <div className="flex flex-col gap-0.5">
+        <span className="text-sm font-semibold text-editor-text">
+          {template?.name ?? choice.videoTemplateId}
+        </span>
+        {template ? (
+          <span className="text-xs leading-snug text-editor-muted">{template.oneLine}</span>
         ) : null}
       </div>
-      <span className="text-sm font-semibold text-editor-text">
-        {template?.name ?? choice.videoTemplateId}
-      </span>
-      {template ? (
-        <span className="text-xs text-editor-muted">{template.oneLine}</span>
-      ) : null}
-      {byAgent && choice.reason ? (
-        <span className="text-xs text-editor-muted">Why: {choice.reason}</span>
-      ) : null}
       {poorFit ? (
         <span className="text-xs text-amber-400">
           Nothing in the knowledge base fits this idea well.
         </span>
       ) : null}
-
-      {step ? <StepLog step={step} /> : null}
+      {(byAgent && choice.reason) || step ? (
+        <Details label="Why this template">
+          {byAgent && choice.reason ? (
+            <span className="leading-snug text-editor-text">{choice.reason}</span>
+          ) : null}
+          {step ? <StepLog step={step} /> : null}
+        </Details>
+      ) : null}
 
       {canChange && picking ? (
         <NativeSelect
@@ -79,6 +80,6 @@ export function TemplateCard({ run }: { run: AgentRun }) {
       {change.error ? (
         <span className="text-xs text-red-400">{change.error.message}</span>
       ) : null}
-    </div>
+    </AgentCard>
   );
 }

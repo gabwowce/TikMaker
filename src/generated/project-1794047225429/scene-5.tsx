@@ -8,8 +8,8 @@ export const description =
   "Code scrolls in a dark editor window and turns into vertical scene frames that drop one by one into a scene strip along the bottom until all nine slots are full";
 
 export const schema = z.object({
-  drawOn: field.word("Frames start on", "draws"),
-  fullOn: field.word("Strip full on", "fills"),
+  drawOn: z.string().default("draws"),
+  fullOn: z.string().default("fills"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,8 +8,8 @@ export const description =
   "One flat grey screen recording gets flicked past by a swiping thumb, then the same frame bursts into orange colour and moving shapes";
 
 export const schema = z.object({
-  flickOn: field.word("Thumb flicks past on", "flat"),
-  burstOn: field.word("Bursts into motion on", "motion"),
+  flickOn: z.string().default("flat"),
+  burstOn: z.string().default("motion"),
 });
 type Params = z.infer<typeof schema>;
 

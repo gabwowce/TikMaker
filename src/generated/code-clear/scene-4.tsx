@@ -29,11 +29,11 @@ export const description =
   "Slot 2 fills with /compact; a tall scrolling chat history squeezes down into a short block inside the outline of its old size, while an orange thread line from start to finish stays unbroken";
 
 export const schema = z.object({
-  command: field.text("The command", "/compact"),
-  slotOn: field.word("Slot fills on", "compact"),
-  growOn: field.word("History grows on", "long"),
-  shrinkOn: field.word("Shrinks on", "shrinks"),
-  threadOn: field.word("Thread lights up on", "without"),
+  command: z.string().default("/compact"),
+  slotOn: z.string().default("compact"),
+  growOn: z.string().default("long"),
+  shrinkOn: z.string().default("shrinks"),
+  threadOn: z.string().default("without"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -22,14 +22,14 @@ export const description =
   "Light scene: 'Your turn – what annoys you?' and a list fills in as each is named – an app, a device, a game – each card getting an orange 'annoyed' mark";
 
 export const schema = z.object({
-  title: field.text("Headline", "*Your* turn"),
-  sub: field.text("Headline line 2", "what annoys you?"),
-  item1: field.text("Item 1", "An app"),
-  item2: field.text("Item 2", "A device"),
-  item3: field.text("Item 3", "A game"),
-  item1On: field.word("Item 1 on", "app"),
-  item2On: field.word("Item 2 on", "device"),
-  item3On: field.word("Item 3 on", "game"),
+  title: z.string().default("*Your* turn"),
+  sub: z.string().default("what annoys you?"),
+  item1: z.string().default("An app"),
+  item2: z.string().default("A device"),
+  item3: z.string().default("A game"),
+  item1On: z.string().default("app"),
+  item2On: z.string().default("device"),
+  item3On: z.string().default("game"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -24,8 +24,8 @@ export const description =
   "The terminal grows into a big Claude Code window; three empty numbered slots drop in above it while a big orange counter clicks 1, 2, 3";
 
 export const schema = z.object({
-  count: field.number("Commands", 3, { min: 1, max: 3 }),
-  dropOn: field.word("Slots drop on", "three"),
+  count: z.number().default(3),
+  dropOn: z.string().default("three"),
 });
 type Params = z.infer<typeof schema>;
 

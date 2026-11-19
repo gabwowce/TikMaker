@@ -8,9 +8,9 @@ export const description =
   "The same clip twice: on top a flat grey screen recording, below it the same clip alive with orange moving shapes, and an orange '01' badge pops onto its corner";
 
 export const schema = z.object({
-  badge: field.text("Badge", "01"),
-  badgeOn: field.word("Badge pops on", "skills"),
-  liveOn: field.word("Motion clip lights up on", "motion"),
+  badge: z.string().default("01"),
+  badgeOn: z.string().default("skills"),
+  liveOn: z.string().default("motion"),
 });
 type Params = z.infer<typeof schema>;
 

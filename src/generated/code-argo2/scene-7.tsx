@@ -12,9 +12,9 @@ export const schema = z.object({
     "The editor with the built video (optional)",
     "TikMaker editor right after the agent finishes: the scene strip fills, the timeline shows blocks, voice and captions, the preview plays – 4 s",
   ),
-  scenes: field.number("Scenes in the strip", 8, { min: 4, max: 10 }),
-  landsOn: field.word("Video lands on", "lands"),
-  timelineOn: field.word("Timeline fills on", "timeline"),
+  scenes: z.number().default(8),
+  landsOn: z.string().default("lands"),
+  timelineOn: z.string().default("timeline"),
 });
 type Params = z.infer<typeof schema>;
 

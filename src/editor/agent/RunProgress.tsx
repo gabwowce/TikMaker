@@ -1,5 +1,5 @@
 import { Button, Loader } from "@mantine/core";
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
 import { VISUAL_STYLES } from "../../agent/visualStyles";
 import type { AgentRun } from "../../agent/run/run";
 import type { RunStatus } from "../../agent/run/status";
@@ -85,6 +85,8 @@ function RoadBar({ run }: { run: AgentRun }) {
 // What the user asked for, as the first message of the conversation, with the
 // form's choices underneath so the run explains itself later too.
 function IdeaBubble({ run }: { run: AgentRun }) {
+  // a long idea folds to a few lines; the whole text is one click away
+  const [open, setOpen] = useState(false);
   const {
     idea,
     targetSeconds,
@@ -102,11 +104,29 @@ function IdeaBubble({ run }: { run: AgentRun }) {
     `style: ${VISUAL_STYLES[run.input.visualStyle ?? "clear"].label}`,
   ];
   return (
-    <div className="ml-6 flex flex-col gap-1 rounded-2xl rounded-br-none bg-editor-panel-raised px-3 py-2">
-      <span className="text-sm text-editor-text">{idea}</span>
-      <span className="text-xs text-editor-muted">
-        Idea · {notes.join(" · ")}
+    <div className="ml-8 flex flex-col gap-1.5 rounded-xl rounded-br-sm bg-editor-panel-raised px-3 py-2">
+      <span className={`text-sm leading-snug text-editor-text ${open ? "" : "line-clamp-4"}`}>
+        {idea}
       </span>
+      {idea.length > 220 ? (
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          className="cursor-pointer self-start border-0 bg-transparent p-0 text-[11px] text-editor-accent"
+        >
+          {open ? "Show less" : "Show more"}
+        </button>
+      ) : null}
+      <div className="flex flex-wrap gap-1">
+        {notes.map((note) => (
+          <span
+            key={note}
+            className="rounded-full border border-solid border-editor-border px-1.5 py-px text-[10px] text-editor-muted"
+          >
+            {note}
+          </span>
+        ))}
+      </div>
     </div>
   );
 }

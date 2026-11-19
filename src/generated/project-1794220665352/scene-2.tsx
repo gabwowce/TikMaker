@@ -25,11 +25,11 @@ export const schema = z.object({
     "Typing the sentence",
     "Claude Code in your terminal (dark theme, font big, window ~16:10): type the sentence “A glowing light bulb cracks open and a tiny 3D city builds itself out of it, block by block, then day turns to night”, press Enter, stop once Claude starts answering. ~6 s, speed it up if longer",
   ),
-  headline: field.text("Headline", "*ONE* sentence"),
-  bulbOn: field.word("Bulb lights on", "bulb"),
-  burstOn: field.word("Burst lights on", "cracks"),
-  cityOn: field.word("City lights on", "city"),
-  nightOn: field.word("Moon lights on", "night"),
+  headline: z.string().default("*ONE* sentence"),
+  bulbOn: z.string().default("bulb"),
+  burstOn: z.string().default("cracks"),
+  cityOn: z.string().default("city"),
+  nightOn: z.string().default("night"),
 });
 type Params = z.infer<typeof schema>;
 

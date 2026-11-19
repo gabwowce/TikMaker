@@ -11,11 +11,11 @@ const RECORD =
   "TikMaker, an empty project, the AI agent panel on the right. Click 'Video idea', type your one sentence, scroll to the 'Start' button and click it. Crop to the agent panel. About 3 s.";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Type the *idea*"),
-  line2: field.text("Second line", "→ hit *Start*"),
+  line1: z.string().default("Type the *idea*"),
+  line2: z.string().default("→ hit *Start*"),
   demo: field.recording("Your recording (optional)", RECORD),
-  typeOn: field.word("Typing starts on", "type"),
-  startOn: field.word("Start is clicked on", "Start"),
+  typeOn: z.string().default("type"),
+  startOn: z.string().default("Start"),
 });
 type Params = z.infer<typeof schema>;
 

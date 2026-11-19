@@ -8,10 +8,10 @@ export const description =
   "The token drops from the rail and splits into three hook cards; the middle one is tapped and lights orange, the other two fade, and it flies back up to tick step 2";
 
 export const schema = z.object({
-  hooks: field.number("Hook cards", 3, { min: 2, max: 3 }),
-  picked: field.number("Picked card (1–3)", 2, { min: 1, max: 3 }),
-  splitOn: field.word("Cards split on", "three"),
-  pickOn: field.word("Card picked on", "pick"),
+  hooks: z.number().default(3),
+  picked: z.number().default(2),
+  splitOn: z.string().default("three"),
+  pickOn: z.string().default("pick"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,9 +8,9 @@ export const description =
   "The phone keeps playing as it moves left; an orange comment bubble pops up beside it and the TikMaker name lands under it";
 
 export const schema = z.object({
-  name: field.text("Name", "TikMaker"),
-  commentOn: field.word("Comment pops on", "comment"),
-  nameOn: field.word("Name appears on", "TikMaker"),
+  name: z.string().default("TikMaker"),
+  commentOn: z.string().default("comment"),
+  nameOn: z.string().default("TikMaker"),
 });
 type Params = z.infer<typeof schema>;
 

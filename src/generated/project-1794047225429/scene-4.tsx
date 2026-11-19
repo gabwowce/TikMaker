@@ -8,10 +8,10 @@ export const description =
   "The token drops from the rail and unrolls into a script card; scene rows stack up one by one, the orange Approve button is pressed with a check and the card flies up to tick step 3";
 
 export const schema = z.object({
-  button: field.text("Button", "Approve"),
-  rows: field.number("Script rows", 5, { min: 3, max: 6 }),
-  rowsOn: field.word("Rows start on", "script"),
-  approveOn: field.word("Approve pressed on", "Approve"),
+  button: z.string().default("Approve"),
+  rows: z.number().default(5),
+  rowsOn: z.string().default("script"),
+  approveOn: z.string().default("Approve"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -12,12 +12,12 @@ export const schema = z.object({
     "3D clip (background, last second)",
     "Your finished 12-s bulb→city clip (9:16 MP4). Used dimmed behind the comment: seconds 11.3–11.9, the glowing night city",
   ),
-  headline: field.text("Headline", "Comment *“3D”*"),
-  comment: field.text("Comment text", "3D"),
-  reply: field.text("Reply", "Exact prompt + setup"),
-  typeOn: field.word("Typed on", "3D"),
-  sendOn: field.word("Sent on", "send"),
-  replyOn: field.word("Reply on", "prompt"),
+  headline: z.string().default("Comment *“3D”*"),
+  comment: z.string().default("3D"),
+  reply: z.string().default("Exact prompt + setup"),
+  typeOn: z.string().default("3D"),
+  sendOn: z.string().default("send"),
+  replyOn: z.string().default("prompt"),
 });
 type Params = z.infer<typeof schema>;
 

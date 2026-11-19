@@ -21,14 +21,14 @@ export const description =
   "A Claude Code window with three files turning red as broken; /rewind is typed and a green U-turn arrow sweeps over them as they turn back to green";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "Broke *3 files?*"),
-  file1: field.text("File 1", "auth.ts"),
-  file2: field.text("File 2", "api.ts"),
-  file3: field.text("File 3", "cart.ts"),
-  command: field.text("Command typed", "/rewind"),
-  breakOn: field.word("Files turn red on", "broke"),
-  typeOn: field.word("Command typed on", "One"),
-  undoOn: field.word("Arrow sweeps on", "undoes"),
+  headline: z.string().default("Broke *3 files?*"),
+  file1: z.string().default("auth.ts"),
+  file2: z.string().default("api.ts"),
+  file3: z.string().default("cart.ts"),
+  command: z.string().default("/rewind"),
+  breakOn: z.string().default("broke"),
+  typeOn: z.string().default("One"),
+  undoOn: z.string().default("undoes"),
 });
 type Params = z.infer<typeof schema>;
 

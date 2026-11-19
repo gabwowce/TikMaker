@@ -11,11 +11,11 @@ const RECORD =
   "TikMaker editor with a video the agent built: start on the empty project's 'Video idea' box with your one sentence typed, then cut to the same project built – the scene strip and timeline full, the vertical preview playing. 3–4 s, no mouse wandering.";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "*One* sentence"),
-  line2: field.text("Second line", "→ *entire* video"),
+  line1: z.string().default("*One* sentence"),
+  line2: z.string().default("→ *entire* video"),
   demo: field.recording("Your recording (optional)", RECORD),
-  builtOn: field.word("The built video lands on", "built"),
-  line2On: field.word("Second line appears on", "entire"),
+  builtOn: z.string().default("built"),
+  line2On: z.string().default("entire"),
 });
 type Params = z.infer<typeof schema>;
 

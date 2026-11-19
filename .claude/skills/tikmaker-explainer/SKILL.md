@@ -11,7 +11,7 @@ must **hook and hold** – and look good enough that people want the tool that
 made them. Simple to understand, with a "wow" in how it moves.
 
 This skill is the LOOK. How a scene file is written (zone, brand kit,
-fields, sound, technical) is in `.claude/skills/tikmaker-scene/SKILL.md`.
+slots, sound, technical) is in `.claude/skills/tikmaker-scene/SKILL.md`.
 
 ## The look: clear at a glance, not detailed
 

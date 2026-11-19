@@ -26,15 +26,15 @@ export const description =
   "The Claude agent runs three stations – trends, ideas, scripts – lighting each as it is named; then the pipeline shrinks to the top and a scheduled-task card with a clock and four weeks appears, a manual start button gets struck out, and each week runs and fills with a new script on its own";
 
 export const schema = z.object({
-  trendsOn: field.word("Trends station on", "trending"),
-  ideasOn: field.word("Ideas station on", "idea"),
-  scriptsOn: field.word("Scripts station on", "script"),
-  scheduleOn: field.word("Schedule card appears on", "scheduled"),
-  weeksOn: field.word("Weeks start running on", "week"),
-  noPromptOn: field.word("Start button appears on", "prompting"),
-  noStartOn: field.word("Start button struck out on", "start"),
-  label: field.text("Schedule label", "Every week"),
-  weeks: field.number("Weeks shown", 4, { min: 3, max: 5 }),
+  trendsOn: z.string().default("trending"),
+  ideasOn: z.string().default("idea"),
+  scriptsOn: z.string().default("script"),
+  scheduleOn: z.string().default("scheduled"),
+  weeksOn: z.string().default("week"),
+  noPromptOn: z.string().default("prompting"),
+  noStartOn: z.string().default("start"),
+  label: z.string().default("Every week"),
+  weeks: z.number().default(4),
 });
 type Params = z.infer<typeof schema>;
 

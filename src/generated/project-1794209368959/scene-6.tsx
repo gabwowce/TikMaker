@@ -22,13 +22,13 @@ export const description =
   "One big SKILL.md file opens to show a few grey lines, shrinks to the corner and an arrow carries it into Claude, which draws three scene cards one after another";
 
 export const schema = z.object({
-  fileName: field.text("File name", "SKILL.md"),
-  openOn: field.word("File opens on", "markdown"),
-  claudeOn: field.word("Goes into Claude on", "claude"),
-  drawsOn: field.word("First scene drawn on", "draws"),
-  everyOn: field.word("Second scene on", "every"),
-  sceneOn: field.word("Third scene on", "scene"),
-  anyoneOn: field.word("File lights up on", "anyone"),
+  fileName: z.string().default("SKILL.md"),
+  openOn: z.string().default("markdown"),
+  claudeOn: z.string().default("claude"),
+  drawsOn: z.string().default("draws"),
+  everyOn: z.string().default("every"),
+  sceneOn: z.string().default("scene"),
+  anyoneOn: z.string().default("anyone"),
 });
 type Params = z.infer<typeof schema>;
 

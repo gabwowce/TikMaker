@@ -8,14 +8,14 @@ export const description =
   "Style pill '01 Kinetic Type'; the clip dims and three huge bold words slam onto it one by one, the last in orange";
 
 export const schema = z.object({
-  number: field.text("Number", "01"),
-  name: field.text("Style name", "Kinetic Type"),
-  slam: field.text("Words that slam in (separated by |)", "SHIP|IT|FASTER"),
-  nameOn: field.word("Name appears on", "kinetic"),
-  firstOn: field.word("First word slams on", "every"),
-  secondOn: field.word("Second word slams on", "word"),
-  thirdOn: field.word("Third word slams on", "slams"),
-  punchOn: field.word("All words punch on", "big"),
+  number: z.string().default("01"),
+  name: z.string().default("Kinetic Type"),
+  slam: z.string().default("SHIP|IT|FASTER"),
+  nameOn: z.string().default("kinetic"),
+  firstOn: z.string().default("every"),
+  secondOn: z.string().default("word"),
+  thirdOn: z.string().default("slams"),
+  punchOn: z.string().default("big"),
 });
 type Params = z.infer<typeof schema>;
 

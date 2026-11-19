@@ -8,8 +8,8 @@ export const description =
   "The rail bends back into the pipe between the idea bubble and the phone; the orange MP4 file flies into the phone and the finished video plays with its captions, the phone glowing";
 
 export const schema = z.object({
-  bubbleOn: field.word("Bubble returns on", "sentence"),
-  landOn: field.word("File lands in phone on", "finished"),
+  bubbleOn: z.string().default("sentence"),
+  landOn: z.string().default("finished"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -23,14 +23,14 @@ const RECORD =
   "Claude Code in a terminal with a long conversation on screen (zoom the terminal so the text is big). Start 1 s before typing: type /clear, press Enter – the history disappears and an empty prompt is left. Stop 2 s after.";
 
 export const schema = z.object({
-  pill: field.text("Strip", "FIX 01"),
-  headline: field.text("Headline (*word* – key word)", "Fix: */clear* per task"),
+  pill: z.string().default("FIX 01"),
+  headline: z.string().default("Fix: */clear* per task"),
   recording: field.recording("Typing /clear in Claude Code", RECORD),
-  tokens: field.number("Context before /clear (tokens)", 148000, { min: 0 }),
-  sticker: field.text("Sticker", "$0.00"),
-  playOn: field.word("Recording plays from", "type"),
-  clearOn: field.word("Context empties on", "clear"),
-  stickerOn: field.word("Sticker on", "nothing"),
+  tokens: z.number().default(148000),
+  sticker: z.string().default("$0.00"),
+  playOn: z.string().default("type"),
+  clearOn: z.string().default("clear"),
+  stickerOn: z.string().default("nothing"),
 });
 type Params = z.infer<typeof schema>;
 

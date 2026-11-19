@@ -8,10 +8,10 @@ export const description =
   "Under the step bar a script card fills row by row – one numbered row per scene – then the cursor clicks the orange Approve button and step 3 ticks";
 
 export const schema = z.object({
-  button: field.text("The button", "Approve"),
-  scenes: field.number("Scene rows", 5, { min: 3, max: 6 }),
-  fillOn: field.word("Rows fill on", "scene"),
-  approveOn: field.word("Approve clicked on", "approve"),
+  button: z.string().default("Approve"),
+  scenes: z.number().default(5),
+  fillOn: z.string().default("scene"),
+  approveOn: z.string().default("approve"),
 });
 type Params = z.infer<typeof schema>;
 

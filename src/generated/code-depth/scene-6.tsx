@@ -23,12 +23,12 @@ export const description =
   "Light scene: the finished three-command list shrinks to the side, a comment bubble pops up and types a request, and a big orange Follow button pulses";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "Want *more* tips?"),
-  comment: field.text("The comment", "more Claude Code tips pls 🙏"),
-  user: field.text("Commenter name", "@vibe.coder"),
-  button: field.text("Button", "+ Follow"),
-  commentOn: field.word("Comment pops on", "comment"),
-  followOn: field.word("Follow pulses on", "follow"),
+  headline: z.string().default("Want *more* tips?"),
+  comment: z.string().default("more Claude Code tips pls 🙏"),
+  user: z.string().default("@vibe.coder"),
+  button: z.string().default("+ Follow"),
+  commentOn: z.string().default("comment"),
+  followOn: z.string().default("follow"),
 });
 type Params = z.infer<typeof schema>;
 

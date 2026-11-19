@@ -8,11 +8,11 @@ export const description =
   "A glass Claude Code terminal: 'build me the game I wish existed' is typed letter by letter, then a 'v1 · this weekend' pill pops under it";
 
 export const schema = z.object({
-  title: field.text("Headline", "Ask *Claude Code*"),
-  prompt: field.text("Typed prompt", "build me the game I wish existed"),
-  pill: field.text("Pill", "v1 · this weekend"),
-  typeOn: field.word("Typing starts on", "ask"),
-  pillOn: field.word("Pill pops on", "weekend"),
+  title: z.string().default("Ask *Claude Code*"),
+  prompt: z.string().default("build me the game I wish existed"),
+  pill: z.string().default("v1 · this weekend"),
+  typeOn: z.string().default("ask"),
+  pillOn: z.string().default("weekend"),
 });
 type Params = z.infer<typeof schema>;
 

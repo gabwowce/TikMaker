@@ -12,10 +12,10 @@ export const schema = z.object({
     "The hooks card (optional)",
     "TikMaker agent panel with the three hooks to pick from: hover the three, click the second one – the panel only, 3 s",
   ),
-  hook: field.text("The picked hook", "Re-cloned the whole repo?"),
-  writesOn: field.word("Hooks appear on", "writes"),
-  pickOn: field.word("Hook clicked on", "pick"),
-  picked: field.number("Hook that gets picked", 2, { min: 1, max: 3 }),
+  hook: z.string().default("Re-cloned the whole repo?"),
+  writesOn: z.string().default("writes"),
+  pickOn: z.string().default("pick"),
+  picked: z.number().default(2),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,9 +8,9 @@ export const description =
   "An idea bubble with one orange sentence sends a glowing token down a curved pipe into a big phone that starts playing a finished video; six stations pop onto the pipe";
 
 export const schema = z.object({
-  bubbleOn: field.word("Bubble appears on", "sentence"),
-  phoneOn: field.word("Phone lands on", "finished"),
-  stationsOn: field.word("Stations pop on", "step"),
+  bubbleOn: z.string().default("sentence"),
+  phoneOn: z.string().default("finished"),
+  stationsOn: z.string().default("step"),
 });
 type Params = z.infer<typeof schema>;
 

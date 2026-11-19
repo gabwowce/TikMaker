@@ -31,11 +31,11 @@ export const description =
   "The pipeline rises to the top; below it one orange line types itself into an input box, the big 'Start' button is pressed and the line flies up into the first station";
 
 export const schema = z.object({
-  button: field.text("Button label", "Start"),
-  typeOn: field.word("Typing starts on", "type"),
-  typedBy: field.word("Typing done on", "idea"),
-  hotOn: field.word("Button lights up on", "hit"),
-  pressOn: field.word("Button pressed on", "Start"),
+  button: z.string().default("Start"),
+  typeOn: z.string().default("type"),
+  typedBy: z.string().default("idea"),
+  hotOn: z.string().default("hit"),
+  pressOn: z.string().default("Start"),
 });
 type Params = z.infer<typeof schema>;
 

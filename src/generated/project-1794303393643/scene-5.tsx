@@ -9,10 +9,10 @@ export const description =
 
 export const schema = z.object({
   gameplay: field.recording("Link preview (gameplay)", "The same gameplay recording – its fireworks frame is the link preview"),
-  friend: field.text("Friend's name", "Alex"),
-  linkTitle: field.text("Link title", "Fly through my city"),
-  bubbleOn: field.word("Bubble arrives on", "game"),
-  tapOn: field.word("Thumb taps on", "friend"),
+  friend: z.string().default("Alex"),
+  linkTitle: z.string().default("Fly through my city"),
+  bubbleOn: z.string().default("game"),
+  tapOn: z.string().default("friend"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,9 +8,9 @@ export const description =
   "The Google Sheet content calendar fills row by row with dates, ideas and scripts, the row being written in orange, until a big orange check stamps it done";
 
 export const schema = z.object({
-  rows: field.number("Calendar rows", 7, { min: 3, max: 9 }),
-  fillOn: field.word("Rows start filling on", "your"),
-  stampOn: field.word("Check stamps on", "scripts"),
+  rows: z.number().default(7),
+  fillOn: z.string().default("your"),
+  stampOn: z.string().default("scripts"),
 });
 type Params = z.infer<typeof schema>;
 

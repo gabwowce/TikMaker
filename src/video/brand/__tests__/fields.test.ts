@@ -1,44 +1,28 @@
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import { describeFields, field } from "../fields";
+import { describeSlots, field } from "../fields";
 import { wordFrame } from "../kit";
 import { sceneParams } from "../../code/params";
 
-describe("code scene fields", () => {
+describe("code scene slots", () => {
   const schema = z.object({
-    title: field.text("Headline", "One *endless* session"),
-    tokens: field.number("Tokens", 184000, { min: 0, max: 1e6 }),
     photo: field.photo("Burning dollar", "a dollar bill on fire"),
+    title: z.string().default("One *endless* session"),
     demo: field.recording("Demo", "type /clear"),
-    at: field.word("Appears on", "dollars"),
-    look: field.choice("Look", ["cutout", "card"], "card"),
-    loud: field.toggle("Shake", false),
-    plain: z.string().default("x"),
   });
 
-  it("lists every field for the form, in order", () => {
-    const fields = describeFields(schema);
-    expect(fields.map((f) => [f.key, f.kind])).toEqual([
-      ["title", "text"],
-      ["tokens", "number"],
-      ["photo", "photo"],
-      ["demo", "recording"],
-      ["at", "word"],
-      ["look", "choice"],
-      ["loud", "toggle"],
-      ["plain", "text"],
+  it("lists only the photo and recording slots, in order", () => {
+    expect(describeSlots(schema)).toEqual([
+      { key: "photo", kind: "photo", label: "Burning dollar", hint: "a dollar bill on fire" },
+      { key: "demo", kind: "recording", label: "Demo", hint: "type /clear" },
     ]);
-    expect(fields[1]).toMatchObject({ label: "Tokens", min: 0, max: 1e6 });
-    expect(fields[2].hint).toBe("a dollar bill on fire");
-    expect(fields[5].options).toEqual(["cutout", "card"]);
   });
 
   it("gives the component the defaults", () => {
-    expect(sceneParams({ schema }, {})).toMatchObject({
-      title: "One *endless* session",
+    expect(sceneParams({ schema }, {})).toEqual({
       photo: "",
-      at: "dollars",
-      look: "card",
+      title: "One *endless* session",
+      demo: "",
     });
   });
 });

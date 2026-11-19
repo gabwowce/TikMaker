@@ -8,11 +8,11 @@ export const description =
   "The step bar moves to Building; three folded cards – pictures, motion, voiceover – land one by one, then an orange lens sweeps a strip of the video's frames and checks each one";
 
 export const schema = z.object({
-  picturesOn: field.word("Pictures card on", "pictures"),
-  motionOn: field.word("Motion card on", "motion"),
-  voiceOn: field.word("Voiceover card on", "voiceover"),
-  checksOn: field.word("Frame check starts on", "checks"),
-  frames: field.number("Frames checked", 5, { min: 3, max: 5 }),
+  picturesOn: z.string().default("pictures"),
+  motionOn: z.string().default("motion"),
+  voiceOn: z.string().default("voiceover"),
+  checksOn: z.string().default("checks"),
+  frames: z.number().default(5),
 });
 type Params = z.infer<typeof schema>;
 

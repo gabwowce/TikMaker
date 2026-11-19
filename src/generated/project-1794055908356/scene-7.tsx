@@ -8,9 +8,9 @@ export const description =
   "A globe and a Google Sheets icon slide in from both sides and plug into the Claude Code terminal with a cable each, each lighting orange as it connects";
 
 export const schema = z.object({
-  step: field.number("Step number", 4, { min: 1, max: 9 }),
-  webOn: field.word("Web plugs in on", "web"),
-  sheetOn: field.word("Sheet plugs in on", "google"),
+  step: z.number().default(4),
+  webOn: z.string().default("web"),
+  sheetOn: z.string().default("google"),
 });
 type Params = z.infer<typeof schema>;
 

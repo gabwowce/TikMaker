@@ -8,9 +8,9 @@ export const description =
   "Five icon stations – idea, hooks, script, scenes, play – draw themselves along one pipe that bends down into an empty phone, and an orange dot runs the whole way into it";
 
 export const schema = z.object({
-  drawOn: field.word("Pipe finishes on", "pipeline"),
-  flowOn: field.word("Dot starts on", "sentence"),
-  arriveOn: field.word("Dot reaches the phone on", "video"),
+  drawOn: z.string().default("pipeline"),
+  flowOn: z.string().default("sentence"),
+  arriveOn: z.string().default("video"),
 });
 type Params = z.infer<typeof schema>;
 

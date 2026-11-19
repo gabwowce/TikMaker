@@ -8,8 +8,8 @@ export const description =
   "An orange dot runs through all five checked stations and shoots out of the play station into a big phone, which lights up playing the finished video";
 
 export const schema = z.object({
-  runOn: field.word("Dot starts on", "sentence"),
-  landOn: field.word("Phone plays on", "finished"),
+  runOn: z.string().default("sentence"),
+  landOn: z.string().default("finished"),
 });
 type Params = z.infer<typeof schema>;
 

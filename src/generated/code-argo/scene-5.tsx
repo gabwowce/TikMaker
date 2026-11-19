@@ -11,11 +11,11 @@ const RECORD =
   "TikMaker agent panel on the script card: scroll slowly through the scenes (each with its voiceover and what it shows), then click 'Approve' so the step bar moves to Building. Crop to the panel. About 3.5 s.";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "The whole *script*"),
-  line2: field.text("Second line", "scene by scene"),
+  line1: z.string().default("The whole *script*"),
+  line2: z.string().default("scene by scene"),
   demo: field.recording("Your recording (optional)", RECORD),
-  sceneOn: field.word("Second line appears on", "scene"),
-  approveOn: field.word("Approve is clicked on", "Approve"),
+  sceneOn: z.string().default("scene"),
+  approveOn: z.string().default("Approve"),
 });
 type Params = z.infer<typeof schema>;
 

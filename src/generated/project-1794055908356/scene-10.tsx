@@ -9,12 +9,12 @@ export const description =
   "The chat bubble is struck through and falls away; the 'Content Strategist' ID badge slides in, gets a weekly-schedule clock, moves up and fills one content calendar after another, week after week";
 
 export const schema = z.object({
-  title: field.text("Badge title", "Content Strategist"),
-  strikeOn: field.word("Strike-through on", "not"),
-  badgeOn: field.word("Badge lands on", "employee"),
-  scheduleOn: field.word("Schedule clock pops on", "schedule"),
-  fillsOn: field.word("Calendar fills on", "fills"),
-  weekOn: field.word("Next week starts on", "every"),
+  title: z.string().default("Content Strategist"),
+  strikeOn: z.string().default("not"),
+  badgeOn: z.string().default("employee"),
+  scheduleOn: z.string().default("schedule"),
+  fillsOn: z.string().default("fills"),
+  weekOn: z.string().default("every"),
 });
 type Params = z.infer<typeof schema>;
 

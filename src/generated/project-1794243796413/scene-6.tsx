@@ -21,14 +21,14 @@ export const description =
   "The real Hacker News post of nesformer: its line 'Opus 5.5 built working weights and code with only two prompts' glows under '2 prompts', then the camera flies to '298 points' and rings it while a huge 298 counts up";
 
 export const schema = z.object({
-  first: field.text("Headline", "*2* prompts"),
-  firstSub: field.text("Headline line 2", "Claude Opus built it"),
-  points: field.number("Points on Hacker News", 298, { min: 0 }),
-  pointsLabel: field.text("Under the number", "points on Hacker News"),
-  creator: field.text("Creator", "dbreunig"),
-  link: field.text("Link next to the creator", "nesformer on GitHub"),
-  promptsOn: field.word("'2 prompts' appears on", "two"),
-  statOn: field.word("Number appears on", "298"),
+  first: z.string().default("*2* prompts"),
+  firstSub: z.string().default("Claude Opus built it"),
+  points: z.number().default(298),
+  pointsLabel: z.string().default("points on Hacker News"),
+  creator: z.string().default("dbreunig"),
+  link: z.string().default("nesformer on GitHub"),
+  promptsOn: z.string().default("two"),
+  statOn: z.string().default("298"),
 });
 type Params = z.infer<typeof schema>;
 

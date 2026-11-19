@@ -20,12 +20,12 @@ export const description =
   "Three files in a Claude Code editor break and turn orange, /rewind is typed below, and a U-turn arrow sweeps over them as they come back clean";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "Broke *3* files?"),
-  command: field.text("Command typed", "/rewind"),
-  sticker: field.text("Sticker", "ONE command"),
-  breakOn: field.word("Files break on", "broke"),
-  typeOn: field.word("Command typed on", "One"),
-  undoOn: field.word("Arrow sweeps on", "undoes"),
+  headline: z.string().default("Broke *3* files?"),
+  command: z.string().default("/rewind"),
+  sticker: z.string().default("ONE command"),
+  breakOn: z.string().default("broke"),
+  typeOn: z.string().default("One"),
+  undoOn: z.string().default("undoes"),
 });
 type Params = z.infer<typeof schema>;
 

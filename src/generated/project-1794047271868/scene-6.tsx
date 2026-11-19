@@ -12,7 +12,7 @@ const RECORD =
 
 export const schema = z.object({
   demo: field.recording("Script → Approve", RECORD),
-  lightOn: field.word("Station lights up on", "Third"),
+  lightOn: z.string().default("Third"),
 });
 type Params = z.infer<typeof schema>;
 

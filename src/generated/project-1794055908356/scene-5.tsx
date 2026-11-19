@@ -27,18 +27,18 @@ export const description =
   "A Claude Code terminal opens and 'You are my content strategist' types out in it; the line drops into a CLAUDE.md file that slides out below and gets a check, and every time the terminal restarts the line flies back up into it by itself";
 
 export const schema = z.object({
-  step: field.number("Step number", 2, { min: 1, max: 9 }),
-  roleText: field.text("Role line", "You are my content strategist"),
-  fileName: field.text("File name", "CLAUDE.md"),
-  openOn: field.word("Terminal opens on", "open"),
-  typeOn: field.word("Role typed from", "you"),
-  doneOn: field.word("Role typed by", "strategist"),
-  saveOn: field.word("Line drops into the file on", "save"),
-  nameOn: field.word("File name lights up on", "md"),
-  checkOn: field.word("File checked on", "permanent"),
-  readsOn: field.word("First restart on", "reads"),
-  lastOn: field.word("Last restart on", "reuse"),
-  restarts: field.number("Restarts shown", 3, { min: 1, max: 4 }),
+  step: z.number().default(2),
+  roleText: z.string().default("You are my content strategist"),
+  fileName: z.string().default("CLAUDE.md"),
+  openOn: z.string().default("open"),
+  typeOn: z.string().default("you"),
+  doneOn: z.string().default("strategist"),
+  saveOn: z.string().default("save"),
+  nameOn: z.string().default("md"),
+  checkOn: z.string().default("permanent"),
+  readsOn: z.string().default("reads"),
+  lastOn: z.string().default("reuse"),
+  restarts: z.number().default(3),
 });
 type Params = z.infer<typeof schema>;
 

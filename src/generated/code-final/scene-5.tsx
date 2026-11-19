@@ -20,19 +20,19 @@ export const description =
   "Slot 3 fills with Plan mode; the Shift and Tab keys press down, a numbered plan unfolds in the terminal and the files beside it stay locked with padlocks";
 
 export const schema = z.object({
-  pill: field.text("Strip", "COMMAND 03"),
-  headline: field.text("Headline (*word* – key word)", "*Plan* before edits"),
-  slotName: field.text("Slot name", "Plan mode"),
-  step1: field.text("Plan step 1", "Read src/auth/session.ts"),
-  step2: field.text("Plan step 2", "Add a refresh-token check"),
-  step3: field.text("Plan step 3", "Update tests/auth.test.ts"),
-  step4: field.text("Plan step 4", "Run npm test"),
-  sticker: field.text("Sticker", "0 FILES TOUCHED"),
-  slotOn: field.word("Slot fills on", "plan"),
-  shiftOn: field.word("Shift pressed on", "Shift"),
-  tabOn: field.word("Tab pressed on", "Tab"),
-  touchedOn: field.word("Sticker on", "touched"),
-  happyOn: field.word("'Yes' lights on", "happy"),
+  pill: z.string().default("COMMAND 03"),
+  headline: z.string().default("*Plan* before edits"),
+  slotName: z.string().default("Plan mode"),
+  step1: z.string().default("Read src/auth/session.ts"),
+  step2: z.string().default("Add a refresh-token check"),
+  step3: z.string().default("Update tests/auth.test.ts"),
+  step4: z.string().default("Run npm test"),
+  sticker: z.string().default("0 FILES TOUCHED"),
+  slotOn: z.string().default("plan"),
+  shiftOn: z.string().default("Shift"),
+  tabOn: z.string().default("Tab"),
+  touchedOn: z.string().default("touched"),
+  happyOn: z.string().default("happy"),
 });
 type Params = z.infer<typeof schema>;
 

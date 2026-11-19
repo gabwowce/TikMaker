@@ -12,7 +12,7 @@ const RECORD =
 
 export const schema = z.object({
   editor: field.recording("Editor with the built video", RECORD),
-  landsOn: field.word("It lands on", "lands"),
+  landsOn: z.string().default("lands"),
 });
 type Params = z.infer<typeof schema>;
 

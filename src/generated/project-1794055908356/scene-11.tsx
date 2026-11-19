@@ -8,9 +8,9 @@ export const description =
   "A comment box pops up and types 'more AI employees!' with an orange send button, while a dimmed Claude Code terminal blinks behind it";
 
 export const schema = z.object({
-  comment: field.text("Comment typed", "more AI employees!"),
-  boxOn: field.word("Comment box pops on", "comment"),
-  sendOn: field.word("Send lights on", "claude"),
+  comment: z.string().default("more AI employees!"),
+  boxOn: z.string().default("comment"),
+  sendOn: z.string().default("claude"),
 });
 type Params = z.infer<typeof schema>;
 

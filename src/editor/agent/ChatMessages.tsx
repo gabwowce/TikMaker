@@ -5,6 +5,7 @@ import type { AgentRun } from "../../agent/run/run";
 import { useDecide } from "../../api/agent";
 import { loadCustomSfx } from "../../api/library";
 import { useProjectStore } from "../state/projectStore";
+import { AgentTextView, AssumedNote, isAssumedText } from "./AgentCard";
 import { QuestionsCard } from "./QuestionsCard";
 import { ReviewView } from "./ReviewView";
 
@@ -157,7 +158,7 @@ function UserMessage({
   onApply: (targets: ChatTarget[]) => void;
 }) {
   return (
-    <div className="ml-6 flex flex-col gap-1 rounded-2xl rounded-br-none bg-editor-panel-raised px-3 py-2">
+    <div className="ml-8 flex flex-col gap-1 rounded-xl rounded-br-sm bg-editor-panel-raised px-3 py-2">
       {message.attachments?.length ? (
         <div className="flex flex-wrap gap-1">
           {message.attachments.map((attachment, i) => (
@@ -187,12 +188,21 @@ function AgentMessage({
 }) {
   const decide = useDecide();
   const proposal = message.proposal;
+  const plain = !message.review && !message.questions?.length && !proposal;
+  if (plain && isAssumedText(message.text)) return <AssumedNote text={message.text} />;
+  const warn = plain && message.text.startsWith("Value check");
   return (
-    <div className="flex flex-col gap-2 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3 text-xs text-editor-text">
+    <div
+      className={`flex flex-col gap-2 rounded-xl border border-solid p-3 text-xs text-editor-text ${warn ? "border-amber-500/50" : "border-editor-border"}`}
+    >
       {message.review ? (
         <ReviewView review={message.review} />
+      ) : message.questions?.length ? (
+        <span className="text-[11px] font-semibold tracking-wide text-editor-muted uppercase">
+          {message.questions.length === 1 ? "A question" : `${message.questions.length} questions`}
+        </span>
       ) : (
-        <span className="whitespace-pre-line">{message.text}</span>
+        <AgentTextView text={message.text} />
       )}
       {message.questions?.length ? (
         <QuestionsCard run={run} message={message} />

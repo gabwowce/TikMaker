@@ -8,11 +8,11 @@ export const description =
   "The frames gather into a big Render MP4 button; it is pressed, a bar fills to the end and an orange MP4 file slides out, ticking the last step";
 
 export const schema = z.object({
-  button: field.text("Button", "Render MP4"),
-  file: field.text("File label", "MP4"),
-  pressOn: field.word("Button pressed on", "Render"),
-  fileOn: field.word("File slides out on", "file"),
-  readyOn: field.word("Last step ticks on", "ready"),
+  button: z.string().default("Render MP4"),
+  file: z.string().default("MP4"),
+  pressOn: z.string().default("Render"),
+  fileOn: z.string().default("file"),
+  readyOn: z.string().default("ready"),
 });
 type Params = z.infer<typeof schema>;
 

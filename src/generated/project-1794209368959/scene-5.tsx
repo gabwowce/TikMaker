@@ -8,12 +8,12 @@ export const description =
   "Style pill '03 Sketch'; the clip turns whiteboard white and a hand-drawn orange arrow and circle draw themselves onto its button, then little ink doodles";
 
 export const schema = z.object({
-  number: field.text("Number", "03"),
-  name: field.text("Style name", "Sketch"),
-  whiteOn: field.word("Turns whiteboard white on", "sketch"),
-  arrowOn: field.word("Arrow draws on", "arrows"),
-  circleOn: field.word("Circle draws on", "circles"),
-  doodlesOn: field.word("Doodles draw on", "doodles"),
+  number: z.string().default("03"),
+  name: z.string().default("Sketch"),
+  whiteOn: z.string().default("sketch"),
+  arrowOn: z.string().default("arrows"),
+  circleOn: z.string().default("circles"),
+  doodlesOn: z.string().default("doodles"),
 });
 type Params = z.infer<typeof schema>;
 

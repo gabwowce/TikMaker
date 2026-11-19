@@ -8,11 +8,11 @@ export const description =
   "A comment box types out SKILL in orange, a reply bubble with three numbered prompts 01, 02, 03 pops up below it, then an orange Follow button pulses";
 
 export const schema = z.object({
-  keyword: field.text("Comment keyword", "SKILL"),
-  button: field.text("Button", "Follow"),
-  typeOn: field.word("Keyword typed on", "skill"),
-  replyOn: field.word("Reply pops on", "send"),
-  followOn: field.word("Button pulses on", "follow"),
+  keyword: z.string().default("SKILL"),
+  button: z.string().default("Follow"),
+  typeOn: z.string().default("skill"),
+  replyOn: z.string().default("send"),
+  followOn: z.string().default("follow"),
 });
 type Params = z.infer<typeof schema>;
 

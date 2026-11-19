@@ -8,8 +8,8 @@ export const description =
   "The scene strip rises to the middle; an orange magnifying glass sweeps across the nine frames and a check pops onto each one it passes";
 
 export const schema = z.object({
-  sweepOn: field.word("Sweep starts on", "checks"),
-  doneOn: field.word("All checked on", "done"),
+  sweepOn: z.string().default("checks"),
+  doneOn: z.string().default("done"),
 });
 type Params = z.infer<typeof schema>;
 

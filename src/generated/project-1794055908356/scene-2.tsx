@@ -8,10 +8,10 @@ export const description =
   "A chat question and an AI answer bubble; then the answer's lines are copied by hand into a document while a pile of unfinished task cards grows beside it and lights up orange";
 
 export const schema = z.object({
-  tasks: field.number("Task cards in the pile", 4, { min: 2, max: 5 }),
-  answerOn: field.word("Answer appears on", "chatbot"),
-  copyOn: field.word("Copying starts on", "and"),
-  pileOn: field.word("Pile lights up on", "work"),
+  tasks: z.number().default(4),
+  answerOn: z.string().default("chatbot"),
+  copyOn: z.string().default("and"),
+  pileOn: z.string().default("work"),
 });
 type Params = z.infer<typeof schema>;
 

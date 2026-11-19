@@ -23,14 +23,14 @@ export const description =
   "/compact fills slot 2; a tall scrolling Claude Code chat with a heavy context meter squeezes down into one short summary block while the blue thread line from start to now stays unbroken";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "*/compact*"),
-  command: field.text("Command typed", "/compact"),
-  tokensHeavy: field.number("Context when heavy (k tokens)", 186, { min: 1 }),
-  tokensAfter: field.number("Context after (k tokens)", 21, { min: 1 }),
-  slotOn: field.word("Slot 2 fills on", "compact"),
-  heavyOn: field.word("Chat gets heavy on", "long"),
-  shrinkOn: field.word("Chat squeezes on", "shrinks"),
-  threadOn: field.word("Thread lights up on", "thread"),
+  headline: z.string().default("*/compact*"),
+  command: z.string().default("/compact"),
+  tokensHeavy: z.number().default(186),
+  tokensAfter: z.number().default(21),
+  slotOn: z.string().default("compact"),
+  heavyOn: z.string().default("long"),
+  shrinkOn: z.string().default("shrinks"),
+  threadOn: z.string().default("thread"),
 });
 type Params = z.infer<typeof schema>;
 

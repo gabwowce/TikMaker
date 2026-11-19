@@ -27,13 +27,13 @@ export const schema = z.object({
     "Repo scrolling (optional – by default the camera scrolls the real page)",
     "github.com/anubhavmalhotra/r2d2-tv scrolling slowly down into the README",
   ),
-  first: field.text("Headline", "A dad's *TV*"),
-  firstSub: field.text("Headline line 2", "got an unwanted update"),
-  second: field.text("Headline after the turn", "He *rewrote* it"),
-  secondSub: field.text("Line 2 after the turn", "with 4 AI models"),
-  creator: field.text("Creator", "anubhavmalhotra"),
-  url: field.text("Link", "github.com/anubhavmalhotra/r2d2-tv"),
-  turnOn: field.word("Headline turns on", "rewrote"),
+  first: z.string().default("A dad's *TV*"),
+  firstSub: z.string().default("got an unwanted update"),
+  second: z.string().default("He *rewrote* it"),
+  secondSub: z.string().default("with 4 AI models"),
+  creator: z.string().default("anubhavmalhotra"),
+  url: z.string().default("github.com/anubhavmalhotra/r2d2-tv"),
+  turnOn: z.string().default("rewrote"),
 });
 type Params = z.infer<typeof schema>;
 

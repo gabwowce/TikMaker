@@ -21,13 +21,13 @@ export const description =
   "Light scene: the real Hacker News post – first its line 'My daughter enjoys navigating TV through speech' glows, then the camera flies to '112 points' and rings it while a huge 112 counts up above";
 
 export const schema = z.object({
-  first: field.text("Headline", "His *daughter*"),
-  firstSub: field.text("Headline line 2", "controls it by voice"),
-  points: field.number("Points on Hacker News", 112, { min: 0 }),
-  pointsLabel: field.text("Under the number", "points on Hacker News"),
-  creator: field.text("Creator", "anubhavmalhotra"),
-  link: field.text("Link next to the creator", "r2d2-tv on GitHub"),
-  statOn: field.word("Number appears on", "112"),
+  first: z.string().default("His *daughter*"),
+  firstSub: z.string().default("controls it by voice"),
+  points: z.number().default(112),
+  pointsLabel: z.string().default("points on Hacker News"),
+  creator: z.string().default("anubhavmalhotra"),
+  link: z.string().default("r2d2-tv on GitHub"),
+  statOn: z.string().default("112"),
 });
 type Params = z.infer<typeof schema>;
 

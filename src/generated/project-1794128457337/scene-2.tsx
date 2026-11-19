@@ -12,7 +12,7 @@ const RECORD =
 
 export const schema = z.object({
   form: field.recording("New video form", RECORD),
-  startsOn: field.word("The recording starts on", "I'm"),
+  startsOn: z.string().default("I'm"),
 });
 type Params = z.infer<typeof schema>;
 

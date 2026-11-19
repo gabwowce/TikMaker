@@ -27,13 +27,13 @@ export const description =
   "Slot 3 fills with Plan mode; big Shift and Tab keys press down, a numbered plan unfolds in the terminal, and the three files beside it lock with orange padlocks";
 
 export const schema = z.object({
-  label: field.text("The slot's label", "Plan mode"),
-  slotOn: field.word("Slot fills on", "mode"),
-  shiftOn: field.word("Shift pressed on", "Shift"),
-  tabOn: field.word("Tab pressed on", "Tab"),
-  planOn: field.word("Plan unfolds on", "shows"),
-  lockOn: field.word("Padlocks on", "Not"),
-  touchedOn: field.word("Padlocks pulse on", "touched"),
+  label: z.string().default("Plan mode"),
+  slotOn: z.string().default("mode"),
+  shiftOn: z.string().default("Shift"),
+  tabOn: z.string().default("Tab"),
+  planOn: z.string().default("shows"),
+  lockOn: z.string().default("Not"),
+  touchedOn: z.string().default("touched"),
 });
 type Params = z.infer<typeof schema>;
 

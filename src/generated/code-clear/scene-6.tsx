@@ -24,9 +24,9 @@ export const description =
   "The three filled command slots shrink into a column on the left; a comment bubble pops up beside them, then a big Follow button lights orange and pulses";
 
 export const schema = z.object({
-  button: field.text("Button", "+ Follow"),
-  commentOn: field.word("Comment bubble on", "comment"),
-  followOn: field.word("Follow lights up on", "follow"),
+  button: z.string().default("+ Follow"),
+  commentOn: z.string().default("comment"),
+  followOn: z.string().default("follow"),
 });
 type Params = z.infer<typeof schema>;
 

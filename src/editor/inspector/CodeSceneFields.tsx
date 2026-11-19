@@ -1,19 +1,10 @@
-import {
-  Button,
-  Fieldset,
-  NativeSelect,
-  NumberInput,
-  Switch,
-  TextInput,
-  Textarea,
-} from "@mantine/core";
+import { Button, Fieldset, TextInput, Tooltip } from "@mantine/core";
 import { useEffect, useState } from "react";
 import { getLogo } from "../../registries/logoRegistry";
 import { getProp } from "../../registries/propRegistry";
 import type { Scene } from "../../schema/scene";
 import type { VisualConfig } from "../../schema/visual";
-import { spokenWords } from "../../utils/voWords";
-import { describeFields, type FieldInfo } from "../../video/brand/fields";
+import { describeSlots, type SlotInfo } from "../../video/brand/fields";
 import { loadCodeScene } from "../../video/code/loadCodeScene";
 import { sceneParams } from "../../video/code/params";
 import type { CodeSceneModule } from "../../video/code/types";
@@ -23,10 +14,9 @@ import { forgetCodeScene } from "../../video/code/loadCodeScene";
 import { useProjectStore } from "../state/projectStore";
 import { AssetSelect } from "./AssetSelect";
 
-// The fields a code scene lets the creator change without touching its code
-// (the file's `schema`, src/video/brand/fields.ts): texts, numbers, the word
-// something happens on, and the photos and recordings it asks for – picked
-// or imported with the same AssetSelect as any other picture.
+// A code scene in the Inspector: what it shows, its version, and the slots
+// for the creator's own photos and recordings (the only things filled in by
+// hand). Everything else in the picture is changed by writing to the agent.
 export function CodeSceneFields({ scene }: { scene: Scene }) {
   const file = scene.code?.file;
   const module = useCodeModule(file);
@@ -34,134 +24,61 @@ export function CodeSceneFields({ scene }: { scene: Scene }) {
   if (!file) return null;
   if (!module) return <Note>Loading {file}…</Note>;
   if (module instanceof Error) return <Note>{module.message}</Note>;
-  const fields = describeFields(module.schema);
+  const slots = describeSlots(module.schema);
   const values = sceneParams(module, scene.code?.params);
-  const set = (key: string, value: unknown) =>
+  const set = (key: string, value: string) =>
     updateScene(scene.id, {
       code: { file, params: { ...scene.code?.params, [key]: value } },
     });
   return (
     <Fieldset legend="Picture (code)">
-      {module.description ? (
-        <div className="text-[12px] text-editor-muted mb-2">
-          {module.description}
-        </div>
-      ) : null}
-      <div className="text-[11px] text-editor-muted mb-3 break-all">
-        src/generated/{file}
-      </div>
       <CodeVersions scene={scene} file={file} />
-      {fields.length ? (
-        <div className="flex flex-col gap-3">
-          {fields.map((info) => (
-            <FieldInput
+      {slots.length ? (
+        <div className="flex flex-col gap-3 mb-3">
+          {slots.map((info) => (
+            <SlotInput
               key={info.key}
               info={info}
-              value={values[info.key]}
-              words={spokenWords(scene.vo ?? "")}
+              value={String(values[info.key] ?? "")}
               onChange={(value) => set(info.key, value)}
             />
           ))}
         </div>
-      ) : (
-        <Note>
-          This scene lists no editable fields – ask the agent in the chat to
-          change it.
-        </Note>
-      )}
+      ) : null}
       <SaveAsVisual scene={scene} description={module.description} />
     </Fieldset>
   );
 }
 
-function FieldInput({
+// A photo or recording slot: what to find or record, and the file.
+function SlotInput({
   info,
   value,
-  words,
   onChange,
 }: {
-  info: FieldInfo;
-  value: unknown;
-  words: string[];
-  onChange: (value: unknown) => void;
+  info: SlotInfo;
+  value: string;
+  onChange: (value: string) => void;
 }) {
-  switch (info.kind) {
-    case "number":
-      return (
-        <NumberInput
-          label={info.label}
-          value={typeof value === "number" ? value : 0}
-          min={info.min}
-          max={info.max}
-          onChange={(v) => onChange(typeof v === "number" ? v : Number(v) || 0)}
-        />
-      );
-    case "toggle":
-      return (
-        <Switch
-          label={info.label}
-          checked={value === true}
-          onChange={(e) => onChange(e.currentTarget.checked)}
-        />
-      );
-    case "choice":
-      return (
-        <NativeSelect
-          label={info.label}
-          value={String(value ?? "")}
-          data={info.options ?? []}
-          onChange={(e) => onChange(e.target.value)}
-        />
-      );
-    case "word": {
-      const options = [...new Set([String(value ?? ""), ...words])].filter(Boolean);
-      return (
-        <NativeSelect
-          label={info.label}
-          value={String(value ?? "")}
-          data={options}
-          onChange={(e) => onChange(e.target.value)}
-        />
-      );
-    }
-    case "photo":
-    case "recording":
-      return (
-        <div>
-          <div className="text-[13px] font-medium mb-1">
-            {info.kind === "photo" ? "▣ " : "● "}
-            {info.label}
-          </div>
-          {info.hint ? (
-            <div className="text-[11px] text-editor-muted mb-1.5">
-              {info.kind === "photo" ? "Find: " : "Record: "}
-              {info.hint}
-            </div>
-          ) : null}
-          <AssetSelect
-            allowNone
-            value={slotVisual(info.kind, String(value ?? ""))}
-            onChange={(visual) => onChange(visualSrc(visual))}
-          />
+  return (
+    <div>
+      <div className="text-[13px] font-medium mb-1">
+        {info.kind === "photo" ? "▣ " : "● "}
+        {info.label}
+      </div>
+      {info.hint ? (
+        <div className="text-[11px] text-editor-muted mb-1.5">
+          {info.kind === "photo" ? "Find: " : "Record: "}
+          {info.hint}
         </div>
-      );
-    default:
-      return info.long || String(value ?? "").length > 40 ? (
-        <Textarea
-          label={info.label}
-          autosize
-          minRows={2}
-          value={String(value ?? "")}
-          onChange={(e) => onChange(e.target.value)}
-        />
-      ) : (
-        <TextInput
-          label={info.label}
-          value={String(value ?? "")}
-          onChange={(e) => onChange(e.target.value)}
-        />
-      );
-  }
+      ) : null}
+      <AssetSelect
+        allowNone
+        value={slotVisual(info.kind, value)}
+        onChange={(visual) => onChange(visualSrc(visual))}
+      />
+    </div>
+  );
 }
 
 // A slot's file as the picture AssetSelect shows, and back.
@@ -188,10 +105,23 @@ function SaveAsVisual({ scene, description }: { scene: Scene; description?: stri
   const [open, setOpen] = useState(false);
   if (!open)
     return (
-      <div className="mt-3 flex items-center gap-2">
+      <div className="flex items-center gap-2">
         <Button size="compact-xs" variant="default" onClick={() => setOpen(true)}>
           ☆ Save as my visual
         </Button>
+        <Tooltip
+          multiline
+          w={260}
+          withArrow
+          label={
+            <>
+              {description ? <div className="mb-1">{description}</div> : null}
+              <div className="opacity-70">To change it, select the scene and write to the agent.</div>
+            </>
+          }
+        >
+          <span className="text-[13px] text-editor-muted cursor-help select-none">ⓘ</span>
+        </Tooltip>
         {save.isSuccess ? (
           <span className="text-[11px] text-green-400">
             Saved – see Visuals › My visuals
@@ -261,6 +191,8 @@ function CodeVersions({ scene, file }: { scene: Scene; file: string }) {
   const code = run?.code?.scenes[n];
   if (!run || !code) return null;
   const back = (code.history ?? []).filter((h) => h.version < code.version).pop();
+  // nothing to go back to: no line at all (a bare "Version 1" is noise)
+  if (!back) return null;
   return (
     <div className="flex flex-col items-start gap-1.5 mb-3 text-[12px]">
       <span className="text-editor-muted">

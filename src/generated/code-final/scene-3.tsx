@@ -22,15 +22,15 @@ export const description =
   "Slot 1 fills with /rewind; in the terminal below it runs, the last 3 edits roll back one by one and the three broken files turn clean";
 
 export const schema = z.object({
-  pill: field.text("Strip", "COMMAND 01"),
-  headline: field.text("Headline (*word* – key word)", "*/rewind* = undo"),
-  command: field.text("Command", "/rewind"),
-  sticker: field.text("Sticker", "CLEAN AGAIN ✓"),
-  slotOn: field.word("Slot fills on", "slash"),
-  typeOn: field.word("Command typed on", "Type"),
-  undoOn: field.word("Edits roll back from", "undoes"),
-  thoseOn: field.word("Files pulse on", "Those"),
-  cleanOn: field.word("Files clean on", "Clean"),
+  pill: z.string().default("COMMAND 01"),
+  headline: z.string().default("*/rewind* = undo"),
+  command: z.string().default("/rewind"),
+  sticker: z.string().default("CLEAN AGAIN ✓"),
+  slotOn: z.string().default("slash"),
+  typeOn: z.string().default("Type"),
+  undoOn: z.string().default("undoes"),
+  thoseOn: z.string().default("Those"),
+  cleanOn: z.string().default("Clean"),
 });
 type Params = z.infer<typeof schema>;
 

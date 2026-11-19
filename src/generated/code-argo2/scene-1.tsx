@@ -12,8 +12,8 @@ export const schema = z.object({
     "The finished video",
     "The finished 9:16 video of this project playing in TikMaker's preview (or the exported MP4), 3 seconds, no UI around it",
   ),
-  typedOn: field.word("Idea typed on", "typed"),
-  videoOn: field.word("Video lights up on", "This"),
+  typedOn: z.string().default("typed"),
+  videoOn: z.string().default("This"),
 });
 type Params = z.infer<typeof schema>;
 

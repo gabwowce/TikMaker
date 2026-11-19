@@ -8,10 +8,10 @@ export const description =
   "The real 'Render MP4' button of the TikMaker editor is clicked; a progress bar fills to 100 % and turns into a finished MP4 file with a download button";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "*Render* MP4"),
-  file: field.text("File name", "video.mp4"),
-  clickOn: field.word("Button is clicked on", "Render"),
-  readyOn: field.word("File is ready on", "ready"),
+  line1: z.string().default("*Render* MP4"),
+  file: z.string().default("video.mp4"),
+  clickOn: z.string().default("Render"),
+  readyOn: z.string().default("ready"),
 });
 type Params = z.infer<typeof schema>;
 

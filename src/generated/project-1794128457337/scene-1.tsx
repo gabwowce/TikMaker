@@ -12,8 +12,8 @@ export const schema = z.object({
     "Finished video playing",
     "TikMaker editor: crop to ONLY the 9:16 preview player while it plays the finished video with its kinetic captions – 3 s, start mid-video on a moving frame",
   ),
-  typedOn: field.word("The line types on", "typed"),
-  videoOn: field.word("The video lights up on", "This"),
+  typedOn: z.string().default("typed"),
+  videoOn: z.string().default("This"),
 });
 type Params = z.infer<typeof schema>;
 

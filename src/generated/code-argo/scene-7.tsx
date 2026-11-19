@@ -11,10 +11,10 @@ const RECORD =
   "TikMaker editor right after the agent finished: the scene strip along the bottom fills with scenes, the timeline shows each scene's blocks, voice and caption clips; press play so the vertical preview plays with its captions. About 3 s.";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Lands in the *timeline*"),
+  line1: z.string().default("Lands in the *timeline*"),
   demo: field.recording("Your recording (optional)", RECORD),
-  fillOn: field.word("Timeline fills on", "lands"),
-  doneOn: field.word("Result ticks on", "timeline"),
+  fillOn: z.string().default("lands"),
+  doneOn: z.string().default("timeline"),
 });
 type Params = z.infer<typeof schema>;
 

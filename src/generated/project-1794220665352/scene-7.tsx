@@ -26,13 +26,13 @@ export const schema = z.object({
     "3D clip (background, ~11 s)",
     "Your finished 12-s bulb→city clip (9:16 MP4). Used blurred and dimmed behind the checklist: seconds 11–11.9, the city at night",
   ),
-  headline: field.text("Headline", "Your *turn*"),
-  step1: field.text("Step 1", "Install Claude Code"),
-  step2: field.text("Step 2", "One sentence → 3D"),
-  step3: field.text("Step 3", "Video, game, website"),
-  done1: field.word("Step 1 ticks on", "Code"),
-  done2: field.word("Step 2 ticks on", "sentence"),
-  done3: field.word("Step 3 ticks on", "website"),
+  headline: z.string().default("Your *turn*"),
+  step1: z.string().default("Install Claude Code"),
+  step2: z.string().default("One sentence → 3D"),
+  step3: z.string().default("Video, game, website"),
+  done1: z.string().default("Code"),
+  done2: z.string().default("sentence"),
+  done3: z.string().default("website"),
 });
 type Params = z.infer<typeof schema>;
 

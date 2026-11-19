@@ -23,15 +23,15 @@ export const description =
   "Light scene: /rewind fills slot 1 of the dock, is typed into the Claude Code window, the three red files roll back one by one and turn green";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "*/rewind*"),
-  file1: field.text("File 1", "auth.ts"),
-  file2: field.text("File 2", "api.ts"),
-  file3: field.text("File 3", "cart.ts"),
-  command: field.text("Command typed", "/rewind"),
-  slotOn: field.word("Slot 1 fills on", "rewind"),
-  typeOn: field.word("Command typed on", "Type"),
-  undoOn: field.word("Edits roll back on", "undoes"),
-  cleanOn: field.word("Files turn green on", "Clean"),
+  headline: z.string().default("*/rewind*"),
+  file1: z.string().default("auth.ts"),
+  file2: z.string().default("api.ts"),
+  file3: z.string().default("cart.ts"),
+  command: z.string().default("/rewind"),
+  slotOn: z.string().default("rewind"),
+  typeOn: z.string().default("Type"),
+  undoOn: z.string().default("undoes"),
+  cleanOn: z.string().default("Clean"),
 });
 type Params = z.infer<typeof schema>;
 

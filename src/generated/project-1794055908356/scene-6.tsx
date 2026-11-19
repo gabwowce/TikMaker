@@ -27,12 +27,12 @@ export const description =
   "A job-description card with four duties – research, ideas, scripts, calendar – each row lighting orange and getting a check as it is named";
 
 export const schema = z.object({
-  step: field.number("Step number", 3, { min: 1, max: 9 }),
-  cardOn: field.word("Card appears on", "write"),
-  researchOn: field.word("Duty 1 on", "research"),
-  ideasOn: field.word("Duty 2 on", "generate"),
-  scriptsOn: field.word("Duty 3 on", "write"),
-  calendarOn: field.word("Duty 4 on", "organize"),
+  step: z.number().default(3),
+  cardOn: z.string().default("write"),
+  researchOn: z.string().default("research"),
+  ideasOn: z.string().default("generate"),
+  scriptsOn: z.string().default("write"),
+  calendarOn: z.string().default("organize"),
 });
 type Params = z.infer<typeof schema>;
 

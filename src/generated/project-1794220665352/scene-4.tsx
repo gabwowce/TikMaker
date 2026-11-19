@@ -23,13 +23,13 @@ export const schema = z.object({
     "3D clip (all 12 seconds)",
     "Your finished 12-s bulb→city clip (9:16 MP4). This scene plays all of it once, start to end: seconds 0–6 on the first sentence, 6–8.3 on 'by day', 8.3–12 on 'night'",
   ),
-  head1: field.text("Headline", "*12* seconds."),
-  head2: field.text("Second line", "All code."),
-  numberOn: field.word("Number on", "twelve"),
-  dayWord: field.text("Day pill", "DAY"),
-  dayOn: field.word("Day pill on", "day"),
-  nightWord: field.text("Night pill", "NIGHT"),
-  nightOn: field.word("Night pill on", "night"),
+  head1: z.string().default("*12* seconds."),
+  head2: z.string().default("All code."),
+  numberOn: z.string().default("twelve"),
+  dayWord: z.string().default("DAY"),
+  dayOn: z.string().default("day"),
+  nightWord: z.string().default("NIGHT"),
+  nightOn: z.string().default("night"),
 });
 type Params = z.infer<typeof schema>;
 

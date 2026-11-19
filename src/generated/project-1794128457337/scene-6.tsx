@@ -24,11 +24,11 @@ export const description =
   "The agent panel reaches Building: three folded cards – pictures, motion, voiceover – land one by one, then a row of video frames gets checked off one after another";
 
 export const schema = z.object({
-  frames: field.number("Frames it checks", 5, { min: 3, max: 6 }),
-  picturesOn: field.word("Pictures card on", "pictures"),
-  motionOn: field.word("Motion card on", "motion"),
-  voiceOn: field.word("Voiceover card on", "voiceover"),
-  checksOn: field.word("Frame checks start on", "checks"),
+  frames: z.number().default(5),
+  picturesOn: z.string().default("pictures"),
+  motionOn: z.string().default("motion"),
+  voiceOn: z.string().default("voiceover"),
+  checksOn: z.string().default("checks"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -29,8 +29,8 @@ export const COPY_DEFAULTS: { pill: string; headline: string }[] = [
 
 export function copyFields(s: number) {
   return {
-    pill: field.text("Strip over the card", COPY_DEFAULTS[s].pill),
-    headline: field.text("Headline (*word* – key word)", COPY_DEFAULTS[s].headline),
+    pill: z.string().default(COPY_DEFAULTS[s].pill),
+    headline: z.string().default(COPY_DEFAULTS[s].headline),
   };
 }
 

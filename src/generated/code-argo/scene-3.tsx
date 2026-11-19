@@ -8,9 +8,9 @@ export const description =
   "Light scene: the real agent card, cropped to its big 'Template · picked by the AI – Problem then fix' header, steps forward between two dimmed templates that weren't chosen and gets a green check";
 
 export const schema = z.object({
-  line1: field.text("Headline (*word* – key word)", "Picks the *template*"),
-  panOn: field.word("Picked card steps forward on", "template"),
-  checkOn: field.word("Green check on", "fits"),
+  line1: z.string().default("Picks the *template*"),
+  panOn: z.string().default("template"),
+  checkOn: z.string().default("fits"),
 });
 type Params = z.infer<typeof schema>;
 

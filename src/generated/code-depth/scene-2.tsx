@@ -22,12 +22,12 @@ export const description =
   "A big glass tile counts up to 3 over blurred Claude Code docs; three empty numbered slots drop into the dock below";
 
 export const schema = z.object({
-  count: field.number("The number", 3, { min: 1, max: 9 }),
-  line1: field.text("Line 1 (*word* – key word)", "Claude Code *commands*"),
-  line2: field.text("Line 2 (grey)", "most people never use"),
-  countOn: field.word("Counter lands on", "three"),
-  slotsOn: field.word("Slots drop in on", "commands"),
-  line2On: field.word("Line 2 on", "most"),
+  count: z.number().default(3),
+  line1: z.string().default("Claude Code *commands*"),
+  line2: z.string().default("most people never use"),
+  countOn: z.string().default("three"),
+  slotsOn: z.string().default("commands"),
+  line2On: z.string().default("most"),
 });
 type Params = z.infer<typeof schema>;
 

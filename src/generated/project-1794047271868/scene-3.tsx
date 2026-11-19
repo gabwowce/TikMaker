@@ -30,8 +30,8 @@ export const description =
   "The pipeline glides into one big card headed 'AI agent'; the card's spark icon and border light up orange as the engine around every station";
 
 export const schema = z.object({
-  label: field.text("Panel label", "AI agent"),
-  lightOn: field.word("Panel lights up on", "TikMaker's"),
+  label: z.string().default("AI agent"),
+  lightOn: z.string().default("TikMaker's"),
 });
 type Params = z.infer<typeof schema>;
 

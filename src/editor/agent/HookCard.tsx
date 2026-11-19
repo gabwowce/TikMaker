@@ -2,6 +2,7 @@ import { Button, Textarea, UnstyledButton } from "@mantine/core";
 import { useState } from "react";
 import type { AgentRun } from "../../agent/run/run";
 import { useChooseHook } from "../../api/agent";
+import { AgentCard, Details } from "./AgentCard";
 import { StepLog } from "./StepLog";
 import { WorkingLine } from "./WorkingLine";
 
@@ -15,21 +16,22 @@ export function HookCard({ run }: { run: AgentRun }) {
 
   if (run.hook) {
     return (
-      <div className="flex flex-col gap-1 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3">
-        <span className="text-xs text-editor-muted">
-          <span className="text-green-400">✓</span> Hook ·{" "}
-          {run.hook.pickedBy === "agent" ? "the AI's suggestion" : "your own"}
-        </span>
-        <span className="text-sm font-semibold text-editor-text">
+      <AgentCard
+        done
+        label={`Hook · ${run.hook.pickedBy === "agent" ? "AI suggestion" : "your own"}`}
+      >
+        <span className="text-sm leading-snug font-semibold text-editor-text">
           “{run.hook.text}”
         </span>
-        {run.hook.firstFrame ? (
-          <span className="text-xs italic text-editor-muted">
-            Shows: {run.hook.firstFrame}
-          </span>
+        {run.hook.firstFrame || step ? (
+          <Details label="First frame">
+            {run.hook.firstFrame ? (
+              <span className="leading-snug text-editor-text">{run.hook.firstFrame}</span>
+            ) : null}
+            {step ? <StepLog step={step} /> : null}
+          </Details>
         ) : null}
-        {step ? <StepLog step={step} /> : null}
-      </div>
+      </AgentCard>
     );
   }
 
@@ -42,10 +44,7 @@ export function HookCard({ run }: { run: AgentRun }) {
   }
 
   return (
-    <div className="flex flex-col gap-2 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3">
-      <span className="text-xs text-editor-muted">
-        Pick the opening line – the first two seconds of the video
-      </span>
+    <AgentCard label="Pick the hook – the first two seconds">
       {run.hooks!.map((hook, index) => (
         <UnstyledButton
           key={hook.text}
@@ -88,6 +87,6 @@ export function HookCard({ run }: { run: AgentRun }) {
       {choose.error ? (
         <span className="text-xs text-red-400">{choose.error.message}</span>
       ) : null}
-    </div>
+    </AgentCard>
   );
 }

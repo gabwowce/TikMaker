@@ -8,11 +8,11 @@ export const description =
   "On a dark scene a VS Code editor window scrolls through the animation's real code in colour under 'All code'; on 'no Blender, no After Effects' two pills pop up and get struck through";
 
 export const schema = z.object({
-  headline: field.text("Headline", "All *code*"),
-  pill1: field.text("First pill", "Blender"),
-  pill2: field.text("Second pill", "After Effects"),
-  pill1On: field.word("First pill struck on", "Blender"),
-  pill2On: field.word("Second pill struck on", "Effects"),
+  headline: z.string().default("All *code*"),
+  pill1: z.string().default("Blender"),
+  pill2: z.string().default("After Effects"),
+  pill1On: z.string().default("Blender"),
+  pill2On: z.string().default("Effects"),
 });
 type Params = z.infer<typeof schema>;
 

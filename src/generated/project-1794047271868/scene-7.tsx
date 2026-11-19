@@ -26,10 +26,10 @@ export const description =
   "Under the lit scenes station a code window turns out four vertical frames one by one, then a check stamps onto each frame in turn";
 
 export const schema = z.object({
-  frames: field.number("Frames", 4, { min: 3, max: 4 }),
-  drawOn: field.word("Frames start on", "draws"),
-  drawnBy: field.word("Frames done by", "code"),
-  checkOn: field.word("Checks start on", "checks"),
+  frames: z.number().default(4),
+  drawOn: z.string().default("draws"),
+  drawnBy: z.string().default("code"),
+  checkOn: z.string().default("checks"),
 });
 type Params = z.infer<typeof schema>;
 

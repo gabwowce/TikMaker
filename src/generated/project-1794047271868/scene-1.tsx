@@ -12,7 +12,7 @@ export const schema = z.object({
     "Idea typed → finished video",
     "TikMaker editor, empty project, agent panel on the right. Start recording, click the 'Video idea' box and type one sentence (e.g. 'How I make a TikTok with one sentence'). Then cut to the same editor with the finished video: press play in the vertical preview so the video with its captions plays. Stop after ~2 s of playback. Crop so the idea box and the preview sit side by side.",
   ),
-  glowOn: field.word("Frame lights up on", "finished"),
+  glowOn: z.string().default("finished"),
 });
 type Params = z.infer<typeof schema>;
 

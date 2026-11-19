@@ -23,10 +23,10 @@ export const description =
   "The chat bubble turns into an employee ID badge; three icon chips snap on below it one by one – role, responsibilities, tools – each lighting orange as it is named";
 
 export const schema = z.object({
-  morphOn: field.word("Bubble becomes a badge on", "different"),
-  roleOn: field.word("Role chip on", "role"),
-  dutiesOn: field.word("Responsibilities chip on", "responsibilities"),
-  toolsOn: field.word("Tools chip on", "tools"),
+  morphOn: z.string().default("different"),
+  roleOn: z.string().default("role"),
+  dutiesOn: z.string().default("responsibilities"),
+  toolsOn: z.string().default("tools"),
 });
 type Params = z.infer<typeof schema>;
 

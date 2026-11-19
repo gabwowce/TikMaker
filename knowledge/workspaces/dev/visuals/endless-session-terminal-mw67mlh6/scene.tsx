@@ -23,16 +23,16 @@ export const description =
   "A Claude Code terminal full of a day's chat history: a one-line question is typed and the whole history lights up as sent with it, while banknotes burn below";
 
 export const schema = z.object({
-  pill: field.text("Strip", "MISTAKE 01"),
-  headline: field.text("Headline (*word* – key word)", "One *endless* session"),
-  question: field.text("The one-line question", "what does this regex do?"),
-  tokensStart: field.number("Context at the start (tokens)", 96000, { min: 0 }),
-  tokensEnd: field.number("Context at the end (tokens)", 148000, { min: 0 }),
-  sticker: field.text("Sticker", "148k tokens for 1 line"),
-  dollars: field.number("Dollars burned by the end", 4.2, { min: 0 }),
-  resendOn: field.word("History lights up on", "resends"),
-  questionOn: field.word("Question typed on", "one-line"),
-  paysOn: field.word("Sticker on", "pays"),
+  pill: z.string().default("MISTAKE 01"),
+  headline: z.string().default("One *endless* session"),
+  question: z.string().default("what does this regex do?"),
+  tokensStart: z.number().default(96000),
+  tokensEnd: z.number().default(148000),
+  sticker: z.string().default("148k tokens for 1 line"),
+  dollars: z.number().default(4.2),
+  resendOn: z.string().default("resends"),
+  questionOn: z.string().default("one-line"),
+  paysOn: z.string().default("pays"),
 });
 type Params = z.infer<typeof schema>;
 

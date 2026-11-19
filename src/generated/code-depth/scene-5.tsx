@@ -24,20 +24,20 @@ export const description =
   "Plan mode fills slot 3; big Shift and Tab keys press down, then a Claude Code window unfolds a numbered plan while the files below stay padlocked";
 
 export const schema = z.object({
-  headline: field.text("Headline (*word* – key word)", "*Plan* mode"),
-  step1: field.text("Plan step 1", "Read auth.ts"),
-  step2: field.text("Plan step 2", "Add a token check"),
-  step3: field.text("Plan step 3", "Update the tests"),
-  step4: field.text("Plan step 4", "Run the build"),
-  file1: field.text("File 1", "auth.ts"),
-  file2: field.text("File 2", "api.ts"),
-  file3: field.text("File 3", "tests.ts"),
-  slotOn: field.word("Slot 3 fills on", "plan"),
-  shiftOn: field.word("Shift pressed on", "Shift"),
-  tabOn: field.word("Tab pressed on", "Tab"),
-  planOn: field.word("Plan appears on", "shows"),
-  lockOn: field.word("Locks snap on", "touched"),
-  happyOn: field.word("Approve lights up on", "happy"),
+  headline: z.string().default("*Plan* mode"),
+  step1: z.string().default("Read auth.ts"),
+  step2: z.string().default("Add a token check"),
+  step3: z.string().default("Update the tests"),
+  step4: z.string().default("Run the build"),
+  file1: z.string().default("auth.ts"),
+  file2: z.string().default("api.ts"),
+  file3: z.string().default("tests.ts"),
+  slotOn: z.string().default("plan"),
+  shiftOn: z.string().default("Shift"),
+  tabOn: z.string().default("Tab"),
+  planOn: z.string().default("shows"),
+  lockOn: z.string().default("touched"),
+  happyOn: z.string().default("happy"),
 });
 type Params = z.infer<typeof schema>;
 

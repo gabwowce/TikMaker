@@ -8,14 +8,14 @@ export const description =
   "The finished three-command list slides to the left as a comment bubble pops up on the right and a Follow button pulses under it";
 
 export const schema = z.object({
-  pill: field.text("Strip", "MORE TIPS"),
-  headline: field.text("Headline (*word* – key word)", "Want *more* tips?"),
-  comment: field.text("The comment", "more Claude Code tips pls!"),
-  handle: field.text("Commenter", "@you"),
-  likes: field.number("Likes on the comment", 1284, { min: 0 }),
-  button: field.text("Button", "+ Follow"),
-  commentOn: field.word("Comment pops on", "comment"),
-  followOn: field.word("Follow pulses on", "follow"),
+  pill: z.string().default("MORE TIPS"),
+  headline: z.string().default("Want *more* tips?"),
+  comment: z.string().default("more Claude Code tips pls!"),
+  handle: z.string().default("@you"),
+  likes: z.number().default(1284),
+  button: z.string().default("+ Follow"),
+  commentOn: z.string().default("comment"),
+  followOn: z.string().default("follow"),
 });
 type Params = z.infer<typeof schema>;
 

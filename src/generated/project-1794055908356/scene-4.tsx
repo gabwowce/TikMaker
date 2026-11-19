@@ -26,12 +26,12 @@ export const description =
   "A weekly content calendar scrolls past week after week of the same idea + script task; it stops on this week, which gets circled in orange, a repeat badge pops on, and a pencil slowly fills its idea and script by hand";
 
 export const schema = z.object({
-  step: field.number("Step number", 1, { min: 1, max: 9 }),
-  weeks: field.number("Weeks scrolled past", 6, { min: 2, max: 10 }),
-  circleOn: field.word("Stops and circles on", "this"),
-  repeatOn: field.word("Repeat badge on", "every"),
-  ideaOn: field.word("Pencil writes the idea on", "filling"),
-  scriptOn: field.word("Pencil writes the script on", "scripts"),
+  step: z.number().default(1),
+  weeks: z.number().default(6),
+  circleOn: z.string().default("this"),
+  repeatOn: z.string().default("every"),
+  ideaOn: z.string().default("filling"),
+  scriptOn: z.string().default("scripts"),
 });
 type Params = z.infer<typeof schema>;
 

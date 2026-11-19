@@ -24,13 +24,13 @@ export const description =
   "Style pill '02 Clean UI'; the clip shrinks into a floating device frame, the view zooms onto its orange button as a cursor clicks it, and two soft label cards pop in";
 
 export const schema = z.object({
-  number: field.text("Number", "02"),
-  name: field.text("Style name", "Clean UI"),
-  nameOn: field.word("Name appears on", "clean"),
-  floatOn: field.word("Device frame on", "floats"),
-  zoomOn: field.word("Camera zooms on", "zooms"),
-  clickOn: field.word("Click on", "click"),
-  cardsOn: field.word("Label cards pop on", "pop"),
+  number: z.string().default("02"),
+  name: z.string().default("Clean UI"),
+  nameOn: z.string().default("clean"),
+  floatOn: z.string().default("floats"),
+  zoomOn: z.string().default("zooms"),
+  clickOn: z.string().default("click"),
+  cardsOn: z.string().default("pop"),
 });
 type Params = z.infer<typeof schema>;
 

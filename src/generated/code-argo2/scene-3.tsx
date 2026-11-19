@@ -8,9 +8,9 @@ export const description =
   "The agent's five-step bar ticks Idea and Angle; below, three template cards – a light scans them and the middle one turns orange, grows and gets a check";
 
 export const schema = z.object({
-  picksOn: field.word("Scan starts on", "picks"),
-  chosenOn: field.word("Template chosen on", "template"),
-  fitsOn: field.word("Template wins on", "fits"),
+  picksOn: z.string().default("picks"),
+  chosenOn: z.string().default("template"),
+  fitsOn: z.string().default("fits"),
 });
 type Params = z.infer<typeof schema>;
 

@@ -8,15 +8,15 @@ export const description =
   "In the terminal 'improve this codebase' is typed and the project's file tree lights up folder after folder while a token counter races up";
 
 export const schema = z.object({
-  pill: field.text("Strip", "MISTAKE 02"),
-  headline: field.text("Headline (*word* – key word)", "*Whole*-repo reads"),
-  prompt: field.text("The vague prompt", "improve this codebase"),
-  tokens: field.number("Tokens read by the end", 212480, { min: 0 }),
-  sticker: field.text("Sticker", "1,284 files read"),
-  treeOn: field.word("File tree appears on", "read"),
-  promptOn: field.word("Prompt typed on", "Improve"),
-  scanOn: field.word("Scan starts on", "makes"),
-  stickerOn: field.word("Sticker on", "everything"),
+  pill: z.string().default("MISTAKE 02"),
+  headline: z.string().default("*Whole*-repo reads"),
+  prompt: z.string().default("improve this codebase"),
+  tokens: z.number().default(212480),
+  sticker: z.string().default("1,284 files read"),
+  treeOn: z.string().default("read"),
+  promptOn: z.string().default("Improve"),
+  scanOn: z.string().default("makes"),
+  stickerOn: z.string().default("everything"),
 });
 type Params = z.infer<typeof schema>;
 

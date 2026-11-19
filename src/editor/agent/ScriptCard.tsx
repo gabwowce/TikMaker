@@ -2,6 +2,7 @@ import { Button } from "@mantine/core";
 import type { ScriptInRun } from "../../agent/run/3-script";
 import type { AgentRun } from "../../agent/run/run";
 import { useApproveScript } from "../../api/agent";
+import { AgentCard, Details } from "./AgentCard";
 import { StepLog } from "./StepLog";
 import { WorkingLine } from "./WorkingLine";
 
@@ -14,15 +15,15 @@ export function ScriptCard({ run }: { run: AgentRun }) {
   const step = [...run.steps].reverse().find((s) => s.name === "writeScript");
   const script = run.script;
 
+  // Approved: one line, and the script stays readable one click away.
   if (script?.approved) {
     return (
-      <div className="flex flex-col gap-1 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3">
-        <span className="text-xs text-editor-muted">
-          <span className="text-green-400">✓</span> Script approved ·{" "}
-          {script.scenes.length} scenes
-        </span>
-        {step ? <StepLog step={step} /> : null}
-      </div>
+      <AgentCard done label={`Script · ${script.scenes.length} scenes · approved`}>
+        <Details label="Read the script">
+          <SceneList scenes={script.scenes} />
+          {step ? <StepLog step={step} /> : null}
+        </Details>
+      </AgentCard>
     );
   }
 
@@ -37,80 +38,88 @@ export function ScriptCard({ run }: { run: AgentRun }) {
   }
   if (run.status !== "awaiting_approval" || !script) return null;
 
-  const busy = approve.isPending;
-  const error = approve.error;
   return (
-    <div className="flex flex-col gap-2 rounded-2xl rounded-bl-none border border-solid border-editor-border p-3">
-      <span className="text-xs text-editor-muted">
-        The script – read it, then approve or say what to change
-      </span>
+    <AgentCard label={`Script · ${script.scenes.length} scenes · read and approve`}>
       {/* The story check (prompts/checkStory.ts): what a viewer would take
           away from it – a quick way to see whether it says what you meant. */}
       {script.story ? (
-        <span className="text-xs text-editor-text">
-          <span className="text-editor-muted">A viewer would say: </span>“
-          {script.story.summary}”
-        </span>
+        <div className="rounded-lg bg-editor-panel-raised p-2 text-xs leading-snug text-editor-text">
+          <span className="mb-0.5 block text-[11px] font-semibold text-editor-muted">
+            A viewer would say
+          </span>
+          “{script.story.summary}”
+        </div>
       ) : null}
-      {script.scenes.map((scene, index) => (
-        <SceneRow key={index} index={index} scene={scene} />
-      ))}
       {script.problems.length ? (
-        <ul className="m-0 flex flex-col gap-1 pl-4 text-xs text-amber-400">
-          {script.problems.map((problem, index) => (
-            <li key={index}>
-              {problem.sceneIndex === undefined
-                ? ""
-                : `Scene ${problem.sceneIndex + 1}: `}
-              {problem.message}
-            </li>
-          ))}
-        </ul>
+        <div className="rounded-lg border border-solid border-amber-500/50 p-2 text-xs text-amber-300">
+          <span className="mb-1 block text-[11px] font-semibold">Still to look at</span>
+          <ul className="m-0 flex flex-col gap-1 pl-4 leading-snug">
+            {script.problems.map((problem, index) => (
+              <li key={index}>
+                {problem.sceneIndex === undefined ? "" : `Scene ${problem.sceneIndex + 1}: `}
+                {problem.message}
+              </li>
+            ))}
+          </ul>
+        </div>
       ) : null}
-      <div className="flex items-center gap-2">
+      <SceneList scenes={script.scenes} />
+      <div className="flex items-center gap-2 pt-1">
         <Button
           size="xs"
-          disabled={busy}
           loading={approve.isPending}
           onClick={() => approve.mutate({ runId: run.id })}
         >
           Approve
         </Button>
-        <span className="text-[11px] text-editor-muted">
-          or write below what to change
-        </span>
+        <span className="text-[11px] text-editor-muted">or write below what to change</span>
       </div>
       {step ? <StepLog step={step} /> : null}
-      {error ? (
-        <span className="text-xs text-red-400">{error.message}</span>
+      {approve.error ? (
+        <span className="text-xs text-red-400">{approve.error.message}</span>
       ) : null}
-    </div>
+    </AgentCard>
   );
 }
 
-// One scene of the script: its role, the words on screen, the voiceover and
-// what is shown. The AI decides where the user's own recording goes; to
-// change that, the user says so in the comment.
-function SceneRow({
-  index,
-  scene,
-}: {
-  index: number;
-  scene: ScriptInRun["scenes"][number];
-}) {
+type ScriptScene = ScriptInRun["scenes"][number];
+
+// The script as a numbered list down one line, so it reads top to bottom
+// like a storyboard: what is on screen first (big), what is said under it,
+// and what is shown last and quiet. The AI decides where the user's own
+// recording goes; to change that, the user says so in a message.
+function SceneList({ scenes }: { scenes: ScriptScene[] }) {
   return (
-    <div className="flex flex-col gap-1 rounded-lg border border-solid border-editor-border p-2">
-      <span className="text-[11px] text-editor-muted">
-        {index + 1} · {scene.role}
-        {scene.needsRecording ? " · 🎥 your recording" : ""}
-      </span>
-      <span className="text-sm font-semibold text-editor-text">
-        {scene.onScreen}
-      </span>
-      <span className="text-xs text-editor-text">{scene.voiceover}</span>
-      <span className="text-[11px] text-editor-muted">
-        Shows: {scene.visual}
-      </span>
-    </div>
+    <ol className="m-0 flex list-none flex-col p-0">
+      {scenes.map((scene, index) => (
+        <li key={index} className="relative flex gap-2.5 pb-3 last:pb-0">
+          {index < scenes.length - 1 ? (
+            <span className="absolute top-6 bottom-0 left-[11px] w-px bg-editor-border" />
+          ) : null}
+          <span className="relative z-10 flex size-6 shrink-0 items-center justify-center rounded-full bg-editor-panel-raised text-[11px] font-semibold text-editor-text">
+            {index + 1}
+          </span>
+          <div className="flex min-w-0 flex-col gap-1 pt-0.5">
+            <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-semibold tracking-wide text-editor-muted uppercase">
+              {scene.role}
+              {scene.needsRecording ? (
+                <span className="rounded-full bg-editor-accent/20 px-1.5 py-px text-editor-accent normal-case">
+                  🎥 your recording
+                </span>
+              ) : null}
+            </span>
+            <span className="text-sm leading-snug font-semibold text-editor-text">
+              {scene.onScreen}
+            </span>
+            <span className="text-xs leading-snug text-editor-text/80">
+              🎙 {scene.voiceover}
+            </span>
+            <span className="text-[11px] leading-snug text-editor-muted">
+              ▣ {scene.visual}
+            </span>
+          </div>
+        </li>
+      ))}
+    </ol>
   );
 }

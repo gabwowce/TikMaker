@@ -8,11 +8,11 @@ export const description =
   "The agent panel writes the script as rows, one scene after another, then the cursor clicks the orange Approve button and it turns into a check";
 
 export const schema = z.object({
-  step: field.number("Step number", 3, { min: 1, max: 9 }),
-  button: field.text("Button", "Approve"),
-  scenes: field.number("Script rows", 5, { min: 3, max: 6 }),
-  rowsFrom: field.word("Rows start on", "script"),
-  approveOn: field.word("Approve is clicked on", "approve"),
+  step: z.number().default(3),
+  button: z.string().default("Approve"),
+  scenes: z.number().default(5),
+  rowsFrom: z.string().default("script"),
+  approveOn: z.string().default("approve"),
 });
 type Params = z.infer<typeof schema>;
 

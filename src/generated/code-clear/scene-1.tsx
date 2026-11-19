@@ -21,10 +21,10 @@ export const description =
   "Three file cards break and glow orange; /rewind is typed in a terminal below and an orange U-turn arrow sweeps over them as they snap back clean";
 
 export const schema = z.object({
-  command: field.text("The command", "/rewind"),
-  breakOn: field.word("Files break on", "broke"),
-  typeOn: field.word("Command typed on", "command"),
-  undoOn: field.word("Arrow sweeps on", "undoes"),
+  command: z.string().default("/rewind"),
+  breakOn: z.string().default("broke"),
+  typeOn: z.string().default("command"),
+  undoOn: z.string().default("undoes"),
 });
 type Params = z.infer<typeof schema>;
 

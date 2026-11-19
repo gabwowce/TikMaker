@@ -8,9 +8,9 @@ export const description =
   "The agent panel: the first two progress dots tick off, and an orange template card pops into the conversation";
 
 export const schema = z.object({
-  step: field.number("Step number", 1, { min: 1, max: 9 }),
-  ticksOn: field.word("Progress ticks on", "agent"),
-  cardOn: field.word("Template card appears on", "template"),
+  step: z.number().default(1),
+  ticksOn: z.string().default("agent"),
+  cardOn: z.string().default("template"),
 });
 type Params = z.infer<typeof schema>;
 

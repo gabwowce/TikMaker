@@ -8,9 +8,9 @@ export const description =
   "The three projects' real pages (catcopter.com, r2d2-tv, nesformer) shrink into a row of cards, a white comment bubble 'What would you build? 👇' pops below and a '#2 next week' tag slides in";
 
 export const schema = z.object({
-  comment: field.text("Comment bubble", "What would you build? 👇"),
-  tag: field.text("Tag", "#2 next week: 3 more"),
-  tagOn: field.word("Tag slides in on", "follow"),
+  comment: z.string().default("What would you build? 👇"),
+  tag: z.string().default("#2 next week: 3 more"),
+  tagOn: z.string().default("follow"),
 });
 type Params = z.infer<typeof schema>;
 

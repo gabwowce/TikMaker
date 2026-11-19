@@ -75,7 +75,7 @@ This video's visual style is "${style.id}": ${style.description}.
 
 Before writing, read with the Read tool:
 1. .claude/skills/tikmaker-scene/SKILL.md – how a scene file is written: the picture
-   zone, the brand kit, the editable fields, sound, the technical limits.
+   zone, the brand kit, the photo/recording slots, sound, the technical limits.
 2. .claude/skills/${style.skill}/SKILL.md – the LOOK of this style – and the example
    frames and notes it points to (.claude/skills/${style.skill}/references/). Also the
    COMPOSITION sheet knowledge/shared/reference-frames/insiderforce.png – how a vertical
@@ -186,7 +186,7 @@ ${scene.needsRecording ? `The creator's own screen recording belongs here (a Rec
     : "";
   const task = job.instruction
     ? `Rewrite scene(s) ${job.write.map((n) => n + 1).join(", ")} – the change asked for: ${job.instruction}
-Keep what was not asked to change. Keep the file name, keep the schema's field names where they still fit.`
+Keep what was not asked to change. Keep the file name and the photo/recording slots' names.`
     : `Write every scene's file (${job.write.map((n) => n + 1).join(", ")}).`;
   const errors = job.errors?.length
     ? `\n\nThe last try did not compile – fix these first:\n${job.errors.join("\n")}`

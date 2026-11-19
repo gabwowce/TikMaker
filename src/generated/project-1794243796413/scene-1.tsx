@@ -23,11 +23,11 @@ export const description =
 
 export const schema = z.object({
   gameplay: field.recording("Catcopter gameplay", CAT_RECORD),
-  first: field.text("Headline", "*13* years"),
-  second: field.text("Headline after the turn", "*AI* built it"),
-  creator: field.text("Creator", "pawelwentpawel"),
-  url: field.text("Link", "catcopter.com"),
-  turnOn: field.word("Headline turns on", "AI"),
+  first: z.string().default("*13* years"),
+  second: z.string().default("*AI* built it"),
+  creator: z.string().default("pawelwentpawel"),
+  url: z.string().default("catcopter.com"),
+  turnOn: z.string().default("AI"),
 });
 type Params = z.infer<typeof schema>;
 

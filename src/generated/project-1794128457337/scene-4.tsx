@@ -11,9 +11,9 @@ const RECORD =
   "TikMaker agent panel during a run, crop to the 'hooks' card: the three hooks with what each one shows; move the cursor down the list and click the first hook. Start when the card is on screen, stop 1 s after the click (about 3 s).";
 
 export const schema = z.object({
-  step: field.number("Step number", 2, { min: 1, max: 9 }),
+  step: z.number().default(2),
   hooks: field.recording("Hooks card", RECORD),
-  startsOn: field.word("The recording starts on", "writes"),
+  startsOn: z.string().default("writes"),
 });
 type Params = z.infer<typeof schema>;
 
