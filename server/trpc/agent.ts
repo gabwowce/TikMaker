@@ -13,7 +13,7 @@ import {
 } from "../../src/agent/run/7-chat.js";
 import * as agent from "../agent/agent.js";
 import { loadKnowledge } from "../agent/knowledge.js";
-import { getRun, listRuns } from "../agent/runs.js";
+import { getRun, listRuns, projectIdsWithRuns } from "../agent/runs.js";
 import { KNOWLEDGE_DIR } from "../config.js";
 import { procedure, router } from "./init.js";
 
@@ -33,6 +33,9 @@ export const agentRouter = router({
   list: procedure
     .input(z.string())
     .query(({ input: projectId }) => listRuns(projectId)),
+
+  // Which projects the agent has worked on (the project dropdown's groups).
+  projectIds: procedure.query(() => projectIdsWithRuns()),
 
   // Every template the user can pick: in the form and behind "Change".
   templates: procedure.query(async () => {

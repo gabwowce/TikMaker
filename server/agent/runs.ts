@@ -30,3 +30,13 @@ export async function listRuns(projectId: string): Promise<AgentRun[]> {
   const runs = (await allRuns()).filter((run) => run.projectId === projectId);
   return runs.sort((a, b) => b.createdAt - a.createdAt);
 }
+
+// Every project the agent has worked on – also by runs saved in an older
+// format, so only the project id is read.
+export async function projectIdsWithRuns(): Promise<string[]> {
+  const ids = (await readAll(FOLDER)).flatMap((data) => {
+    const id = (data as { projectId?: unknown }).projectId;
+    return typeof id === "string" ? [id] : [];
+  });
+  return [...new Set(ids)];
+}
