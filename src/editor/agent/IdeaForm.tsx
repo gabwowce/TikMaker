@@ -54,7 +54,7 @@ export function IdeaForm({ projectId }: { projectId: string }) {
       />
       <NumberInput
         label="Length, seconds"
-        min={15}
+        min={7}
         max={90}
         value={targetSeconds}
         onChange={(value) => setTargetSeconds(Number(value) || 40)}
