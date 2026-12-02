@@ -14,120 +14,265 @@
       "id": "scene-run-mwhhnbdx-1",
       "plan": {
         "role": "hook",
-        "visualBrief": "Terminal mockup where \"Can I run npm test?\" permission prompts stack on top of each other until they fill the screen"
+        "visualBrief": "\"npm test?\" permission prompts drop onto each other until the stack fills the frame, then a big orange no-sign stamps over it."
       },
       "vo": "Claude Code asked me \"Can I run npm test?\" again. Never again.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "\"Can I run npm test?\" … again"
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-1.tsx"
       },
-      "type": "hook-centered"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-2",
       "plan": {
         "role": "setup",
-        "visualBrief": "A fresh terminal session opens and two prompts pop up one after the other: \"Can I run npm test?\" then \"Can I edit this file?\""
+        "visualBrief": "A Claude Code terminal wipes clean into a fresh session and two prompts pop out under it: \"npm test?\" then \"edit?\"."
       },
       "vo": "Every new session: can I run npm test? Can I edit this file?",
-      "background": "solid-dark",
-      "content": {
-        "headline": "Every session. Same questions."
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-2.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideUp"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-3",
       "plan": {
         "role": "problem",
-        "visualBrief": "A cursor clicks \"Allow\" on one prompt after another while a click counter in the corner climbs and a \"flow\" bar drains to empty"
+        "visualBrief": "A cursor clicks Allow on one identical prompt after another while a click counter climbs to 47 and the flow bar drains to empty."
       },
       "vo": "You approve the same safe commands over and over. Your flow, gone.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "Allow. Allow. Allow. Flow: gone"
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-3.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideLeft"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-4",
       "plan": {
         "role": "reveal",
-        "visualBrief": "A file tree opens to .claude/settings.json and an empty \"allow\": [ ] array gets highlighted"
+        "visualBrief": "The .claude/settings.json file opens as a big editor card and its empty \"allow\": [ ] line lights up orange."
       },
       "vo": "Instead, add an allow list to .claude/settings.json, once.",
-      "background": "solid-dark",
-      "content": {
-        "headline": ".claude/settings.json → \"allow\""
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-4.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "dissolve"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-5",
       "plan": {
         "role": "demo",
-        "visualBrief": "The three entries type themselves into the allow array line by line as each one is named"
+        "visualBrief": "Inside settings.json three allow entries type themselves in line by line: Bash(npm test:*), Bash(git status), Edit(src/**)."
       },
       "vo": "Bash npm test. Bash git status. Edit src, your whole source folder.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "Bash(npm test:*)\nBash(git status)\nEdit(src/**)"
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-5.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-6",
       "plan": {
         "role": "demo",
-        "visualBrief": "The same terminal task plays again: the tests run, files get edited, the log scrolls straight through and the click counter stays at zero"
+        "visualBrief": "The same task reruns in the terminal: checked log lines scroll straight through to done while a big orange \"0 prompts\" never moves."
       },
       "vo": "Same task again. Tests, edits, start to finish. Not one click.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "0 prompts"
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-6.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideLeft"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-7",
       "plan": {
         "role": "benefit",
-        "visualBrief": "An \"rm\" command and a \"git push\" command each stop on a red permission prompt, while npm test above them carries a green check"
+        "visualBrief": "npm test sits dimmed with a check while \"rm -rf\" and \"git push\" slide in below, each stopped by an orange padlock."
       },
       "vo": "Risky ones like rm or git push? Those still ask.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "rm, git push → still ask"
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-7.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideLeft"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-8",
       "plan": {
         "role": "payoff",
-        "visualBrief": "A split screen: green checks stack on the safe side (npm test, git status, edits) and red locks on the dangerous side (rm, git push)"
+        "visualBrief": "Split screen: a check with three safe cards stacking on the left, an orange padlock with two dangerous cards on the right."
       },
       "vo": "Allow the boring safe commands. Keep asking for the dangerous ones.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "Allow boring. Ask dangerous."
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-8.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "fromDepth"
+      },
+      "type": "code"
     },
     {
       "id": "scene-run-mwhhnbdx-9",
       "plan": {
         "role": "payoff",
-        "visualBrief": "settings.json gets three allow entries, then the terminal runs the task straight through to a green \"done\""
+        "visualBrief": "settings.json gains three new allow rows, then the terminal below reruns: a bar fills straight through and a big orange check lands."
       },
       "vo": "Try it: add three commands you approve daily. Rerun.",
-      "background": "solid-dark",
-      "content": {
-        "headline": "Add 3 safe commands. Rerun."
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1794726065978/scene-9.tsx"
       },
-      "type": "visual-explainer"
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideLeft"
+      },
+      "type": "code"
     }
   ],
-  "savedAt": 1794726338269,
-  "audioClips": []
+  "captions": {
+    "style": "kinetic",
+    "keywords": [
+      "again",
+      "Never",
+      "new session",
+      "flow",
+      "gone",
+      "allow list",
+      "settings.json",
+      "npm test",
+      "Not one click",
+      "still ask",
+      "boring",
+      "dangerous",
+      "Rerun"
+    ]
+  },
+  "savedAt": 1795328983316,
+  "audioClips": [
+    {
+      "id": "sfx-run-mwhhnbdx-1-1",
+      "sfxId": "d-enter",
+      "from": 17,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-1-2",
+      "sfxId": "d-break",
+      "from": 92,
+      "durationInFrames": 9,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-2-1",
+      "sfxId": "d-pop",
+      "from": 220,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-3-1",
+      "sfxId": "d-count-short",
+      "from": 272,
+      "durationInFrames": 39,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-4-1",
+      "sfxId": "d-ping",
+      "from": 419,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-5-1",
+      "sfxId": "type-word",
+      "from": 483,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-6-1",
+      "sfxId": "check",
+      "from": 675,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-7-1",
+      "sfxId": "d-break",
+      "from": 755,
+      "durationInFrames": 9,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mwhhnbdx-9-1",
+      "sfxId": "d-done",
+      "from": 1029,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    }
+  ]
 }

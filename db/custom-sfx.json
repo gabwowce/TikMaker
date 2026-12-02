@@ -1265,5 +1265,61 @@
     "file": "vo-project-1794557815107-one-6-mwetu4vh.mp3",
     "src": "/assets/voice/vo-project-1794557815107-one-6-mwetu4vh.mp3",
     "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-1-mx5r86cy",
+    "label": "run-mx5qu6fp scene 1",
+    "file": "vo-run-mx5qu6fp-scene-1-mx5r86cy.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-1-mx5r86cy.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-2-mx5r86z8",
+    "label": "run-mx5qu6fp scene 2",
+    "file": "vo-run-mx5qu6fp-scene-2-mx5r86z8.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-2-mx5r86z8.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-3-mx5r87p3",
+    "label": "run-mx5qu6fp scene 3",
+    "file": "vo-run-mx5qu6fp-scene-3-mx5r87p3.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-3-mx5r87p3.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-4-mx5r8875",
+    "label": "run-mx5qu6fp scene 4",
+    "file": "vo-run-mx5qu6fp-scene-4-mx5r8875.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-4-mx5r8875.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-5-mx5r88r2",
+    "label": "run-mx5qu6fp scene 5",
+    "file": "vo-run-mx5qu6fp-scene-5-mx5r88r2.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-5-mx5r88r2.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-6-mx5r89du",
+    "label": "run-mx5qu6fp scene 6",
+    "file": "vo-run-mx5qu6fp-scene-6-mx5r89du.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-6-mx5r89du.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-7-mx5r89v8",
+    "label": "run-mx5qu6fp scene 7",
+    "file": "vo-run-mx5qu6fp-scene-7-mx5r89v8.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-7-mx5r89v8.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-run-mx5qu6fp-scene-8-mx5r8a7d",
+    "label": "run-mx5qu6fp scene 8",
+    "file": "vo-run-mx5qu6fp-scene-8-mx5r8a7d.mp3",
+    "src": "/assets/voice/vo-run-mx5qu6fp-scene-8-mx5r8a7d.mp3",
+    "group": "voice"
   }
 ]

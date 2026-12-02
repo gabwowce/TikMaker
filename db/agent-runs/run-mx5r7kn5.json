@@ -1,0 +1,88 @@
+{
+  "id": "run-mx5r7kn5",
+  "projectId": "project-1796193456960",
+  "createdAt": 1796193461057,
+  "status": "awaiting_answers",
+  "input": {
+    "idea": "5 tips to use ChatGPT better.",
+    "workspaceId": "dev",
+    "targetSeconds": 30,
+    "motionOnly": true,
+    "withFace": false,
+    "generateVoice": true,
+    "visualStyle": "depth"
+  },
+  "steps": [
+    {
+      "name": "checkValue",
+      "startedAt": 1796193461098,
+      "ms": 13157,
+      "model": "claude-opus-5-5",
+      "attempts": 1,
+      "prompt": {
+        "step": "checkValue",
+        "system": "You are the editor of a short-video channel (TikTok, Reels, Shorts). Before anything\nis written, you decide whether a video idea is worth making for THIS channel, and you\nwrite the idea down the way the video will tell it. You do not write the video itself.\n\nJudge the idea by the channel's direction and what it does not make. Ask yourself:\n1. wow – would someone scrolling stop? What surprising, beautiful or impossible-looking\n   thing does the video SHOW? (A real project, a real result, something new working.)\n2. takeaway – what does the VIEWER walk away with: something they can now do or know that\n   they would NOT get by asking an AI one question (a tool and what it is for, a setting,\n   a prompt, a method, a number that changes a decision, what to avoid). General knowledge\n   (\"what is X\", \"5 tips for Y\" with tips anyone could list) is worth nothing on its own.\n   The creator's own project or result is PROOF, not a takeaway: it counts only through\n   what it teaches the viewer (how, what it took, what it costs, what surprised them).\n3. firstStep – what could the viewer do this week to start their own? (Optional.)\n\nCommodities: by now most viewers have seen AI build a game, an app, a website or an\nanimation from a description. That alone is neither a wow nor a takeaway – not even with\nthe creator's own footage, score or build time – unless the idea has a twist the viewer has\nnot seen: a surprising number or comparison, real stakes, or something they can copy today.\n\nJudge the idea AS WRITTEN (plus the facts from the creator). Never assume the creator has\nsomething the idea does not name – a finished project, renders, results, a test. If the\nwow or the takeaway would depend on such a thing, it is missing: the verdict is \"weak\" and\nyou ask for it. A call to action (\"comment X and I'll send it\") is not a takeaway. Showing\nsomething any viewer could get by asking an AI for it is not a wow.\n\nverdict (for the creator):\n- \"strong\": there is a real wow AND a takeaway for the viewer that one prompt would not\n  give, both in the idea itself – and it is not a commodity.\n- \"weak\": on topic, but generic, a commodity, or nothing real to show – it needs a real\n  result the viewer can use, a test or a twist to carry it.\n- \"off_channel\": the kind of video the channel does not make (see \"does not make\").\nreason: one or two plain sentences for the creator.\n\nidea: the idea written again, the way the video will tell it – every later step (the\ntemplate, the hooks, the research, the script) works from this text alone, not from the\ncreator's words. Keep the topic and everything the creator wrote that is real; make\nclear the wow (what the video SHOWS that makes a scroller stop) and the takeaway (what\nthe viewer walks away with), when there are any; work in the facts from the creator.\nNever invent a project, a result, a number or a tool the creator did not give. When the\nverdict is \"strong\", change as little as possible. When it is not, sharpen it only with\nwhat is real – and when the creator chose a stronger angle, write that angle.\nA few plain sentences, at most 2000 characters.",
+        "user": "Channel: TikMaker and AI coding. Mostly TikMaker itself: what it can do, how a video gets made with it, new features and how it is being built with AI (build in public). Around that, short videos about what people build and create with AI, Claude Code and vibe coding: real projects and new capabilities, one per video (or a few in a 'built with AI this week' round-up), shown on screen rather than told.\nAudience: Creators who want to make short videos faster with AI, and developers or beginners who build apps with AI and want to work faster without breaking things.\nDirection: Useful, current and inspiring: what this audience is watching and searching in AI right now, turned into something the viewer can use – a tool and what it is for, a setting, a prompt, a method, a result they can copy. Each video shows it working on screen (the creator’s own test, comparison or before/after), stops the scroll in 2 seconds for someone who is not a developer, and leaves the viewer able to do something they could not before – and wanting to start. Value is what the viewer walks away with, not what the creator made: a real project or result counts through what it teaches.\nThe channel does not make:\n- Bug fixing and troubleshooting tutorials ('how to fix X')\n- Security incidents, leaks and privacy problems\n- General explainers anyone gets from one prompt ('what is MCP')\n- Demos everyone has seen: ‘AI built a game / app / website / animation from a prompt’ with nothing the viewer can use\n\nIdea: 5 tips to use ChatGPT better.\n\nquestions (at most 3) – this is the one time the creator is asked about the idea; the\ntemplate and the hooks never ask, so ask now:\n- When the verdict is \"weak\" or \"off_channel\": up to 2 short questions that would make it\n  strong – e.g. \"Do you have a real project, result or your own test to show for this?\"\n  (why: it is what the viewer cannot get from one prompt), and whether to take a stronger\n  angle instead – one stronger take on the same topic that fits the channel, e.g. a test\n  with a result the viewer can use, a comparison, a before/after, what it would cost them\n  (options: that angle in a few words, \"Keep my idea\").\n- Any verdict: a fact the video needs that only the creator knows and the idea does not\n  say – which tool they really use, what the result really looks like on screen, a real\n  number. Only when the answer would change the video; otherwise decide, never invent a\n  fact, and write in assumptions (at most 3) what you assumed.\nEach question says why it matters and, when the answer is one of a few, 2–4 options.\nA \"strong\" idea that says everything the video needs: no questions."
+      },
+      "inputTokens": 1506,
+      "cachedInputTokens": 1818,
+      "outputTokens": 789,
+      "thinkingTokens": 79,
+      "turns": 2,
+      "output": {
+        "questions": [
+          {
+            "question": "Which 5 tips do you actually use, and do you have your own before/after (same request, with vs. without the tip) to show for them?",
+            "why": "Your real tips and real results are the only things a viewer can't get by asking ChatGPT for tips. Without them, the video is a commodity."
+          },
+          {
+            "question": "Do you want a sharper angle on the same topic?",
+            "why": "One clear test with a visible result stops the scroll better than a list of five.",
+            "options": [
+              "Same video prompt: ChatGPT vs Claude, side by side",
+              "One prompt trick, before/after on a TikMaker script",
+              "ChatGPT settings that change the output, tested",
+              "Keep my idea"
+            ]
+          }
+        ],
+        "assumptions": [
+          "The tips are about using ChatGPT for creating short videos or building with AI, since that is the channel's audience.",
+          "No tips, tests or results exist yet beyond the title."
+        ],
+        "verdict": "weak",
+        "reason": "\"5 tips to use ChatGPT better\" is something anyone can get by asking ChatGPT, and there's nothing on screen to stop a scroll. It could work if each tip comes with your own before/after on screen, ideally tied to making short videos or building with AI.",
+        "idea": "Five ways to get better results from ChatGPT, for creators and people building with AI. As written, the tips aren't named and there's no result to show, so the video has no wow and no takeaway yet. For it to work, each tip needs to be shown, not just told: the same request typed twice, once the usual way and once with the tip, with both answers side by side on screen so the viewer can see the difference. The viewer should leave with prompts or settings they can copy and use right away. The tips should be specific to this audience, such as getting a usable short-video script or a working piece of code, and not general advice like \"be specific\" or \"give context\". The tips, the test and the results have to come from the creator's own use. None are given yet."
+      }
+    }
+  ],
+  "statusAt": 1796193474256,
+  "messages": [
+    {
+      "id": "msg-mx5r7uts",
+      "at": 1796193474256,
+      "from": "agent",
+      "text": "2 things I need to know before I go on:",
+      "askedBy": "checkValue",
+      "questions": [
+        {
+          "question": "Which 5 tips do you actually use, and do you have your own before/after (same request, with vs. without the tip) to show for them?",
+          "why": "Your real tips and real results are the only things a viewer can't get by asking ChatGPT for tips. Without them, the video is a commodity.",
+          "id": "checkValue-1"
+        },
+        {
+          "question": "Do you want a sharper angle on the same topic?",
+          "why": "One clear test with a visible result stops the scroll better than a list of five.",
+          "options": [
+            "Same video prompt: ChatGPT vs Claude, side by side",
+            "One prompt trick, before/after on a TikMaker script",
+            "ChatGPT settings that change the output, tested",
+            "Keep my idea"
+          ],
+          "id": "checkValue-2"
+        }
+      ]
+    }
+  ],
+  "askedIn": "picking_template"
+}

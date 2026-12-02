@@ -1,0 +1,979 @@
+{
+  "id": "project-1796192798605",
+  "title": "Demo – agent checks its video",
+  "workspaceId": "dev",
+  "videoTemplateId": "pain-to-fix",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "storyPlan": {
+    "premise": "My AI agent checks its own video before I ever see it – and it catches what I would miss.\nThe real result: in my last TikMaker video the agent rendered one frame of every scene and looked at it like a viewer on a phone. Round 1: 5 scenes broken (text hidden under TikTok's buttons, a key word white on a light background, two things fighting for attention). It fixed them; round 2: 3 left; round 3: 0.\nThe point for the viewer: a scene that looks fine on a laptop can break on a phone. Before you post, pause on one frame per scene on your phone and check 3 things: nothing in the top 13% or along the right edge (TikTok covers them), no word smaller than a third of your caption, and one thing the eye lands on first.\nKeep ONE thread: the problem (looks fine on a laptop, broken on a phone) → how my agent checks it (5 → 3 → 0) → the 3-point check the viewer can do today. No other numbers."
+  },
+  "scenes": [
+    {
+      "id": "scene-run-mx5qu6fp-1",
+      "plan": {
+        "role": "hook",
+        "visualBrief": "A finished video frame sits in a wide laptop card with a green check, morphs into a phone, and TikTok's top bar and button column slam over it as red zones."
+      },
+      "durationSeconds": 5.273,
+      "vo": "Your video looks fine on your laptop. On a phone, it breaks.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-1.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "cut"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-2",
+      "plan": {
+        "role": "mechanism",
+        "visualBrief": "The finished video's frames drop one by one into a phone with Claude's logo on its corner, and a purple scan line sweeps down each one as a row of six dots fills."
+      },
+      "durationSeconds": 6.340999999999999,
+      "vo": "So my AI agent renders one frame of every scene and looks at it like a viewer on a phone.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-2.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideUp"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-3",
+      "plan": {
+        "role": "problem",
+        "visualBrief": "A big phone filling the frame's height shows a real finished frame with TikTok's top bar and button column striped in red, beside a big red 5 counter; three red warning chips pop in one by one as each problem is named while the phone lights the matching spot."
+      },
+      "durationSeconds": 8.849,
+      "vo": "Round one found five broken scenes: text hidden under TikTok's buttons, a key word in white on a light background, and two things fighting for attention.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-3.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "push"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-4",
+      "plan": {
+        "role": "proof",
+        "visualBrief": "On a light background, one big centred counter drops 5 → 3 → 0 and turns green with a check. A small tilted phone behind it on the left flips through the final frames, and the Round 1/2/3 rows fill in as one column under it."
+      },
+      "durationSeconds": 4.39,
+      "vo": "It fixed them. Round two: three left. Round three: zero.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-4.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideLeft"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-5",
+      "plan": {
+        "role": "bridge",
+        "visualBrief": "A phone playing the video is tapped and freezes under a big pause sign, then three empty check slots pop into the dock below."
+      },
+      "durationSeconds": 5.366,
+      "vo": "Before you post, pause on one frame per scene on your phone and check three things.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-5.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "slideUp"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-6",
+      "plan": {
+        "role": "item",
+        "visualBrief": "On the frozen frame, TikTok's top bar slides down beside a red 13% tag and its button column slides in from the right, then the first dock slot ticks green."
+      },
+      "durationSeconds": 5.8759999999999994,
+      "vo": "First, nothing important in the top 13 percent or along the right edge. TikTok covers them.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-6.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "push"
+      },
+      "type": "code"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-7",
+      "plan": {
+        "role": "item",
+        "visualBrief": "Light scene: a tiny word next to a big caption chip grows past the ruler's one-third line, turns green, and the second dock slot ticks."
+      },
+      "durationSeconds": 3.229,
+      "vo": "Second, no word smaller than a third of your caption.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-7.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "flash"
+      },
+      "type": "code",
+      "captionInk": "dark"
+    },
+    {
+      "id": "scene-run-mx5qu6fp-8",
+      "plan": {
+        "role": "item",
+        "visualBrief": "Everything on the phone dims except one Claude Code card glowing orange, and all three dock checks light up green."
+      },
+      "durationSeconds": 2.858,
+      "vo": "Third, one thing the eye lands on first.",
+      "background": "stage",
+      "content": {},
+      "code": {
+        "file": "project-1796192798605/scene-8.tsx"
+      },
+      "stage": "top",
+      "motion": {
+        "entrance": "none",
+        "transition": "push"
+      },
+      "type": "code"
+    }
+  ],
+  "captions": {
+    "style": "kinetic",
+    "keywords": [
+      "laptop",
+      "breaks",
+      "every",
+      "phone",
+      "five",
+      "buttons",
+      "zero",
+      "three",
+      "13",
+      "right",
+      "third",
+      "first",
+      "five broken",
+      "attention"
+    ]
+  },
+  "savedAt": 1796194875136,
+  "audioClips": [
+    {
+      "id": "sfx-run-mx5qu6fp-1-1",
+      "sfxId": "soft-whoosh",
+      "from": 83,
+      "durationInFrames": 17,
+      "lane": 1,
+      "volume": 0.45
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-1-2",
+      "sfxId": "d-break",
+      "from": 106,
+      "durationInFrames": 9,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-2-1",
+      "sfxId": "paper-slide",
+      "from": 202,
+      "durationInFrames": 21,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-4-1",
+      "sfxId": "d-tick",
+      "from": 664,
+      "durationInFrames": 2,
+      "lane": 1,
+      "volume": 0.35
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-4-2",
+      "sfxId": "d-done",
+      "from": 712,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-5-1",
+      "sfxId": "d-pop",
+      "from": 777,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-5-2",
+      "sfxId": "paper-slide",
+      "from": 861,
+      "durationInFrames": 21,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-6-1",
+      "sfxId": "d-pop",
+      "from": 959,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-6-2",
+      "sfxId": "check",
+      "from": 1040,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-7-1",
+      "sfxId": "check",
+      "from": 1129,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-8-1",
+      "sfxId": "d-ping",
+      "from": 1216,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-8-2",
+      "sfxId": "d-done",
+      "from": 1233,
+      "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-1",
+      "sfxId": "vo-run-mx5qu6fp-scene-1-mx5r86cy",
+      "from": 0,
+      "durationInFrames": 158,
+      "volume": 1,
+      "voiceText": "Your video looks fine on your laptop. On a phone, it breaks.",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0,
+          "end": 0.197
+        },
+        {
+          "text": "video",
+          "start": 0.232,
+          "end": 0.488
+        },
+        {
+          "text": "looks",
+          "start": 0.534,
+          "end": 0.708
+        },
+        {
+          "text": "fine",
+          "start": 0.755,
+          "end": 0.975
+        },
+        {
+          "text": "on",
+          "start": 1.01,
+          "end": 1.068
+        },
+        {
+          "text": "your",
+          "start": 1.103,
+          "end": 1.196
+        },
+        {
+          "text": "laptop.",
+          "start": 1.231,
+          "end": 1.753
+        },
+        {
+          "text": "On",
+          "start": 2.577,
+          "end": 2.728
+        },
+        {
+          "text": "a",
+          "start": 2.763,
+          "end": 2.786
+        },
+        {
+          "text": "phone,",
+          "start": 2.833,
+          "end": 3.251
+        },
+        {
+          "text": "it",
+          "start": 3.46,
+          "end": 3.564
+        },
+        {
+          "text": "breaks.",
+          "start": 3.599,
+          "end": 4.923
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-2",
+      "sfxId": "vo-run-mx5qu6fp-scene-2-mx5r86z8",
+      "from": 158,
+      "durationInFrames": 190,
+      "volume": 1,
+      "voiceText": "So my AI agent renders one frame of every scene and looks at it like a viewer on a phone.",
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.325
+        },
+        {
+          "text": "my",
+          "start": 0.395,
+          "end": 0.499
+        },
+        {
+          "text": "AI",
+          "start": 0.58,
+          "end": 0.836
+        },
+        {
+          "text": "agent",
+          "start": 0.894,
+          "end": 1.254
+        },
+        {
+          "text": "renders",
+          "start": 1.533,
+          "end": 1.823
+        },
+        {
+          "text": "one",
+          "start": 1.904,
+          "end": 2.078
+        },
+        {
+          "text": "frame",
+          "start": 2.113,
+          "end": 2.392
+        },
+        {
+          "text": "of",
+          "start": 2.45,
+          "end": 2.531
+        },
+        {
+          "text": "every",
+          "start": 2.635,
+          "end": 2.902
+        },
+        {
+          "text": "scene",
+          "start": 2.949,
+          "end": 3.228
+        },
+        {
+          "text": "and",
+          "start": 3.274,
+          "end": 3.541
+        },
+        {
+          "text": "looks",
+          "start": 3.611,
+          "end": 3.785
+        },
+        {
+          "text": "at",
+          "start": 3.82,
+          "end": 3.889
+        },
+        {
+          "text": "it",
+          "start": 3.924,
+          "end": 3.994
+        },
+        {
+          "text": "like",
+          "start": 4.029,
+          "end": 4.168
+        },
+        {
+          "text": "a",
+          "start": 4.203,
+          "end": 4.226
+        },
+        {
+          "text": "viewer",
+          "start": 4.272,
+          "end": 4.505
+        },
+        {
+          "text": "on",
+          "start": 4.563,
+          "end": 4.632
+        },
+        {
+          "text": "a",
+          "start": 4.667,
+          "end": 4.69
+        },
+        {
+          "text": "phone.",
+          "start": 4.725,
+          "end": 5.991
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-3",
+      "sfxId": "vo-run-mx5qu6fp-scene-3-mx5r87p3",
+      "from": 348,
+      "durationInFrames": 265,
+      "volume": 1,
+      "voiceText": "Round one found five broken scenes: text hidden under TikTok's buttons, a key word in white on a light background, and two things fighting for attention.",
+      "words": [
+        {
+          "text": "Round",
+          "start": 0,
+          "end": 0.209
+        },
+        {
+          "text": "one",
+          "start": 0.279,
+          "end": 0.441
+        },
+        {
+          "text": "found",
+          "start": 0.488,
+          "end": 0.708
+        },
+        {
+          "text": "five",
+          "start": 0.778,
+          "end": 1.022
+        },
+        {
+          "text": "broken",
+          "start": 1.057,
+          "end": 1.324
+        },
+        {
+          "text": "scenes:",
+          "start": 1.37,
+          "end": 1.858
+        },
+        {
+          "text": "text",
+          "start": 2.136,
+          "end": 2.426
+        },
+        {
+          "text": "hidden",
+          "start": 2.461,
+          "end": 2.67
+        },
+        {
+          "text": "under",
+          "start": 2.74,
+          "end": 2.902
+        },
+        {
+          "text": "TikTok's",
+          "start": 2.961,
+          "end": 3.344
+        },
+        {
+          "text": "buttons,",
+          "start": 3.379,
+          "end": 3.855
+        },
+        {
+          "text": "a",
+          "start": 3.959,
+          "end": 4.017
+        },
+        {
+          "text": "key",
+          "start": 4.098,
+          "end": 4.226
+        },
+        {
+          "text": "word",
+          "start": 4.261,
+          "end": 4.412
+        },
+        {
+          "text": "in",
+          "start": 4.447,
+          "end": 4.505
+        },
+        {
+          "text": "white",
+          "start": 4.551,
+          "end": 4.748
+        },
+        {
+          "text": "on",
+          "start": 4.795,
+          "end": 4.899
+        },
+        {
+          "text": "a",
+          "start": 4.934,
+          "end": 4.957
+        },
+        {
+          "text": "light",
+          "start": 5.016,
+          "end": 5.19
+        },
+        {
+          "text": "background,",
+          "start": 5.224,
+          "end": 5.759
+        },
+        {
+          "text": "and",
+          "start": 5.909,
+          "end": 6.037
+        },
+        {
+          "text": "two",
+          "start": 6.084,
+          "end": 6.211
+        },
+        {
+          "text": "things",
+          "start": 6.269,
+          "end": 6.525
+        },
+        {
+          "text": "fighting",
+          "start": 6.629,
+          "end": 6.931
+        },
+        {
+          "text": "for",
+          "start": 6.978,
+          "end": 7.082
+        },
+        {
+          "text": "attention.",
+          "start": 7.117,
+          "end": 8.499
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-4",
+      "sfxId": "vo-run-mx5qu6fp-scene-4-mx5r8875",
+      "from": 613,
+      "durationInFrames": 132,
+      "volume": 1,
+      "voiceText": "It fixed them. Round two: three left. Round three: zero.",
+      "words": [
+        {
+          "text": "It",
+          "start": 0,
+          "end": 0.116
+        },
+        {
+          "text": "fixed",
+          "start": 0.151,
+          "end": 0.348
+        },
+        {
+          "text": "them.",
+          "start": 0.372,
+          "end": 0.639
+        },
+        {
+          "text": "Round",
+          "start": 0.917,
+          "end": 1.103
+        },
+        {
+          "text": "two:",
+          "start": 1.138,
+          "end": 1.509
+        },
+        {
+          "text": "three",
+          "start": 1.753,
+          "end": 1.95
+        },
+        {
+          "text": "left.",
+          "start": 1.985,
+          "end": 2.345
+        },
+        {
+          "text": "Round",
+          "start": 2.496,
+          "end": 2.682
+        },
+        {
+          "text": "three:",
+          "start": 2.717,
+          "end": 3.111
+        },
+        {
+          "text": "zero.",
+          "start": 3.355,
+          "end": 4.04
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-5",
+      "sfxId": "vo-run-mx5qu6fp-scene-5-mx5r88r2",
+      "from": 745,
+      "durationInFrames": 161,
+      "volume": 1,
+      "voiceText": "Before you post, pause on one frame per scene on your phone and check three things.",
+      "words": [
+        {
+          "text": "Before",
+          "start": 0,
+          "end": 0.29
+        },
+        {
+          "text": "you",
+          "start": 0.325,
+          "end": 0.406
+        },
+        {
+          "text": "post,",
+          "start": 0.453,
+          "end": 0.906
+        },
+        {
+          "text": "pause",
+          "start": 1.149,
+          "end": 1.416
+        },
+        {
+          "text": "on",
+          "start": 1.451,
+          "end": 1.521
+        },
+        {
+          "text": "one",
+          "start": 1.591,
+          "end": 1.73
+        },
+        {
+          "text": "frame",
+          "start": 1.765,
+          "end": 2.043
+        },
+        {
+          "text": "per",
+          "start": 2.101,
+          "end": 2.322
+        },
+        {
+          "text": "scene",
+          "start": 2.392,
+          "end": 2.601
+        },
+        {
+          "text": "on",
+          "start": 2.647,
+          "end": 2.752
+        },
+        {
+          "text": "your",
+          "start": 2.786,
+          "end": 2.902
+        },
+        {
+          "text": "phone",
+          "start": 2.937,
+          "end": 3.274
+        },
+        {
+          "text": "and",
+          "start": 3.402,
+          "end": 3.599
+        },
+        {
+          "text": "check",
+          "start": 3.634,
+          "end": 3.82
+        },
+        {
+          "text": "three",
+          "start": 3.924,
+          "end": 4.156
+        },
+        {
+          "text": "things.",
+          "start": 4.191,
+          "end": 5.016
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-6",
+      "sfxId": "vo-run-mx5qu6fp-scene-6-mx5r89du",
+      "from": 906,
+      "durationInFrames": 176,
+      "volume": 1,
+      "voiceText": "First, nothing important in the top 13 percent or along the right edge. TikTok covers them.",
+      "words": [
+        {
+          "text": "First,",
+          "start": 0,
+          "end": 0.453
+        },
+        {
+          "text": "nothing",
+          "start": 0.697,
+          "end": 0.929
+        },
+        {
+          "text": "important",
+          "start": 0.964,
+          "end": 1.312
+        },
+        {
+          "text": "in",
+          "start": 1.37,
+          "end": 1.44
+        },
+        {
+          "text": "the",
+          "start": 1.474,
+          "end": 1.544
+        },
+        {
+          "text": "top",
+          "start": 1.579,
+          "end": 1.765
+        },
+        {
+          "text": "13",
+          "start": 1.823,
+          "end": 2.136
+        },
+        {
+          "text": "percent",
+          "start": 2.194,
+          "end": 2.531
+        },
+        {
+          "text": "or",
+          "start": 2.775,
+          "end": 2.937
+        },
+        {
+          "text": "along",
+          "start": 2.984,
+          "end": 3.17
+        },
+        {
+          "text": "the",
+          "start": 3.204,
+          "end": 3.274
+        },
+        {
+          "text": "right",
+          "start": 3.309,
+          "end": 3.483
+        },
+        {
+          "text": "edge.",
+          "start": 3.518,
+          "end": 3.785
+        },
+        {
+          "text": "TikTok",
+          "start": 4.063,
+          "end": 4.447
+        },
+        {
+          "text": "covers",
+          "start": 4.528,
+          "end": 4.795
+        },
+        {
+          "text": "them.",
+          "start": 4.83,
+          "end": 5.526
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-7",
+      "sfxId": "vo-run-mx5qu6fp-scene-7-mx5r89v8",
+      "from": 1082,
+      "durationInFrames": 97,
+      "volume": 1,
+      "voiceText": "Second, no word smaller than a third of your caption.",
+      "words": [
+        {
+          "text": "Second,",
+          "start": 0,
+          "end": 0.464
+        },
+        {
+          "text": "no",
+          "start": 0.708,
+          "end": 0.824
+        },
+        {
+          "text": "word",
+          "start": 0.871,
+          "end": 1.033
+        },
+        {
+          "text": "smaller",
+          "start": 1.068,
+          "end": 1.347
+        },
+        {
+          "text": "than",
+          "start": 1.382,
+          "end": 1.498
+        },
+        {
+          "text": "a",
+          "start": 1.533,
+          "end": 1.567
+        },
+        {
+          "text": "third",
+          "start": 1.637,
+          "end": 1.834
+        },
+        {
+          "text": "of",
+          "start": 1.869,
+          "end": 1.916
+        },
+        {
+          "text": "your",
+          "start": 1.95,
+          "end": 2.055
+        },
+        {
+          "text": "caption.",
+          "start": 2.101,
+          "end": 2.879
+        }
+      ]
+    },
+    {
+      "id": "audio-run-mx5qu6fp-scene-run-mx5qu6fp-8",
+      "sfxId": "vo-run-mx5qu6fp-scene-8-mx5r8a7d",
+      "from": 1179,
+      "durationInFrames": 86,
+      "volume": 1,
+      "voiceText": "Third, one thing the eye lands on first.",
+      "words": [
+        {
+          "text": "Third,",
+          "start": 0,
+          "end": 0.464
+        },
+        {
+          "text": "one",
+          "start": 0.743,
+          "end": 0.906
+        },
+        {
+          "text": "thing",
+          "start": 0.94,
+          "end": 1.115
+        },
+        {
+          "text": "the",
+          "start": 1.161,
+          "end": 1.242
+        },
+        {
+          "text": "eye",
+          "start": 1.312,
+          "end": 1.451
+        },
+        {
+          "text": "lands",
+          "start": 1.486,
+          "end": 1.695
+        },
+        {
+          "text": "on",
+          "start": 1.741,
+          "end": 1.811
+        },
+        {
+          "text": "first.",
+          "start": 1.881,
+          "end": 2.508
+        }
+      ]
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-3-1",
+      "sfxId": "d-count-short",
+      "from": 369,
+      "durationInFrames": 39,
+      "lane": 1,
+      "volume": 0.4
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-3-2",
+      "sfxId": "d-pop",
+      "from": 410,
+      "durationInFrames": 5,
+      "lane": 1,
+      "volume": 0.5
+    }
+  ]
+}
