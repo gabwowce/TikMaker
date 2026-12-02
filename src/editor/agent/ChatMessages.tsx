@@ -118,6 +118,11 @@ function describe(target: ChatTarget): string {
   return `${what}${scene}${target.instruction ? ` – ${target.instruction}` : ""}`;
 }
 
+// The "apply scene N again" button is hidden for now: finished work is
+// applied by itself (the effect in ChatMessages), so in the usual case the
+// button changed nothing and only raised questions. true brings it back.
+const SHOW_APPLY_AGAIN = false;
+
 function WorkStatus({
   message,
   onApply,
@@ -137,7 +142,7 @@ function WorkStatus({
   if (message.status === "error")
     return <span className="text-[11px] text-red-400">{message.error}</span>;
   const scenes = changedScenes(message.targets ?? []);
-  if (message.status === "done" && scenes.length)
+  if (SHOW_APPLY_AGAIN && message.status === "done" && scenes.length)
     return (
       <button
         type="button"

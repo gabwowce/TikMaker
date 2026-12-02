@@ -19,7 +19,9 @@
       "durationSeconds": 5.273,
       "vo": "Your video looks fine on your laptop. On a phone, it breaks.",
       "background": "stage",
-      "content": {},
+      "content": {
+        "richHeadlineX": 47
+      },
       "code": {
         "file": "project-1796192798605/scene-1.tsx"
       },
@@ -144,12 +146,12 @@
         "file": "project-1796192798605/scene-7.tsx"
       },
       "stage": "top",
+      "captionInk": "dark",
       "motion": {
         "entrance": "none",
         "transition": "flash"
       },
-      "type": "code",
-      "captionInk": "dark"
+      "type": "code"
     },
     {
       "id": "scene-run-mx5qu6fp-8",
@@ -173,6 +175,7 @@
     }
   ],
   "captions": {
+    "size": 96,
     "style": "kinetic",
     "keywords": [
       "laptop",
@@ -191,24 +194,8 @@
       "attention"
     ]
   },
-  "savedAt": 1796194875136,
+  "savedAt": 1796204972039,
   "audioClips": [
-    {
-      "id": "sfx-run-mx5qu6fp-1-1",
-      "sfxId": "soft-whoosh",
-      "from": 83,
-      "durationInFrames": 17,
-      "lane": 1,
-      "volume": 0.45
-    },
-    {
-      "id": "sfx-run-mx5qu6fp-1-2",
-      "sfxId": "d-break",
-      "from": 106,
-      "durationInFrames": 9,
-      "lane": 1,
-      "volume": 0.5
-    },
     {
       "id": "sfx-run-mx5qu6fp-2-1",
       "sfxId": "paper-slide",
@@ -286,6 +273,22 @@
       "sfxId": "d-done",
       "from": 1233,
       "durationInFrames": 7,
+      "lane": 1,
+      "volume": 0.5
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-1-1",
+      "sfxId": "soft-whoosh",
+      "from": 83,
+      "durationInFrames": 17,
+      "lane": 1,
+      "volume": 0.45
+    },
+    {
+      "id": "sfx-run-mx5qu6fp-1-2",
+      "sfxId": "d-break",
+      "from": 106,
+      "durationInFrames": 9,
       "lane": 1,
       "volume": 0.5
     },
