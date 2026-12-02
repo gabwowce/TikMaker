@@ -47,6 +47,9 @@ export function useStartRun(onStarted: (runId: string) => void) {
         void queryClient.invalidateQueries({
           queryKey: trpc.agent.list.queryKey(),
         });
+        void queryClient.invalidateQueries({
+          queryKey: trpc.agent.projectIds.queryKey(),
+        });
       },
     }),
   );
@@ -72,6 +75,12 @@ export function useAgentRun(runId: string | undefined) {
 // The open project's runs, newest first: the panel's "Run" history.
 export function useAgentRuns(projectId: string) {
   return useQuery(trpc.agent.list.queryOptions(projectId));
+}
+
+// Every project the agent has worked on: the project dropdown's two groups.
+export function useAgentProjectIds() {
+  const { data = [] } = useQuery(trpc.agent.projectIds.queryOptions());
+  return data;
 }
 
 // Every template the user can pick (the form, and "Change" on the card). The

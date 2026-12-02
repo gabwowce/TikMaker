@@ -5,7 +5,7 @@ import {
   type SceneFromAi,
   type StoryFromAi,
 } from "../../../src/agent/run/3-script.js";
-import { callStructured, type StructuredResult } from "../ai/llm.js";
+import { callStructured, type StructuredResult } from "../llm.js";
 
 // Step 3, after the script is written: read it back the way a viewer hears it
 // – once, voice first, with no idea of what the creator meant – and say where
@@ -65,7 +65,7 @@ export async function checkStory(
 ): Promise<StructuredResult<StoryFromAi>> {
   return callStructured(
     storyFromAi,
-    { system: SYSTEM, user: userPrompt(input, hook, scenes) },
+    { step: "checkStory", system: SYSTEM, user: userPrompt(input, hook, scenes) },
     model,
   );
 }

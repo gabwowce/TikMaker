@@ -2,14 +2,14 @@ import { z } from "zod";
 import type { Workspace } from "../../../src/agent/knowledge.js";
 import type { IdeaFromUser } from "../../../src/agent/run/1-idea.js";
 import type { SceneFromAi } from "../../../src/agent/run/3-script.js";
-import { callStructured, type StructuredResult } from "../ai/llm.js";
+import { callStructured, type StructuredResult } from "../llm.js";
 import { creatorFacts, productScreens } from "./productScreens.js";
 
 // 7 The conversation, target "words": one scene's voiceover written again
 // with the creator's instruction, after the video is built. Only that scene –
 // the scenes around it are given so the new words still lead on from the one
 // before and into the one after. Its voice and its pictures are then made
-// again on the new words (steps/7-chat.ts).
+// again on the new words (steps/chat.ts).
 
 export const sceneWordsFromAi = z.object({
   voiceover: z.string().trim().min(3).max(400),
@@ -44,5 +44,5 @@ The video's scenes (→ the one to rewrite):
 ${list}
 
 Rewrite scene ${sceneIndex + 1}: ${instruction}`;
-  return callStructured(sceneWordsFromAi, { system: SYSTEM, user }, model);
+  return callStructured(sceneWordsFromAi, { step: "rewriteScene", system: SYSTEM, user }, model);
 }

@@ -1,7 +1,7 @@
 import type { Workspace } from "../../../src/agent/knowledge.js";
 import type { IdeaFromUser } from "../../../src/agent/run/1-idea.js";
 import type { SceneFromAi } from "../../../src/agent/run/3-script.js";
-import { codeFromAi, type CodeFromAi } from "../../../src/agent/run/5-pictures.js";
+import { codeFromAi, type CodeFromAi } from "../../../src/agent/run/4-code.js";
 import { SOUND_USES } from "../../../src/agent/soundCues.js";
 import {
   VISUAL_STYLES,
@@ -9,16 +9,9 @@ import {
   type VisualStyleId,
 } from "../../../src/agent/visualStyles.js";
 import type { SceneWord } from "../../../src/video/code/types.js";
-import { callClaudeCodeAgent, WrongShapeError } from "../ai/claudeCode.js";
-import { claudeModel } from "../ai/models.js";
-import {
-  StructuredCallError,
-  type CallLog,
-  type StructuredResult,
-  type TokenCount,
-} from "../ai/llm.js";
+import { callAgent, type Prompt, type StructuredResult } from "../llm.js";
 
-// 5 Pictures: the pictures as code (docs/tikmaker-kryptis.md). Claude Code,
+// 4 Building: the pictures as code (docs/tikmaker-kryptis.md). Claude Code,
 // in the project's folder, writes every scene's picture as a Remotion
 // component by three layers of skills – the official Remotion skill (how to
 // write it right), the TikMaker explainer skill (our genre) and the channel's
@@ -61,7 +54,7 @@ export type CodeJob = {
   // the props file `remotion still` renders the video from
   propsFile: string;
   visuals: SavedVisualBrief[];
-  // TikMaker screens to open for a recording (steps/5-pictures.ts tikmakerScreens)
+  // TikMaker screens to open for a recording (codeScenes.ts tikmakerScreens)
   screens?: string[];
   // the look of the pictures (src/agent/visualStyles.ts); unset – "clear"
   style?: VisualStyleId;
@@ -75,7 +68,7 @@ This video's visual style is "${style.id}": ${style.description}.
 
 Before writing, read with the Read tool:
 1. .claude/skills/tikmaker-scene/SKILL.md – how a scene file is written: the picture
-   zone, the brand kit, the photo/recording slots, sound, the technical limits.
+   zone, the brand kit, the editable fields, sound, the technical limits.
 2. .claude/skills/${style.skill}/SKILL.md – the LOOK of this style – and the example
    frames and notes it points to (.claude/skills/${style.skill}/references/). Also the
    COMPOSITION sheet knowledge/shared/reference-frames/insiderforce.png – how a vertical
@@ -147,7 +140,7 @@ ${Object.entries(SOUND_USES)
   .map(([kind, use]) => `  - ${kind}: ${use}`)
   .join("\n")}`;
 
-export function writeCodePrompt(job: CodeJob): { system: string; user: string } {
+export function writeCodePrompt(job: CodeJob): Prompt {
   const channel = [
     `Channel: ${job.workspace.name}`,
     `What it is about: ${job.workspace.brief}`,
@@ -186,12 +179,13 @@ ${scene.needsRecording ? `The creator's own screen recording belongs here (a Rec
     : "";
   const task = job.instruction
     ? `Rewrite scene(s) ${job.write.map((n) => n + 1).join(", ")} – the change asked for: ${job.instruction}
-Keep what was not asked to change. Keep the file name and the photo/recording slots' names.`
+Keep what was not asked to change. Keep the file name, keep the schema's field names where they still fit.`
     : `Write every scene's file (${job.write.map((n) => n + 1).join(", ")}).`;
   const errors = job.errors?.length
     ? `\n\nThe last try did not compile – fix these first:\n${job.errors.join("\n")}`
     : "";
   return {
+    step: "writeCode",
     system: system(VISUAL_STYLES[job.style ?? "clear"]),
     user: `${channel}
 
@@ -204,30 +198,15 @@ ${scenes}`,
   };
 }
 
-// One run of Claude Code; a JSON answer in the wrong shape is asked for once
-// more (the files are written by then – the second try only answers).
-export async function writeCode(
+// One run of Claude Code as a coding agent (llm.ts callAgent). What it may do
+// is all here: read anything, edit only this video's folder, and run three
+// commands – the compiler, a frame render and the real-pictures script.
+// Anything else is refused: with no window there is nobody to press "allow".
+export function writeCode(
   job: CodeJob,
   cwd: string,
 ): Promise<StructuredResult<CodeFromAi>> {
-  const prompt = writeCodePrompt(job);
-  const started = Date.now();
-  const usage: TokenCount = {
-    inputTokens: 0,
-    cachedInputTokens: 0,
-    outputTokens: 0,
-    thinkingTokens: 0,
-    turns: 0,
-  };
-  let model = `claude-code:${claudeModel()}`;
-  const log = (attempts: number): CallLog => ({
-    model,
-    prompt,
-    attempts,
-    usage,
-    ms: Date.now() - started,
-  });
-  const options = {
+  return callAgent(codeFromAi, writeCodePrompt(job), {
     cwd,
     tools: ["Read", "Write", "Edit", "Glob", "Grep", "Bash"],
     allow: [
@@ -241,28 +220,5 @@ export async function writeCode(
       "Bash(npx tsx scripts/asset.ts:*)",
     ],
     timeoutMs: (job.write.length > 1 ? 45 : 20) * 60_000,
-  };
-  for (let attempt = 1; ; attempt++) {
-    try {
-      const answer = await callClaudeCodeAgent(codeFromAi, prompt, options);
-      model = answer.model;
-      add(usage, answer.usage);
-      return { ...log(attempt), data: answer.data };
-    } catch (error) {
-      if (error instanceof WrongShapeError) {
-        add(usage, error.usage);
-        if (attempt < 2) continue;
-      }
-      const message = error instanceof Error ? error.message : String(error);
-      throw new StructuredCallError(message, log(attempt));
-    }
-  }
-}
-
-function add(total: TokenCount, more: TokenCount) {
-  total.inputTokens += more.inputTokens;
-  total.cachedInputTokens += more.cachedInputTokens;
-  total.outputTokens += more.outputTokens;
-  total.thinkingTokens += more.thinkingTokens;
-  total.turns = (total.turns ?? 0) + (more.turns ?? 0);
+  });
 }

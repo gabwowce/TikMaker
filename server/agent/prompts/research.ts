@@ -4,7 +4,7 @@ import {
   callWithSearch,
   type SearchAnswer,
   type StructuredResult,
-} from "../ai/llm.js";
+} from "../llm.js";
 
 // Step 3a: before the script, the agent looks the topic up on the web, so the
 // video can explain more than the idea itself says. The facts go into the
@@ -38,6 +38,7 @@ export async function research(
 ): Promise<StructuredResult<SearchAnswer>> {
   return callWithSearch(
     {
+      step: "research",
       system: SYSTEM,
       user: `Audience: ${workspace.audience}\n\nIdea: ${input.idea}`,
     },

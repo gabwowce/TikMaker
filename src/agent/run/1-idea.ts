@@ -5,7 +5,7 @@ import { visualStyleId } from "../visualStyles";
 export const ideaFromUser = z.object({
   idea: z.string().trim().min(20).max(2000),
   workspaceId: z.string().min(1),
-  targetSeconds: z.number().int().min(15).max(90).default(40),
+  targetSeconds: z.number().int().min(7).max(90).default(40),
   motionOnly: z.boolean().default(false),
   // Someone appears on camera; off = a faceless video, so the agent never
   // proposes a talking head (docs/bd/sprendimai.md).

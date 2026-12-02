@@ -238,7 +238,7 @@ vi.mock("../agent/prompts/writeCode.js", async (original) => ({
     }
     return {
       model: "fake",
-      prompt: { system: "", user: job.instruction ?? "" },
+      prompt: { step: "writeCode", system: "", user: job.instruction ?? "" },
       attempts: 1,
       ms: 1,
       usage: { inputTokens: 1, cachedInputTokens: 0, outputTokens: 1, thinkingTokens: 0 },
@@ -268,7 +268,7 @@ vi.mock("@ai-sdk/google", () => ({
 }));
 
 // No Remotion in tests: the review gets two tiny "frames" written to disk.
-vi.mock("../agent/tools/stills.js", () => ({
+vi.mock("../agent/stills.js", () => ({
   renderStills: async (_project: unknown, folder: string) => {
     fs.mkdirSync(folder, { recursive: true });
     return [0, 1].map((sceneIndex) => {
@@ -814,7 +814,7 @@ describe("agent runs", () => {
       },
     });
     const waiting = await until(id, (run) => run.status === "awaiting_answers");
-    expect(waiting.pausedFrom).toBe("writing_script");
+    expect(waiting.askedIn).toBe("writing_script");
     // the script it wrote while asking is not kept
     expect(waiting.script).toBeUndefined();
     const asked = waiting.messages!.find((m) => m.questions)!;
@@ -844,7 +844,7 @@ describe("agent runs", () => {
     });
     const waiting = await until(id, (run) => run.status === "awaiting_answers");
     // nothing is picked or written before the creator answers
-    expect(waiting.pausedFrom).toBe("picking_template");
+    expect(waiting.askedIn).toBe("picking_template");
     expect(waiting.value).toBeUndefined();
     expect(waiting.template).toBeUndefined();
     const asked = waiting.messages!.find((m) => m.questions)!;
@@ -918,7 +918,7 @@ describe("agent runs", () => {
   });
 
   it("puts a change cut off by a restart back in line, and Continue does it", async () => {
-    const { pauseInterruptedRuns } = await import("../agent/agent.js");
+    const { pauseInterruptedRuns } = await import("../agent/worker.js");
     const { getRun, saveRun } = await import("../agent/runs.js");
     const built = await builtVideo();
     // the server stopped while the agent was on an accepted proposal: the run
@@ -990,46 +990,25 @@ describe("agent runs", () => {
     );
   });
 
-  it("takes up a message sent while the agent works, once it stops", async () => {
+  it("refuses a message while the agent works – the box is locked then", async () => {
     const { id } = await api.agent.start({
       projectId: "p-busy",
       input: { idea, workspaceId: "dev", hook: "My own opening line" },
     });
-    // sent at once – the agent is still picking the template
-    await api.agent.message({ runId: id, text: "Make it shorter" });
+    // sent at once – the agent is still at work
+    await expect(
+      api.agent.message({ runId: id, text: "Make it shorter" }),
+    ).rejects.toThrow(/Not now/);
+    // once it waits, the same message is taken
+    const waiting = await until(id, (run) => run.status === "awaiting_approval");
+    await api.agent.message({ runId: waiting.id, text: "Make it shorter" });
     const run = await until(
       id,
       (run) =>
         run.status === "awaiting_approval" &&
         userMessage(run, "Make it shorter")?.status === "done",
     );
-    // the script was written, then written again with the message
-    expect(
-      run.steps.filter((step) => step.name === "writeScript").length,
-    ).toBeGreaterThanOrEqual(2);
-  });
-
-  it("queues several messages sent while the agent works, oldest first", async () => {
-    const { id } = await api.agent.start({
-      projectId: "p-queue",
-      input: { idea, workspaceId: "dev", hook: "My own opening line" },
-    });
-    // both sent at once – the second one is not refused, it waits in line
-    await api.agent.message({ runId: id, text: "Make it shorter" });
-    await api.agent.message({ runId: id, text: "Make it funnier" });
-    const run = await until(
-      id,
-      (run) =>
-        run.status === "awaiting_approval" &&
-        (run.messages ?? []).filter(
-          (message) => message.from === "user" && message.status === "done",
-        ).length === 2,
-    );
-    const asked = run.messages!.filter((message) => message.from === "user");
-    expect(asked.map((message) => message.text)).toEqual([
-      "Make it shorter",
-      "Make it funnier",
-    ]);
+    expect(run.steps.filter((step) => step.name === "writeScript").length).toBeGreaterThanOrEqual(2);
   });
 
   it("skips the web search when the video needs no outside facts", async () => {

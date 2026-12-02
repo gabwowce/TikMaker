@@ -26,14 +26,10 @@ export function isSavedOnServer(project: VideoProject): boolean {
   return saved !== undefined && sameContent(saved, project);
 }
 
-// For the dropdown: id + title, grouped by collection, then alphabetical.
+// For the dropdown: the last changed first.
 export function useProjectList() {
   const { data = [] } = useQuery(trpc.projects.list.queryOptions());
-  return [...data].sort(
-    (a, b) =>
-      (a.collection ?? "").localeCompare(b.collection ?? "") ||
-      a.title.localeCompare(b.title),
-  );
+  return [...data].sort((a, b) => (b.savedAt ?? 0) - (a.savedAt ?? 0));
 }
 
 export function useSaveProject() {

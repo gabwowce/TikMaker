@@ -1,288 +1,214 @@
-import type { ChatMessage } from "../../src/agent/run/7-chat.js";
+import type { IdeaFromUser } from "../../src/agent/run/1-idea.js";
+import type { ChatMessage, ChatTarget } from "../../src/agent/run/7-chat.js";
 import type { AgentRun } from "../../src/agent/run/run.js";
-import { RESTING_STATUSES } from "../../src/agent/run/status.js";
-import { Job, openJob } from "./job.js";
-import { isLimitError, resumeStatus } from "./limits.js";
-import { allRuns, getRun, saveRun } from "./runs.js";
-import { step2Hooks, step2Template } from "./steps/2-angle.js";
-import { step3Script } from "./steps/3-script.js";
-import { step4Voice } from "./steps/4-voice.js";
-import { step5Pictures } from "./steps/5-pictures.js";
-import { step6SelfReview } from "./steps/6-self-review.js";
+import type { RunStatus } from "../../src/agent/run/status.js";
+import { newId } from "../ids.js";
+import { saveAnswer, type UserAnswer } from "./answers.js";
+import { undoCodeScene, writeCodeScenes } from "./codeScenes.js";
+import { openJob, type Job } from "./job.js";
 import {
   agentProposes,
   agentSays,
   failWork,
   finishWork,
   nextWork,
-  step7Change,
-  step7Hooks,
-  step7Review,
-  step7Route,
-  step7ToScript,
-  TALK_STATUSES,
-} from "./steps/7-chat.js";
-import type { ReviewResult } from "./tools/review.js";
+  updateMessage,
+} from "./messages.js";
+import { getRun, saveRun } from "./runs.js";
+import * as angle from "./steps/angle.js";
+import { AskedCreator } from "./steps/ask.js";
+import * as chat from "./steps/chat.js";
+import * as review from "./steps/review.js";
+import * as script from "./steps/script.js";
+import * as voice from "./steps/voice.js";
+import { stopRun } from "./worker.js";
 
-// The whole agent on one page (screens: docs/d-planas.md). The steps, in the
-// order they run (server/agent/steps/, one file each):
-//
-//   1 Idea         the user fills the form and presses Start
-//   2 Angle        value check → template → hooks → WAIT: the user picks one
-//   3 Script       facts → script → rules check (src/agent/rules) →
-//                  WAIT: the user approves
-//   4 Voice        the voiceover (ElevenLabs), so the pictures are timed to
-//                  the real words
-//   5 Pictures     every scene's picture as code (Claude Code with the skills)
-//   6 Self-review  the agent looks at its own frames and fixes them → done
-//   7 Chat         the user writes at any time; where the agent waits it takes
-//                  the message up, changes what it is about and answers
-//                  (docs/pokalbis-planas.md, docs/pokalbis-kodas.md)
-//
-// Not steps – tools several steps use (server/agent/tools/): asking the
-// creator (ask.ts), looking at the frames (review.ts), rendering stills,
-// code versions. The model itself is reached only through server/agent/ai/.
+export type { UserAnswer };
 
-// One worker per run: a run already being worked on is not started a second
-// time (a message sent while the agent works would otherwise start another
-// worker on the same run). The worker sees `again` and looks once more when
-// it finishes – which is how a message waiting from earlier is taken up.
-const working = new Set<string>();
-const again = new Set<string>();
+// ── The user ───────────────────────────────────────────────────────────────
 
-// Called by agent.start and by every "the user answered" endpoint (a hook
-// picked, the script approved, a message, a proposal answered). Works in the
-// background; the panel keeps asking agent.get. Something fails → the run
-// stops in "error" with the reason.
-export function continueRun(run: AgentRun): void {
-  if (working.has(run.id)) {
-    again.add(run.id);
-    return;
-  }
-  working.add(run.id);
-  void work(run)
-    .catch(async (error: unknown) => {
-      const message = error instanceof Error ? error.message : String(error);
-      // The file is newer than `run` (steps logged since), so build on it.
-      const latest = (await getRun(run.id)) ?? run;
-      // The usage limit: paused, not stopped – "Continue" goes on later.
-      if (isLimitError(error))
-        await saveRun({
-          ...latest,
-          status: "paused",
-          pausedFrom: latest.status,
-          error: message,
-        });
-      else await saveRun({ ...latest, status: "error", error: message });
-    })
-    .finally(() => working.delete(run.id));
+export async function start(projectId: string, input: IdeaFromUser): Promise<AgentRun> {
+  const run: AgentRun = {
+    id: newId("run"),
+    projectId,
+    input,
+    status: "created",
+    steps: [],
+    createdAt: Date.now(),
+  };
+  await saveRun(run);
+  goOn(run.id);
+  return run;
 }
 
-// Runs the agent until it waits for the user with nothing left to take up.
-async function work(first: AgentRun): Promise<void> {
-  let run = first;
-  for (;;) {
-    again.delete(run.id);
-    await runAgent(run);
-    const latest = await getRun(run.id);
-    if (!latest) return;
-    const pending =
-      nextWork(latest) !== undefined && TALK_STATUSES.includes(latest.status);
-    if (!pending && !again.has(run.id)) return;
-    run = latest;
-  }
-}
-
-// Which step comes next depends on where the run stopped. Statuses change
-// only here; a step does its work and saves what it made.
-async function runAgent(run: AgentRun): Promise<void> {
+export async function answer(run: AgentRun, answer: UserAnswer): Promise<void> {
   const job = await openJob(run);
-  switch (run.status) {
-    case "created": // Start was pressed
-      await job.save({ status: "picking_template" });
-      await step2Template(job);
-      if (asking(job)) return;
-      await job.save({ status: "writing_hooks" });
-      await step2Hooks(job);
-      // A hook written in the form: nothing to wait for.
-      if (job.run.hook) return toScript(job);
-      await job.save({ status: "awaiting_hook" });
-      return;
+  await saveAnswer(job, answer);
+  goOn(run.id);
+}
 
-    case "awaiting_hook": // the user answered on screen 2
-      if (job.run.hook) return toScript(job);
-      if (job.run.hooksFor !== job.run.template?.videoTemplateId) {
-        // "Change": the hooks were for another template – write new ones.
-        await job.save({ status: "writing_hooks" });
-        await step2Hooks(job);
-        await job.save({ status: "awaiting_hook" });
-        return;
-      }
-      return takeUpWork(job);
+export async function undoScene(run: AgentRun, sceneIndex: number): Promise<void> {
+  if (!["done", "error", "paused"].includes(run.status))
+    throw new Error("The agent is working on the video – undo when it stops");
+  await undoCodeScene(await openJob(run), sceneIndex);
+}
 
-    case "awaiting_approval": // the user answered on screen 3
-      // "Approve": on to building the video. The voiceover first (when the
-      // form asked for it, and not again when every scene has one), so the
-      // pictures are timed to the real words; then the pictures as code.
-      if (job.run.script?.approved) {
-        const voiced =
-          (job.run.voice?.scenes.length ?? 0) >=
-          (job.run.script?.scenes.length ?? 0);
-        if (job.run.input.generateVoice && !voiced) {
-          await job.save({ status: "generating_voice" });
-          await step4Voice(job);
-        }
-        // Built already (a run continued after a pause): not built again.
-        if (!job.run.code) {
-          await job.save({ status: "laying_out" });
-          await step5Pictures(job);
-          if (asking(job)) return;
-        }
-        // The agent looks at its own frames and fixes them (FR-15, FR-16).
-        if (selfReview()) {
-          await job.save({ status: "reviewing" });
-          await step6SelfReview(job);
-        }
-        await job.save({ status: "done" });
-        return;
-      }
-      return takeUpWork(job);
+// ── The agent ──────────────────────────────────────────────────────────────
 
-    case "done": // the video is built; the user may still write
-      return takeUpWork(job);
+const working = new Set<string>();
 
-    case "awaiting_answers": // the agent asked; the questions card answers
-      return;
+function goOn(runId: string): void {
+  if (working.has(runId)) return;
+  working.add(runId);
+
+  const work = async () => {
+    const run = await getRun(runId);
+    if (run) await next(await openJob(run));
+  };
+
+  work()
+    .catch((error) => {
+      if (error instanceof AskedCreator) return; // it waits for the creator's answers
+      return stopRun(runId, error);
+    })
+    .finally(() => working.delete(runId));
+}
+
+async function next(job: Job): Promise<void> {
+  const { status, hook, hooksFor, template, script } = job.run;
+
+  // the normal way
+  if (status === "created") return ideaToHooks(job);
+  if (status === "awaiting_hook" && hook) return hookToScript(job);
+  if (status === "awaiting_hook" && hooksFor !== template?.videoTemplateId) return ideaToHooks(job);
+  if (status === "awaiting_approval" && script?.approved) return scriptToVideo(job);
+
+  // a message where the agent waits
+  if (status === "awaiting_hook") return talk(job);
+  if (status === "awaiting_approval") return talk(job);
+  if (status === "done") return talk(job);
+
+  // "Continue" after the work was cut off: the same work again
+  if (status === "picking_template") return ideaToHooks(job);
+  if (status === "writing_hooks") return ideaToHooks(job);
+  if (status === "writing_script") return hookToScript(job);
+  if (status === "generating_voice") return scriptToVideo(job);
+  if (status === "laying_out") return scriptToVideo(job);
+  if (status === "reviewing") return scriptToVideo(job);
+  if (status === "answering") {
+    await job.save({ status: job.run.code ? "done" : job.run.script ? "awaiting_approval" : "awaiting_hook" });
+    return next(job);
   }
 }
 
-// "Continue" on a paused run: back to the nearest point the agent can start
-// from, then on as usual.
-export async function resumeRun(run: AgentRun): Promise<void> {
-  if (run.status !== "paused") throw new Error("The run is not paused");
-  await saveRun({
-    ...run,
-    status: resumeStatus(run.pausedFrom),
-    pausedFrom: undefined,
-    error: undefined,
-  });
-  continueRun((await getRun(run.id)) ?? run);
+async function ideaToHooks(job: Job): Promise<void> {
+  await job.save({ status: "picking_template" });
+  if (!job.run.value) await angle.judgeValue(job);
+  if (!job.run.template) await angle.chooseTemplate(job);
+
+  await job.save({ status: "writing_hooks" });
+  await angle.offerHooks(job);
+  if (job.run.hook) return hookToScript(job);
+
+  await job.save({ status: "awaiting_hook" });
 }
 
-// At server start: a run left in a working status had its worker in the
-// server that stopped (a restart, a crash), so nobody goes on with it. It is
-// paused the same way as at the usage limit – "Continue" picks it up from
-// where it was, and what it made before is kept.
-// A message the agent was on ("working") is put back in the queue
-// ("waiting"), so Continue takes it up again – nextWork only looks at waiting
-// ones, and a message left "working" stayed "The agent is on it…" for good.
-// That counts as interrupted work even when the run's status rests (a change
-// asked for after the video was built).
-export async function pauseInterruptedRuns(): Promise<void> {
-  for (const run of await allRuns()) {
-    const messages = run.messages ?? [];
-    const cutOff = messages.some((message) => message.status === "working");
-    const working = !RESTING_STATUSES.includes(run.status);
-    if (!working && !cutOff) continue;
-    await saveRun({
-      ...run,
-      messages: messages.map((message) =>
-        message.status === "working"
-          ? { ...message, status: "waiting" }
-          : message,
-      ),
-      ...(run.status === "paused"
-        ? {}
-        : {
-            status: "paused",
-            // a message cut off on a built video: Continue goes back to done
-            // and takes it up from there (resumeStatus)
-            pausedFrom: working ? run.status : "answering",
-            error: "The server restarted while the agent was working.",
-          }),
-    });
-  }
-}
-
-// The self-review at the end of the build: on unless AGENT_SELF_REVIEW=off
-// (a quick try of the rest, with no rendering).
-const selfReview = () => process.env.AGENT_SELF_REVIEW !== "off";
-
-// 3 Script: written, checked, then the agent waits for the user's approval.
-async function toScript(job: Job): Promise<void> {
+async function hookToScript(job: Job): Promise<void> {
   await job.save({ status: "writing_script" });
-  await step3Script(job);
-  if (asking(job)) return;
+  await script.writeAndCheck(job);
+
   await job.save({ status: "awaiting_approval" });
 }
 
-// A step stopped to ask the creator (tools/ask.ts): the run waits for the
-// answers instead of going on.
-const asking = (job: Job) => job.run.status === "awaiting_answers";
-
-// 7 The conversation: the next message (routed first) or accepted proposal.
-async function takeUpWork(job: Job): Promise<void> {
-  const item = nextWork(job.run);
-  if (!item) return;
-  if (item.from === "user") {
-    const routed = await step7Route(job, item);
-    // the agent asked back, or proposed and waits for the buttons
-    if (!routed) return;
-    return doTargets(job, item, routed.targets, routed.reply);
+async function scriptToVideo(job: Job): Promise<void> {
+  if (job.run.input.generateVoice && !allScenesVoiced(job.run)) {
+    await job.save({ status: "generating_voice" });
+    await voice.voiceScenes(job);
   }
-  // an accepted proposal: its targets are known
-  const targets = item.proposal?.targets ?? [];
-  await job.save({
-    messages: (job.run.messages ?? []).map((message) =>
-      message.id === item.id ? { ...message, status: "working" } : message,
-    ),
-  });
-  return doTargets(job, item, targets, item.text);
+  if (!job.run.code) {
+    await job.save({ status: "laying_out" });
+    await writeCodeScenes(job);
+  }
+  if (selfReviewOn()) {
+    await job.save({ status: "reviewing" });
+    await review.selfReview(job);
+  }
+  await job.save({ status: "done" });
 }
 
-// The targets, one by one, with the statuses the panel follows. A hook is
-// done alone: it sends the user back to picking a hook, after which the
-// script and everything else follow from the new one.
-async function doTargets(
-  job: Job,
-  item: ChatMessage,
-  targets: ChatMessage["targets"] & {},
-  reply: string,
-): Promise<void> {
-  const from = job.run.status;
-  const notes: string[] = [];
-  let review: ReviewResult | undefined;
+// ── A message ──────────────────────────────────────────────────────────────
+
+async function talk(job: Job): Promise<void> {
+  const work = nextWork(job.run);
+  if (!work) return;
+
+  // while the agent is on the message, the panel's buttons and box are locked
+  const waitedIn = job.run.status;
+  await job.save({ status: "answering" });
   try {
-    const hook = targets.find((target) => target.kind === "hook");
-    if (hook) {
-      await job.save({ status: "writing_hooks" });
-      await step7Hooks(job, hook.instruction ?? item.text);
-      await job.save({ status: "awaiting_hook" });
+    if (work.from === "user") {
+      const routed = await chat.route(job, work, waitedIn);
+      if (routed) await makeChanges(job, work, routed.targets, routed.reply, waitedIn);
     } else {
-      if (from === "done") await job.save({ status: "answering" });
-      for (const target of targets) {
-        if (target.kind === "script") {
-          await step7ToScript(job, target.instruction ?? item.text);
-          await toScript(job);
-        } else if (target.kind === "review") {
-          review = await step7Review(job);
-        } else notes.push(...(await step7Change(job, target)));
-      }
-      if (from === "done") await job.save({ status: "done" });
-    }
-    await finishWork(job, item.id, targets, reply, notes);
-    // the review: its list, and its fixes proposed – done only on "Do it"
-    if (review) {
-      const list = { scenes: review.scenes };
-      if (review.targets.length)
-        await agentProposes(job, review.text, review.targets, {
-          review: { ...list, next: "proposed" },
-        });
-      else await agentSays(job, review.text, { review: { ...list, next: "done" } });
+      // a proposal the user accepted with "Do it"
+      await updateMessage(job, work.id, { status: "working" });
+      await makeChanges(job, work, work.proposal?.targets ?? [], work.text, waitedIn);
     }
   } catch (error) {
-    // the run goes back to where it waited; only the message failed
-    await job.save({ status: from });
-    await failWork(job, item.id, error);
+    if (error instanceof AskedCreator) {
+      // the change asked the creator (a script rewritten): the message is
+      // taken up, the run waits for the answers
+      await updateMessage(job, work.id, { status: "done" });
+      throw error;
+    }
+    await failWork(job, work.id, error, waitedIn);
   }
 }
+
+// Each change by the step that makes it. The answer goes in last, with the
+// status the agent waits in next – so a button in the answer can be pressed.
+async function makeChanges(
+  job: Job,
+  work: ChatMessage,
+  targets: ChatTarget[],
+  reply: string,
+  waitedIn: RunStatus,
+): Promise<void> {
+  const notes: string[] = [];
+  let found: review.ReviewResult | undefined;
+
+  const hook = targets.find((t) => t.kind === "hook");
+  if (hook) {
+    await job.save({ status: "writing_hooks" });
+    await chat.rewriteHooks(job, hook.instruction ?? work.text);
+    await job.save({ status: "awaiting_hook" });
+  } else {
+    for (const target of targets) {
+      if (target.kind === "script") {
+        await chat.commentScript(job, target.instruction ?? work.text);
+        await hookToScript(job);
+      } else if (target.kind === "review") {
+        found = await review.reviewOnRequest(job);
+      } else {
+        notes.push(...(await chat.change(job, target)));
+      }
+    }
+  }
+  const waitsIn = job.run.status === "answering" ? waitedIn : job.run.status;
+  await finishWork(job, work.id, targets, reply, notes, waitsIn);
+  if (found) await reportReview(job, found);
+}
+
+async function reportReview(job: Job, found: review.ReviewResult): Promise<void> {
+  const scenes = found.scenes;
+  if (found.targets.length)
+    await agentProposes(job, found.text, found.targets, { review: { scenes, next: "proposed" } });
+  else await agentSays(job, found.text, { review: { scenes, next: "done" } });
+}
+
+// ── Small checks ───────────────────────────────────────────────────────────
+
+const allScenesVoiced = (run: AgentRun) =>
+  (run.voice?.scenes.length ?? 0) >= (run.script?.scenes.length ?? 0);
+
+const selfReviewOn = () => process.env.AGENT_SELF_REVIEW !== "off";

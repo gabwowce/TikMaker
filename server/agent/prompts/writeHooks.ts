@@ -11,12 +11,11 @@ import {
   hookFromAi,
   type HookFromAi,
 } from "../../../src/agent/run/2-angle.js";
-import { blockKind } from "../../../src/video/stage/blocks.js";
 import {
   generatedLogos,
   generatedProps,
 } from "../../../src/registries/assets.generated.js";
-import { callStructured, type StructuredResult } from "../ai/llm.js";
+import { callStructured, type StructuredResult } from "../llm.js";
 
 // Step 2b: three opening lines for the idea (FR-06). The model sees only the
 // formulas whose type the template allows, with one example each — enough to
@@ -112,18 +111,15 @@ ${list}`;
 }
 
 // What a first frame can be made of in this video: the creator's own screen
-// recordings (unless "motion graphics only"), the motion blocks the editor
-// draws, and the library's logos and objects – by name, so the model does not
+// recordings (unless "motion graphics only"), motion graphics drawn as code,
+// and the library's logos and objects – by name, so the model does not
 // promise a picture nobody can make.
 function canShow(input: IdeaFromUser): string {
-  const kinds = blockKind.options.filter(
-    (kind) => !(input.motionOnly && kind === "screen"),
-  );
   return [
     input.motionOnly
       ? "- no screen recordings (motion graphics only)"
       : "- the creator's own screen recordings (the product, an app, a website in use)",
-    `- motion blocks: ${kinds.join(", ")}`,
+    "- motion graphics drawn as code (shapes, icons, diagrams, numbers, words)",
     `- logos: ${generatedLogos.map((asset) => asset.id).join(", ")}`,
     `- objects: ${generatedProps.map((asset) => asset.id).join(", ")}`,
   ].join("\n");
@@ -169,6 +165,7 @@ export async function writeHooks(
   const result = await callStructured(
     schema,
     {
+      step: "writeHooks",
       system: SYSTEM,
       user:
         userPrompt(input, workspace, template, usable) +

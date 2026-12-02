@@ -10,7 +10,7 @@ import {
   productScreens,
   whenToAsk,
 } from "./productScreens.js";
-import { callStructured, type StructuredResult } from "../ai/llm.js";
+import { callStructured, type StructuredResult } from "../llm.js";
 
 // Step 3: the script — the video as scenes, in words (FR-08). The model gets
 // the template's scenes in order and fills them in for the idea, with what
@@ -223,6 +223,7 @@ export async function writeScript(
   const result = await callStructured(
     schema,
     {
+      step: "writeScript",
       system: SYSTEM,
       user: userPrompt(
         input,

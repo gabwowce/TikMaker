@@ -4,17 +4,15 @@ import type { AgentRun } from "../../src/agent/run/run.js";
 import type { Workspace } from "../../src/agent/knowledge.js";
 import { KNOWLEDGE_DIR } from "../config.js";
 import { loadKnowledge, type Knowledge } from "./knowledge.js";
-import { inStep } from "./ai/models.js";
 import {
   StructuredCallError,
   type CallLog,
   type StructuredResult,
-} from "./ai/llm.js";
-import { updateRun } from "./runs.js";
+} from "./llm.js";
+import { saveRun } from "./runs.js";
 
-// What every step (steps/*.ts) works with: the run, the knowledge base and the
-// user's channel, plus two helpers that keep the run's file up to date, so the
-// panel (asking agent.get) sees each change as it happens.
+// What every step works with: the run, the knowledge base, the channel, and
+// two helpers – save (into the run's file) and ai (a model call, logged).
 export type Job = {
   run: AgentRun;
   knowledge: Knowledge;
@@ -25,9 +23,10 @@ export type Job = {
   input: IdeaFromUser;
   // Writes these fields into the run's file straight away.
   save(changes: Partial<AgentRun>): Promise<void>;
-  // One question to the model, logged in steps[] with its time and tokens
-  // (FR-21), a failed one too. Returns the answer.
-  ai<T>(name: string, call: () => Promise<StructuredResult<T>>): Promise<T>;
+  // Waits for an AI call, writes it into steps[] (a failed one too) and
+  // returns just the answer: job.ai(checkValue(...)). The entry is named
+  // by the prompt's step.
+  ai<T>(asking: Promise<StructuredResult<T>>): Promise<T>;
 };
 
 export async function openJob(run: AgentRun): Promise<Job> {
@@ -52,68 +51,48 @@ export async function openJob(run: AgentRun): Promise<Job> {
     },
 
     async save(changes) {
-      // The conversation is written from two places: the agent working here,
-      // and the endpoints taking the user's message or answer while it works
-      // (agent.message, agent.decide). Writing only the copy held here would
-      // drop what they added meanwhile, so the messages on disk are merged
-      // in first.
-      job.run = await updateRun(job.run.id, (onDisk) => {
-        const messages = mergeMessages(
-          changes.messages ?? job.run.messages,
-          onDisk?.messages,
-        );
-        // A new status starts its clock (the panel shows how long it takes).
-        const moved =
-          changes.status !== undefined &&
-          changes.status !== (onDisk?.status ?? job.run.status);
-        return {
-          ...job.run,
-          ...changes,
-          ...(messages ? { messages } : {}),
-          ...(moved ? { statusAt: Date.now() } : {}),
-        };
-      });
+      const moved = changes.status !== undefined && changes.status !== job.run.status;
+      job.run = { ...job.run, ...changes, ...(moved ? { statusAt: Date.now() } : {}) };
+      await saveRun(job.run);
     },
 
-    async ai(name, call) {
-      const startedAt = Date.now();
+    async ai(asking) {
       try {
-        const result = await inStep(name, call);
-        const step = {
-          ...logged(name, startedAt, result),
-          output: result.data,
-        };
-        await job.save({ steps: [...job.run.steps, step] });
-        return result.data;
+        const answer = await asking;
+        const name = answer.prompt.step ?? "ai";
+        await job.save({ steps: [...job.run.steps, logEntry(name, answer, { output: answer.data })] });
+        return answer.data;
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);
-        // A call that gave up still says what it sent and what it cost.
-        const step =
-          error instanceof StructuredCallError
-            ? { ...logged(name, startedAt, error.log), error: message }
-            : { name, startedAt, ms: Date.now() - startedAt, error: message };
-        await job.save({ steps: [...job.run.steps, step] });
+        const log = error instanceof StructuredCallError ? error.log : undefined;
+        const name = log?.prompt.step ?? "ai";
+        await job.save({ steps: [...job.run.steps, logEntry(name, log, { error: message })] });
         throw error;
       }
     },
   };
   return job;
 }
-// One call as the run's log keeps it: the same fields whether it answered or
-// gave up (FR-21).
-function logged(name: string, startedAt: number, log: CallLog) {
+// One AI call as steps[] keeps it: what was sent, which model, how many
+// tries, how long, what it cost – and the answer or the error.
+function logEntry(name: string, log: CallLog | undefined, result: { output?: unknown; error?: string }) {
   return {
     name,
-    startedAt,
-    ms: log.ms,
-    model: log.model,
-    attempts: log.attempts,
-    prompt: log.prompt,
-    inputTokens: log.usage.inputTokens,
-    cachedInputTokens: log.usage.cachedInputTokens,
-    outputTokens: log.usage.outputTokens,
-    thinkingTokens: log.usage.thinkingTokens,
-    ...(log.usage.turns ? { turns: log.usage.turns } : {}),
+    startedAt: Date.now() - (log?.ms ?? 0),
+    ...(log
+      ? {
+          ms: log.ms,
+          model: log.model,
+          attempts: log.attempts,
+          prompt: log.prompt,
+          inputTokens: log.usage.inputTokens,
+          cachedInputTokens: log.usage.cachedInputTokens,
+          outputTokens: log.usage.outputTokens,
+          thinkingTokens: log.usage.thinkingTokens,
+          ...(log.usage.turns ? { turns: log.usage.turns } : {}),
+        }
+      : {}),
+    ...result,
   };
 }
 
@@ -124,26 +103,4 @@ export function answeredFacts(run: AgentRun): string[] {
       q.answer ? [`${q.question} – ${q.answer}`] : [],
     ),
   );
-}
-
-// The messages this job holds, with what was written to disk meanwhile: a
-// message only on disk (the user's, sent while the agent worked) is kept, in
-// time order; for a message in both, this job's copy wins – except a
-// proposal answered on disk (the buttons) that this copy has not seen yet.
-export function mergeMessages(
-  mine: AgentRun["messages"],
-  disk: AgentRun["messages"],
-): AgentRun["messages"] {
-  if (!disk?.length) return mine;
-  if (!mine?.length) return disk;
-  const byId = new Map(disk.map((message) => [message.id, message]));
-  const merged = mine.map((message) => {
-    const there = byId.get(message.id);
-    if (there?.proposal?.decision && !message.proposal?.decision)
-      return { ...message, proposal: there.proposal, status: there.status };
-    return message;
-  });
-  const known = new Set(mine.map((message) => message.id));
-  const added = disk.filter((message) => !known.has(message.id));
-  return [...merged, ...added].sort((a, b) => a.at - b.at);
 }

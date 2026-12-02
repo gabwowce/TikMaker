@@ -1,5 +1,6 @@
 import { ActionIcon, Button, Menu, NativeSelect, Tabs } from "@mantine/core";
 import { useState } from "react";
+import { useAgentProjectIds } from "../api/agent";
 import {
   cachedProjects,
   useDeleteProject,
@@ -22,9 +23,17 @@ type EditorToolbarProps = {
   onModeChange: (mode: "scenes" | "storyboard") => void;
 };
 
+const option = (entry: { id: string; title: string }) => ({
+  value: entry.id,
+  label: entry.title,
+});
+
 export function EditorToolbar({ mode, onModeChange }: EditorToolbarProps) {
   const project = useProjectStore((state) => state.project);
   const library = useProjectList();
+  const agentProjectIds = useAgentProjectIds();
+  const withAgent = library.filter((p) => agentProjectIds.includes(p.id));
+  const withoutAgent = library.filter((p) => !agentProjectIds.includes(p.id));
   const { save } = useSaveProject();
   const remove = useDeleteProject();
   const canUndo = useCanUndo();
@@ -107,10 +116,10 @@ export function EditorToolbar({ mode, onModeChange }: EditorToolbarProps) {
           aria-label="Current project"
           className="w-40 xl:w-64"
           value={project.id}
-          data={library.map((entry) => ({
-            value: entry.id,
-            label: entry.title,
-          }))}
+          data={[
+            { group: "Made with the agent", items: withAgent.map(option) },
+            { group: "Made without the agent", items: withoutAgent.map(option) },
+          ]}
           onChange={(event) => {
             const next = library.find((p) => p.id === event.currentTarget.value);
             if (next) actions.openProject(next);
