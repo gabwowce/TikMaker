@@ -19,7 +19,7 @@ import { resolveTextZone, textZoneJustify } from "./layout/layoutPresets";
 import {
   exitTransitionStyle,
   isOverlappingTransition,
-  PUSH_FRAMES,
+  overlapFrames,
   transitionStyle,
 } from "./motion/transitions";
 import { sceneStartDelay, staggerDelay } from "./scenes/EnterOnCue";
@@ -54,11 +54,14 @@ function TransitionedScene({
     fps,
   });
   const Component = getSceneDefinition(scene.type).component;
+  // A blend fades the whole scene in, its background too: the last scene
+  // stays under it, so nothing opaque may cover it before the fade.
+  const blend = scene.motion?.transition === "blend";
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={blend ? style : undefined}>
       <Background id={scene.background} />
 
-      <AbsoluteFill style={style}>
+      <AbsoluteFill style={blend ? undefined : style}>
         {code ? (
           <CodeScene
             scene={scene}
@@ -305,7 +308,7 @@ export function SceneRenderer({ project }: SceneRendererProps) {
             {next && isOverlappingTransition(leaving) ? (
               <Sequence
                 from={next.from}
-                durationInFrames={PUSH_FRAMES}
+                durationInFrames={overlapFrames(leaving)}
                 name={`${scene.id}:leaving`}
               >
                 <Leaving preset={leaving}>

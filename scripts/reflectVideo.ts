@@ -1,12 +1,14 @@
 // Builds a Reflect video project from its script
-// (knowledge/workspaces/reflect/videos/<name>.json): voices every scene with
-// ElevenLabs (the Reflect voice – one calm voice for the channel), times each
-// scene by its voice, lays the soft sounds on the words they belong to and
-// the ambient bed under it all, and writes db/projects/<id>.json – the code
-// scenes in src/generated/<folder>/scene-N.tsx draw the pictures.
+// (knowledge/workspaces/reflect/videos/<name>.json): voices the WHOLE script
+// in one ElevenLabs take (one breath, one intonation), cuts it into the
+// scenes in the pauses between the lines, so each scene plays its part of
+// the same file and the voice runs on without a seam; joins the scenes with
+// "blend" (the next fills in over the last), lays the soft sounds on their
+// words and the ambient bed under it all, and writes db/projects/<id>.json –
+// the code scenes in src/generated/<folder>/scene-N.tsx draw the pictures.
 //
-// The voice is kept in the script file (voice: { text, sfxId, words }), so
-// running it again only voices the lines that changed.
+// The take is kept in the script file (take: { text, sfxId, … }); it is made
+// again only when a line, the voice or its speed changes.
 //
 //   npx tsx scripts/reflectVideo.ts knowledge/workspaces/reflect/videos/a-breakup.json
 import fs from "node:fs";
@@ -17,7 +19,7 @@ loadEnv({ path: path.resolve(".env.local") });
 // The key may come from the network proxy instead of .env.local.
 process.env.ELEVENLABS_API_KEY ||= "proxy-injected";
 
-const { generateVoice } = await import("../server/voice.js");
+const { generateVoiceTake } = await import("../server/voice.js");
 
 const FPS = 30;
 // The Reflect voice: soft, warm, unhurried (ElevenLabs "Sarah").
@@ -32,16 +34,17 @@ const VOICE = {
 };
 
 type Word = { text: string; start: number; end: number };
+type Part = { start: number; end: number; words: Word[] };
 type SpecScene = {
   role: string;
   vo: string;
   brief: string;
   tone?: "night" | "cream";
-  // sounds on spoken words: [word, sfx id] (the first time the word is said)
+  // sounds on spoken words: [word, sfx id] ("^" = the scene's first frame)
   sfx?: [string, string][];
-  // seconds of quiet after the last word (default 0.4)
+  // seconds of extra quiet after this line (it falls in the pause, so the
+  // voice is not cut – the pause is only longer)
   hold?: number;
-  voice?: { text: string; sfxId: string; words: Word[]; voiceId?: string; speed?: number };
 };
 type Spec = {
   id: string;
@@ -50,6 +53,7 @@ type Spec = {
   premise: string;
   voiceId?: string;
   scenes: SpecScene[];
+  take?: { text: string; voiceId: string; speed: number; sfxId: string; parts: Part[] };
 };
 
 const specPath = process.argv[2];
@@ -59,29 +63,32 @@ if (!specPath) {
 }
 const spec = JSON.parse(fs.readFileSync(specPath, "utf-8")) as Spec;
 const voice = { ...VOICE, ...(spec.voiceId ? { voiceId: spec.voiceId } : {}) };
+const lines = spec.scenes.map((s) => s.vo);
+const text = lines.join("\n\n");
 
-const clean = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, "");
-
-for (const [i, scene] of spec.scenes.entries()) {
-  if (scene.voice?.text === scene.vo && scene.voice.voiceId === voice.voiceId && scene.voice.speed === voice.speed) continue;
-  process.stdout.write(`voicing ${i + 1}/${spec.scenes.length}: ${scene.vo}\n`);
-  const clip = await generateVoice(scene.vo, `${spec.id} scene ${i + 1}`, voice, {
-    previous: spec.scenes[i - 1]?.vo,
-    next: spec.scenes[i + 1]?.vo,
-  });
-  scene.voice = { text: scene.vo, sfxId: clip.id, words: clip.words, voiceId: voice.voiceId, speed: voice.speed };
+if (!spec.take || spec.take.text !== text || spec.take.voiceId !== voice.voiceId || spec.take.speed !== voice.speed) {
+  console.log(`voicing ${lines.length} lines in one take…`);
+  const { clip, parts } = await generateVoiceTake(lines, `${spec.id} take`, voice);
+  spec.take = { text, voiceId: voice.voiceId, speed: voice.speed, sfxId: clip.id, parts };
+  for (const scene of spec.scenes) delete (scene as { voice?: unknown }).voice;
   fs.writeFileSync(specPath, JSON.stringify(spec, null, 2) + "\n");
 }
+const take = spec.take;
+
+const clean = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, "");
+const LEAD = 0.2; // a breath before the first word of the video
 
 let frame = 0;
 const scenes = [];
 const audioClips = [];
 for (const [i, scene] of spec.scenes.entries()) {
-  const words = scene.voice!.words;
-  const spoken = words.length ? words[words.length - 1].end : 1.5;
-  const lead = 0.15; // a breath before the line
-  const seconds = Math.max(2.2, lead + spoken + (scene.hold ?? 0.4));
-  const n = Math.round(seconds * FPS);
+  const part = take.parts[i];
+  // the part of the take this scene plays; the first starts a breath early
+  const playFrom = Math.round(part.start * FPS);
+  const playTo = Math.round(part.end * FPS);
+  const lead = i === 0 ? Math.round(LEAD * FPS) : 0;
+  const hold = Math.round((scene.hold ?? 0) * FPS);
+  const n = lead + (playTo - playFrom) + hold;
   scenes.push({
     id: `${spec.id}-${i + 1}`,
     type: "code",
@@ -91,26 +98,26 @@ for (const [i, scene] of spec.scenes.entries()) {
     content: {},
     stage: "full",
     durationSeconds: n / FPS,
-    motion: { transition: "cut", entrance: "none" },
+    motion: { transition: i === 0 ? "cut" : "blend", entrance: "none" },
     code: { file: `${spec.folder}/scene-${i + 1}.tsx` },
   });
-  const voiceFrom = frame + Math.round(lead * FPS);
   audioClips.push({
     id: `vo-${spec.id}-${i + 1}`,
-    sfxId: scene.voice!.sfxId,
-    from: voiceFrom,
-    durationInFrames: Math.ceil((spoken + 0.3) * FPS),
+    sfxId: take.sfxId,
+    from: frame + lead,
+    startFrom: playFrom,
+    durationInFrames: playTo - playFrom,
     volume: 1,
     voiceText: scene.vo,
-    words,
+    words: part.words,
   });
   for (const [j, [word, sfxId]] of (scene.sfx ?? []).entries()) {
-    const at = word === "^" ? -lead : words.find((w) => clean(w.text) === clean(word))?.start;
+    const at = word === "^" ? part.start : part.words.find((w) => clean(w.text) === clean(word))?.start;
     if (at === undefined) throw new Error(`Scene ${i + 1}: "${word}" is not in its line`);
     audioClips.push({
       id: `sfx-${spec.id}-${i + 1}-${j}`,
       sfxId,
-      from: Math.max(0, voiceFrom + Math.round(at * FPS) - 2),
+      from: Math.max(0, frame + lead + Math.round(at * FPS) - playFrom - 2),
       volume: 0.5,
       lane: 1,
     });

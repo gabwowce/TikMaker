@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { interpolate } from "remotion";
+import { Easing, interpolate } from "remotion";
 import type { TransitionPreset } from "../../schema/scene";
 import { standardEasing } from "./easing";
 type TransitionArgs = {
@@ -8,6 +8,12 @@ type TransitionArgs = {
   fps: number;
 };
 export const PUSH_FRAMES = 12;
+// "blend" is slower: a fill-in over 0.6 s reads as one shot, not a change.
+export const BLEND_FRAMES = 18;
+// How long the two scenes overlap for this kind of change.
+export function overlapFrames(preset: TransitionPreset | undefined): number {
+  return preset === "blend" ? BLEND_FRAMES : PUSH_FRAMES;
+}
 type Axis = "x" | "y";
 type Direction = {
   axis: Axis;
@@ -45,6 +51,14 @@ export function transitionStyle(
 ): CSSProperties {
   if (!preset || preset === "cut") return {};
   const { frameInScene } = args;
+  if (preset === "blend")
+    return {
+      opacity: interpolate(frameInScene, [0, BLEND_FRAMES], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: Easing.inOut(Easing.sin),
+      }),
+    };
   // 1 at the cut, 0 once the scene has arrived
   const inProgress = interpolate(frameInScene, [0, PUSH_FRAMES], [1, 0], {
     extrapolateLeft: "clamp",
@@ -102,7 +116,8 @@ export function exitTransitionStyle(
   preset: TransitionPreset | undefined,
   frameInTransition: number,
 ): CSSProperties {
-  if (!preset || preset === "cut") return {};
+  // blend: the old scene stays as it is under the new one filling in
+  if (!preset || preset === "cut" || preset === "blend") return {};
   const out = interpolate(frameInTransition, [0, PUSH_FRAMES], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",

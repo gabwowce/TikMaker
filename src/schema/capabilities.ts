@@ -99,6 +99,9 @@ export const transitionPresetSchema = z.enum([
   // soft: the scenes dissolve through a blur; a burst of light between them
   "dissolve",
   "flash",
+  // seamless: the new scene slowly fills in over the old one, which stays as
+  // it is – no blur, no move; for scenes on one shared background
+  "blend",
 ]);
 export const richTextSizeSchema = z.enum([
   "hero",

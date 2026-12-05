@@ -7,6 +7,11 @@ import { captionWordSchema } from "../../schema/project";
 export const sceneVoice = z.object({
   sfxId: z.string(), // the clip in the sound manifest (group "voice")
   words: z.array(captionWordSchema),
+  // When the scene is a part of one take for the whole video (the usual
+  // case): the part of the file it plays, in seconds. Unset – the clip is the
+  // scene's own, played from its start.
+  start: z.number().min(0).optional(),
+  end: z.number().min(0).optional(),
 });
 
 export type SceneVoice = z.infer<typeof sceneVoice>;

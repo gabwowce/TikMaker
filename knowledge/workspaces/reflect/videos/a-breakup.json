@@ -13,75 +13,7 @@
           "^",
           "reflect-bowl"
         ]
-      ],
-      "voice": {
-        "text": "If you can't stop thinking about him, ask yourself these three questions.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-1-mxa3b9o9",
-        "words": [
-          {
-            "text": "If",
-            "start": 0,
-            "end": 0.116
-          },
-          {
-            "text": "you",
-            "start": 0.174,
-            "end": 0.255
-          },
-          {
-            "text": "can't",
-            "start": 0.313,
-            "end": 0.522
-          },
-          {
-            "text": "stop",
-            "start": 0.557,
-            "end": 0.778
-          },
-          {
-            "text": "thinking",
-            "start": 0.836,
-            "end": 1.138
-          },
-          {
-            "text": "about",
-            "start": 1.184,
-            "end": 1.405
-          },
-          {
-            "text": "him,",
-            "start": 1.451,
-            "end": 1.683
-          },
-          {
-            "text": "ask",
-            "start": 1.73,
-            "end": 2.032
-          },
-          {
-            "text": "yourself",
-            "start": 2.09,
-            "end": 2.485
-          },
-          {
-            "text": "these",
-            "start": 2.554,
-            "end": 2.833
-          },
-          {
-            "text": "three",
-            "start": 2.879,
-            "end": 3.123
-          },
-          {
-            "text": "questions.",
-            "start": 3.17,
-            "end": 4.226
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      ]
     },
     {
       "role": "item",
@@ -92,163 +24,12 @@
           "one",
           "reflect-bell"
         ]
-      ],
-      "voice": {
-        "text": "One. Do you miss him, or who you were when you were with him?",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-2-mxa3ba2z",
-        "words": [
-          {
-            "text": "One.",
-            "start": 0,
-            "end": 0.476
-          },
-          {
-            "text": "Do",
-            "start": 0.743,
-            "end": 0.871
-          },
-          {
-            "text": "you",
-            "start": 0.94,
-            "end": 1.033
-          },
-          {
-            "text": "miss",
-            "start": 1.115,
-            "end": 1.312
-          },
-          {
-            "text": "him,",
-            "start": 1.37,
-            "end": 1.602
-          },
-          {
-            "text": "or",
-            "start": 1.672,
-            "end": 1.811
-          },
-          {
-            "text": "who",
-            "start": 1.869,
-            "end": 1.997
-          },
-          {
-            "text": "you",
-            "start": 2.067,
-            "end": 2.136
-          },
-          {
-            "text": "were",
-            "start": 2.194,
-            "end": 2.357
-          },
-          {
-            "text": "when",
-            "start": 2.392,
-            "end": 2.519
-          },
-          {
-            "text": "you",
-            "start": 2.554,
-            "end": 2.624
-          },
-          {
-            "text": "were",
-            "start": 2.659,
-            "end": 2.786
-          },
-          {
-            "text": "with",
-            "start": 2.821,
-            "end": 2.972
-          },
-          {
-            "text": "him?",
-            "start": 3.019,
-            "end": 3.669
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      ]
     },
     {
       "role": "mechanism",
       "vo": "Sometimes we don't grieve the person. We grieve who we were around them.",
-      "brief": "A card turns: The Star – 'the version of you'",
-      "voice": {
-        "text": "Sometimes we don't grieve the person. We grieve who we were around them.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-3-mxa3bajs",
-        "words": [
-          {
-            "text": "Sometimes",
-            "start": 0,
-            "end": 0.476
-          },
-          {
-            "text": "we",
-            "start": 0.522,
-            "end": 0.604
-          },
-          {
-            "text": "don't",
-            "start": 0.65,
-            "end": 0.836
-          },
-          {
-            "text": "grieve",
-            "start": 0.894,
-            "end": 1.231
-          },
-          {
-            "text": "the",
-            "start": 1.265,
-            "end": 1.335
-          },
-          {
-            "text": "person.",
-            "start": 1.382,
-            "end": 1.892
-          },
-          {
-            "text": "We",
-            "start": 2.032,
-            "end": 2.171
-          },
-          {
-            "text": "grieve",
-            "start": 2.229,
-            "end": 2.508
-          },
-          {
-            "text": "who",
-            "start": 2.531,
-            "end": 2.635
-          },
-          {
-            "text": "we",
-            "start": 2.694,
-            "end": 2.775
-          },
-          {
-            "text": "were",
-            "start": 2.833,
-            "end": 3.03
-          },
-          {
-            "text": "around",
-            "start": 3.065,
-            "end": 3.344
-          },
-          {
-            "text": "them.",
-            "start": 3.402,
-            "end": 4.087
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      "brief": "A card turns: The Star – 'the version of you'"
     },
     {
       "role": "item",
@@ -259,158 +40,12 @@
           "two",
           "reflect-bell"
         ]
-      ],
-      "voice": {
-        "text": "Two. Do you miss him, or the future you had already planned?",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-4-mxa3bazy",
-        "words": [
-          {
-            "text": "Two.",
-            "start": 0,
-            "end": 0.546
-          },
-          {
-            "text": "Do",
-            "start": 0.964,
-            "end": 1.08
-          },
-          {
-            "text": "you",
-            "start": 1.149,
-            "end": 1.231
-          },
-          {
-            "text": "miss",
-            "start": 1.289,
-            "end": 1.486
-          },
-          {
-            "text": "him,",
-            "start": 1.533,
-            "end": 1.811
-          },
-          {
-            "text": "or",
-            "start": 2.078,
-            "end": 2.206
-          },
-          {
-            "text": "the",
-            "start": 2.252,
-            "end": 2.322
-          },
-          {
-            "text": "future",
-            "start": 2.368,
-            "end": 2.728
-          },
-          {
-            "text": "you",
-            "start": 2.786,
-            "end": 2.879
-          },
-          {
-            "text": "had",
-            "start": 2.937,
-            "end": 3.03
-          },
-          {
-            "text": "already",
-            "start": 3.065,
-            "end": 3.355
-          },
-          {
-            "text": "planned?",
-            "start": 3.402,
-            "end": 4.365
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      ]
     },
     {
       "role": "mechanism",
       "vo": "Your mind replays what feels unfinished. That's not always love. It's an open loop.",
-      "brief": "A gold circle that never closes – 'an open loop'",
-      "voice": {
-        "text": "Your mind replays what feels unfinished. That's not always love. It's an open loop.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-5-mxa3bbi2",
-        "words": [
-          {
-            "text": "Your",
-            "start": 0,
-            "end": 0.232
-          },
-          {
-            "text": "mind",
-            "start": 0.29,
-            "end": 0.557
-          },
-          {
-            "text": "replays",
-            "start": 0.65,
-            "end": 1.184
-          },
-          {
-            "text": "what",
-            "start": 1.231,
-            "end": 1.382
-          },
-          {
-            "text": "feels",
-            "start": 1.428,
-            "end": 1.695
-          },
-          {
-            "text": "unfinished.",
-            "start": 1.765,
-            "end": 2.566
-          },
-          {
-            "text": "That's",
-            "start": 2.868,
-            "end": 3.111
-          },
-          {
-            "text": "not",
-            "start": 3.158,
-            "end": 3.309
-          },
-          {
-            "text": "always",
-            "start": 3.367,
-            "end": 3.773
-          },
-          {
-            "text": "love.",
-            "start": 3.843,
-            "end": 4.296
-          },
-          {
-            "text": "It's",
-            "start": 4.598,
-            "end": 4.853
-          },
-          {
-            "text": "an",
-            "start": 4.888,
-            "end": 4.946
-          },
-          {
-            "text": "open",
-            "start": 5.004,
-            "end": 5.259
-          },
-          {
-            "text": "loop.",
-            "start": 5.329,
-            "end": 6.084
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      "brief": "A gold circle that never closes – 'an open loop'"
     },
     {
       "role": "item",
@@ -421,80 +56,7 @@
           "three",
           "reflect-bell"
         ]
-      ],
-      "voice": {
-        "text": "Three. If he came back exactly as he was, would you say yes?",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-6-mxa3bc0i",
-        "words": [
-          {
-            "text": "Three.",
-            "start": 0,
-            "end": 0.615
-          },
-          {
-            "text": "If",
-            "start": 0.975,
-            "end": 1.115
-          },
-          {
-            "text": "he",
-            "start": 1.173,
-            "end": 1.242
-          },
-          {
-            "text": "came",
-            "start": 1.312,
-            "end": 1.509
-          },
-          {
-            "text": "back",
-            "start": 1.544,
-            "end": 1.741
-          },
-          {
-            "text": "exactly",
-            "start": 1.823,
-            "end": 2.345
-          },
-          {
-            "text": "as",
-            "start": 2.415,
-            "end": 2.496
-          },
-          {
-            "text": "he",
-            "start": 2.554,
-            "end": 2.624
-          },
-          {
-            "text": "was,",
-            "start": 2.705,
-            "end": 3.158
-          },
-          {
-            "text": "would",
-            "start": 3.32,
-            "end": 3.518
-          },
-          {
-            "text": "you",
-            "start": 3.553,
-            "end": 3.622
-          },
-          {
-            "text": "say",
-            "start": 3.669,
-            "end": 3.843
-          },
-          {
-            "text": "yes?",
-            "start": 3.889,
-            "end": 4.644
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      ]
     },
     {
       "role": "payoff",
@@ -507,216 +69,17 @@
           "reflect-shimmer"
         ]
       ],
-      "hold": 0.6,
-      "voice": {
-        "text": "If the honest answer is no, you don't miss him. You miss who you hoped he'd become.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-7-mxa3bcjs",
-        "words": [
-          {
-            "text": "If",
-            "start": 0,
-            "end": 0.186
-          },
-          {
-            "text": "the",
-            "start": 0.221,
-            "end": 0.302
-          },
-          {
-            "text": "honest",
-            "start": 0.36,
-            "end": 0.662
-          },
-          {
-            "text": "answer",
-            "start": 0.708,
-            "end": 0.964
-          },
-          {
-            "text": "is",
-            "start": 1.022,
-            "end": 1.103
-          },
-          {
-            "text": "no,",
-            "start": 1.173,
-            "end": 1.533
-          },
-          {
-            "text": "you",
-            "start": 1.73,
-            "end": 1.834
-          },
-          {
-            "text": "don't",
-            "start": 1.881,
-            "end": 2.078
-          },
-          {
-            "text": "miss",
-            "start": 2.125,
-            "end": 2.322
-          },
-          {
-            "text": "him.",
-            "start": 2.368,
-            "end": 2.635
-          },
-          {
-            "text": "You",
-            "start": 2.868,
-            "end": 3.03
-          },
-          {
-            "text": "miss",
-            "start": 3.135,
-            "end": 3.402
-          },
-          {
-            "text": "who",
-            "start": 3.448,
-            "end": 3.599
-          },
-          {
-            "text": "you",
-            "start": 3.669,
-            "end": 3.762
-          },
-          {
-            "text": "hoped",
-            "start": 3.855,
-            "end": 4.098
-          },
-          {
-            "text": "he'd",
-            "start": 4.145,
-            "end": 4.319
-          },
-          {
-            "text": "become.",
-            "start": 4.354,
-            "end": 5.248
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      "hold": 0.3
     },
     {
       "role": "example",
       "vo": "Try this tonight. Write down what you're still waiting for him to say.",
-      "brief": "A journal page writes 'I'm still waiting for him to say…'",
-      "voice": {
-        "text": "Try this tonight. Write down what you're still waiting for him to say.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-8-mxa3bcyp",
-        "words": [
-          {
-            "text": "Try",
-            "start": 0,
-            "end": 0.221
-          },
-          {
-            "text": "this",
-            "start": 0.279,
-            "end": 0.418
-          },
-          {
-            "text": "tonight.",
-            "start": 0.464,
-            "end": 0.882
-          },
-          {
-            "text": "Write",
-            "start": 1.045,
-            "end": 1.3
-          },
-          {
-            "text": "down",
-            "start": 1.335,
-            "end": 1.509
-          },
-          {
-            "text": "what",
-            "start": 1.556,
-            "end": 1.66
-          },
-          {
-            "text": "you're",
-            "start": 1.695,
-            "end": 1.869
-          },
-          {
-            "text": "still",
-            "start": 1.892,
-            "end": 2.101
-          },
-          {
-            "text": "waiting",
-            "start": 2.159,
-            "end": 2.438
-          },
-          {
-            "text": "for",
-            "start": 2.496,
-            "end": 2.601
-          },
-          {
-            "text": "him",
-            "start": 2.647,
-            "end": 2.752
-          },
-          {
-            "text": "to",
-            "start": 2.798,
-            "end": 2.844
-          },
-          {
-            "text": "say.",
-            "start": 2.914,
-            "end": 3.576
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      "brief": "A journal page writes 'I'm still waiting for him to say…'"
     },
     {
       "role": "example",
       "vo": "Then say it to yourself.",
-      "brief": "The page: 'Can I say it to myself?'",
-      "voice": {
-        "text": "Then say it to yourself.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-9-mxa3bdah",
-        "words": [
-          {
-            "text": "Then",
-            "start": 0,
-            "end": 0.29
-          },
-          {
-            "text": "say",
-            "start": 0.383,
-            "end": 0.557
-          },
-          {
-            "text": "it",
-            "start": 0.604,
-            "end": 0.673
-          },
-          {
-            "text": "to",
-            "start": 0.708,
-            "end": 0.755
-          },
-          {
-            "text": "yourself.",
-            "start": 0.813,
-            "end": 1.672
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      "brief": "The page: 'Can I say it to myself?'"
     },
     {
       "role": "reveal",
@@ -727,116 +90,7 @@
           "eight",
           "reflect-card"
         ]
-      ],
-      "hold": 0.7,
-      "voice": {
-        "text": "In Reflect, this is the Eight of Cups. It asks: what am I staying in that no longer serves me?",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-10-mxa3bdr8",
-        "words": [
-          {
-            "text": "In",
-            "start": 0,
-            "end": 0.209
-          },
-          {
-            "text": "Reflect,",
-            "start": 0.29,
-            "end": 0.859
-          },
-          {
-            "text": "this",
-            "start": 0.929,
-            "end": 1.126
-          },
-          {
-            "text": "is",
-            "start": 1.196,
-            "end": 1.3
-          },
-          {
-            "text": "the",
-            "start": 1.358,
-            "end": 1.44
-          },
-          {
-            "text": "Eight",
-            "start": 1.509,
-            "end": 1.683
-          },
-          {
-            "text": "of",
-            "start": 1.707,
-            "end": 1.753
-          },
-          {
-            "text": "Cups.",
-            "start": 1.811,
-            "end": 2.241
-          },
-          {
-            "text": "It",
-            "start": 2.473,
-            "end": 2.624
-          },
-          {
-            "text": "asks:",
-            "start": 2.67,
-            "end": 3.077
-          },
-          {
-            "text": "what",
-            "start": 3.135,
-            "end": 3.32
-          },
-          {
-            "text": "am",
-            "start": 3.344,
-            "end": 3.413
-          },
-          {
-            "text": "I",
-            "start": 3.483,
-            "end": 3.506
-          },
-          {
-            "text": "staying",
-            "start": 3.587,
-            "end": 3.936
-          },
-          {
-            "text": "in",
-            "start": 4.017,
-            "end": 4.145
-          },
-          {
-            "text": "that",
-            "start": 4.214,
-            "end": 4.365
-          },
-          {
-            "text": "no",
-            "start": 4.435,
-            "end": 4.54
-          },
-          {
-            "text": "longer",
-            "start": 4.609,
-            "end": 4.865
-          },
-          {
-            "text": "serves",
-            "start": 4.923,
-            "end": 5.213
-          },
-          {
-            "text": "me?",
-            "start": 5.271,
-            "end": 5.944
-          }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
-      }
+      ]
     },
     {
       "role": "cta",
@@ -848,45 +102,776 @@
           "reflect-bowl"
         ]
       ],
-      "hold": 2.6,
-      "voice": {
-        "text": "Pull your own card on Reflect.",
-        "sfxId": "vo-reflect-a-breakup-v2-scene-11-mxa3be25",
+      "hold": 2.2
+    }
+  ],
+  "take": {
+    "text": "If you can't stop thinking about him, ask yourself these three questions.\n\nOne. Do you miss him, or who you were when you were with him?\n\nSometimes we don't grieve the person. We grieve who we were around them.\n\nTwo. Do you miss him, or the future you had already planned?\n\nYour mind replays what feels unfinished. That's not always love. It's an open loop.\n\nThree. If he came back exactly as he was, would you say yes?\n\nIf the honest answer is no, you don't miss him. You miss who you hoped he'd become.\n\nTry this tonight. Write down what you're still waiting for him to say.\n\nThen say it to yourself.\n\nIn Reflect, this is the Eight of Cups. It asks: what am I staying in that no longer serves me?\n\nPull your own card on Reflect.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1.06,
+    "sfxId": "vo-reflect-a-breakup-v2-take-mxa59277",
+    "parts": [
+      {
+        "start": 0,
+        "end": 4.307,
+        "words": [
+          {
+            "text": "If",
+            "start": 0,
+            "end": 0.267
+          },
+          {
+            "text": "you",
+            "start": 0.313,
+            "end": 0.383
+          },
+          {
+            "text": "can't",
+            "start": 0.43,
+            "end": 0.662
+          },
+          {
+            "text": "stop",
+            "start": 0.697,
+            "end": 0.929
+          },
+          {
+            "text": "thinking",
+            "start": 0.987,
+            "end": 1.265
+          },
+          {
+            "text": "about",
+            "start": 1.312,
+            "end": 1.521
+          },
+          {
+            "text": "him,",
+            "start": 1.567,
+            "end": 1.8
+          },
+          {
+            "text": "ask",
+            "start": 1.962,
+            "end": 2.252
+          },
+          {
+            "text": "yourself",
+            "start": 2.31,
+            "end": 2.67
+          },
+          {
+            "text": "these",
+            "start": 2.728,
+            "end": 2.949
+          },
+          {
+            "text": "three",
+            "start": 2.995,
+            "end": 3.251
+          },
+          {
+            "text": "questions.",
+            "start": 3.297,
+            "end": 4.063
+          }
+        ]
+      },
+      {
+        "start": 4.307,
+        "end": 8.2315,
+        "words": [
+          {
+            "text": "One.",
+            "start": 4.551,
+            "end": 5.039
+          },
+          {
+            "text": "Do",
+            "start": 5.201,
+            "end": 5.317
+          },
+          {
+            "text": "you",
+            "start": 5.399,
+            "end": 5.48
+          },
+          {
+            "text": "miss",
+            "start": 5.538,
+            "end": 5.747
+          },
+          {
+            "text": "him,",
+            "start": 5.805,
+            "end": 6.072
+          },
+          {
+            "text": "or",
+            "start": 6.211,
+            "end": 6.397
+          },
+          {
+            "text": "who",
+            "start": 6.467,
+            "end": 6.594
+          },
+          {
+            "text": "you",
+            "start": 6.676,
+            "end": 6.757
+          },
+          {
+            "text": "were",
+            "start": 6.815,
+            "end": 7.012
+          },
+          {
+            "text": "when",
+            "start": 7.047,
+            "end": 7.175
+          },
+          {
+            "text": "you",
+            "start": 7.21,
+            "end": 7.279
+          },
+          {
+            "text": "were",
+            "start": 7.314,
+            "end": 7.442
+          },
+          {
+            "text": "with",
+            "start": 7.477,
+            "end": 7.639
+          },
+          {
+            "text": "him?",
+            "start": 7.697,
+            "end": 8.081
+          }
+        ]
+      },
+      {
+        "start": 8.2315,
+        "end": 12.214,
+        "words": [
+          {
+            "text": "Sometimes",
+            "start": 8.382,
+            "end": 8.858
+          },
+          {
+            "text": "we",
+            "start": 8.905,
+            "end": 8.986
+          },
+          {
+            "text": "don't",
+            "start": 9.033,
+            "end": 9.207
+          },
+          {
+            "text": "grieve",
+            "start": 9.253,
+            "end": 9.578
+          },
+          {
+            "text": "the",
+            "start": 9.613,
+            "end": 9.683
+          },
+          {
+            "text": "person.",
+            "start": 9.729,
+            "end": 10.263
+          },
+          {
+            "text": "We",
+            "start": 10.344,
+            "end": 10.507
+          },
+          {
+            "text": "grieve",
+            "start": 10.565,
+            "end": 10.832
+          },
+          {
+            "text": "who",
+            "start": 10.855,
+            "end": 10.971
+          },
+          {
+            "text": "we",
+            "start": 11.029,
+            "end": 11.111
+          },
+          {
+            "text": "were",
+            "start": 11.157,
+            "end": 11.331
+          },
+          {
+            "text": "around",
+            "start": 11.366,
+            "end": 11.645
+          },
+          {
+            "text": "them.",
+            "start": 11.691,
+            "end": 12.063
+          }
+        ]
+      },
+      {
+        "start": 12.214,
+        "end": 16.278,
+        "words": [
+          {
+            "text": "Two.",
+            "start": 12.365,
+            "end": 12.957
+          },
+          {
+            "text": "Do",
+            "start": 13.189,
+            "end": 13.305
+          },
+          {
+            "text": "you",
+            "start": 13.375,
+            "end": 13.456
+          },
+          {
+            "text": "miss",
+            "start": 13.526,
+            "end": 13.735
+          },
+          {
+            "text": "him,",
+            "start": 13.781,
+            "end": 14.014
+          },
+          {
+            "text": "or",
+            "start": 14.072,
+            "end": 14.246
+          },
+          {
+            "text": "the",
+            "start": 14.327,
+            "end": 14.408
+          },
+          {
+            "text": "future",
+            "start": 14.478,
+            "end": 14.873
+          },
+          {
+            "text": "you",
+            "start": 14.919,
+            "end": 15.012
+          },
+          {
+            "text": "had",
+            "start": 15.082,
+            "end": 15.186
+          },
+          {
+            "text": "already",
+            "start": 15.244,
+            "end": 15.535
+          },
+          {
+            "text": "planned?",
+            "start": 15.581,
+            "end": 16.127
+          }
+        ]
+      },
+      {
+        "start": 16.278,
+        "end": 22.187,
+        "words": [
+          {
+            "text": "Your",
+            "start": 16.429,
+            "end": 16.603
+          },
+          {
+            "text": "mind",
+            "start": 16.661,
+            "end": 16.916
+          },
+          {
+            "text": "replays",
+            "start": 17.021,
+            "end": 17.566
+          },
+          {
+            "text": "what",
+            "start": 17.624,
+            "end": 17.787
+          },
+          {
+            "text": "feels",
+            "start": 17.845,
+            "end": 18.17
+          },
+          {
+            "text": "unfinished.",
+            "start": 18.263,
+            "end": 19.099
+          },
+          {
+            "text": "That's",
+            "start": 19.331,
+            "end": 19.575
+          },
+          {
+            "text": "not",
+            "start": 19.621,
+            "end": 19.784
+          },
+          {
+            "text": "always",
+            "start": 19.819,
+            "end": 20.19
+          },
+          {
+            "text": "love.",
+            "start": 20.271,
+            "end": 20.689
+          },
+          {
+            "text": "It's",
+            "start": 20.922,
+            "end": 21.131
+          },
+          {
+            "text": "an",
+            "start": 21.165,
+            "end": 21.235
+          },
+          {
+            "text": "open",
+            "start": 21.305,
+            "end": 21.583
+          },
+          {
+            "text": "loop.",
+            "start": 21.665,
+            "end": 22.036
+          }
+        ]
+      },
+      {
+        "start": 22.187,
+        "end": 26.506,
+        "words": [
+          {
+            "text": "Three.",
+            "start": 22.338,
+            "end": 22.907
+          },
+          {
+            "text": "If",
+            "start": 23.139,
+            "end": 23.302
+          },
+          {
+            "text": "he",
+            "start": 23.36,
+            "end": 23.418
+          },
+          {
+            "text": "came",
+            "start": 23.499,
+            "end": 23.696
+          },
+          {
+            "text": "back",
+            "start": 23.731,
+            "end": 23.929
+          },
+          {
+            "text": "exactly",
+            "start": 23.998,
+            "end": 24.439
+          },
+          {
+            "text": "as",
+            "start": 24.497,
+            "end": 24.579
+          },
+          {
+            "text": "he",
+            "start": 24.637,
+            "end": 24.695
+          },
+          {
+            "text": "was,",
+            "start": 24.765,
+            "end": 25.136
+          },
+          {
+            "text": "would",
+            "start": 25.206,
+            "end": 25.403
+          },
+          {
+            "text": "you",
+            "start": 25.438,
+            "end": 25.519
+          },
+          {
+            "text": "say",
+            "start": 25.589,
+            "end": 25.763
+          },
+          {
+            "text": "yes?",
+            "start": 25.821,
+            "end": 26.355
+          }
+        ]
+      },
+      {
+        "start": 26.506,
+        "end": 31.777,
+        "words": [
+          {
+            "text": "If",
+            "start": 26.657,
+            "end": 26.808
+          },
+          {
+            "text": "the",
+            "start": 26.854,
+            "end": 26.936
+          },
+          {
+            "text": "honest",
+            "start": 27.017,
+            "end": 27.377
+          },
+          {
+            "text": "answer",
+            "start": 27.435,
+            "end": 27.702
+          },
+          {
+            "text": "is",
+            "start": 27.76,
+            "end": 27.841
+          },
+          {
+            "text": "no,",
+            "start": 27.922,
+            "end": 28.294
+          },
+          {
+            "text": "you",
+            "start": 28.456,
+            "end": 28.573
+          },
+          {
+            "text": "don't",
+            "start": 28.631,
+            "end": 28.793
+          },
+          {
+            "text": "miss",
+            "start": 28.828,
+            "end": 29.014
+          },
+          {
+            "text": "him.",
+            "start": 29.048,
+            "end": 29.385
+          },
+          {
+            "text": "You",
+            "start": 29.548,
+            "end": 29.71
+          },
+          {
+            "text": "miss",
+            "start": 29.815,
+            "end": 30.14
+          },
+          {
+            "text": "who",
+            "start": 30.186,
+            "end": 30.349
+          },
+          {
+            "text": "you",
+            "start": 30.43,
+            "end": 30.523
+          },
+          {
+            "text": "hoped",
+            "start": 30.627,
+            "end": 30.883
+          },
+          {
+            "text": "he'd",
+            "start": 30.906,
+            "end": 31.08
+          },
+          {
+            "text": "become.",
+            "start": 31.115,
+            "end": 31.661
+          }
+        ]
+      },
+      {
+        "start": 31.777,
+        "end": 35.567499999999995,
+        "words": [
+          {
+            "text": "Try",
+            "start": 31.893,
+            "end": 32.113
+          },
+          {
+            "text": "this",
+            "start": 32.172,
+            "end": 32.311
+          },
+          {
+            "text": "tonight.",
+            "start": 32.369,
+            "end": 32.915
+          },
+          {
+            "text": "Write",
+            "start": 33.216,
+            "end": 33.483
+          },
+          {
+            "text": "down",
+            "start": 33.507,
+            "end": 33.681
+          },
+          {
+            "text": "what",
+            "start": 33.727,
+            "end": 33.855
+          },
+          {
+            "text": "you're",
+            "start": 33.89,
+            "end": 34.052
+          },
+          {
+            "text": "still",
+            "start": 34.087,
+            "end": 34.308
+          },
+          {
+            "text": "waiting",
+            "start": 34.366,
+            "end": 34.61
+          },
+          {
+            "text": "for",
+            "start": 34.656,
+            "end": 34.761
+          },
+          {
+            "text": "him",
+            "start": 34.807,
+            "end": 34.9
+          },
+          {
+            "text": "to",
+            "start": 34.946,
+            "end": 34.993
+          },
+          {
+            "text": "say.",
+            "start": 35.051,
+            "end": 35.515
+          }
+        ]
+      },
+      {
+        "start": 35.567499999999995,
+        "end": 37.221999999999994,
+        "words": [
+          {
+            "text": "Then",
+            "start": 35.62,
+            "end": 35.817
+          },
+          {
+            "text": "say",
+            "start": 35.887,
+            "end": 36.061
+          },
+          {
+            "text": "it",
+            "start": 36.096,
+            "end": 36.165
+          },
+          {
+            "text": "to",
+            "start": 36.2,
+            "end": 36.258
+          },
+          {
+            "text": "yourself.",
+            "start": 36.316,
+            "end": 37.013
+          }
+        ]
+      },
+      {
+        "start": 37.221999999999994,
+        "end": 43.549,
+        "words": [
+          {
+            "text": "In",
+            "start": 37.431,
+            "end": 37.582
+          },
+          {
+            "text": "Reflect,",
+            "start": 37.64,
+            "end": 38.255
+          },
+          {
+            "text": "this",
+            "start": 38.325,
+            "end": 38.534
+          },
+          {
+            "text": "is",
+            "start": 38.592,
+            "end": 38.685
+          },
+          {
+            "text": "the",
+            "start": 38.743,
+            "end": 38.836
+          },
+          {
+            "text": "Eight",
+            "start": 38.94,
+            "end": 39.172
+          },
+          {
+            "text": "of",
+            "start": 39.207,
+            "end": 39.277
+          },
+          {
+            "text": "Cups.",
+            "start": 39.346,
+            "end": 39.985
+          },
+          {
+            "text": "It",
+            "start": 40.124,
+            "end": 40.264
+          },
+          {
+            "text": "asks:",
+            "start": 40.322,
+            "end": 40.809
+          },
+          {
+            "text": "what",
+            "start": 40.972,
+            "end": 41.146
+          },
+          {
+            "text": "am",
+            "start": 41.169,
+            "end": 41.251
+          },
+          {
+            "text": "I",
+            "start": 41.309,
+            "end": 41.332
+          },
+          {
+            "text": "staying",
+            "start": 41.413,
+            "end": 41.761
+          },
+          {
+            "text": "in",
+            "start": 41.831,
+            "end": 41.935
+          },
+          {
+            "text": "that",
+            "start": 41.994,
+            "end": 42.144
+          },
+          {
+            "text": "no",
+            "start": 42.214,
+            "end": 42.342
+          },
+          {
+            "text": "longer",
+            "start": 42.423,
+            "end": 42.702
+          },
+          {
+            "text": "serves",
+            "start": 42.771,
+            "end": 43.062
+          },
+          {
+            "text": "me?",
+            "start": 43.12,
+            "end": 43.433
+          }
+        ]
+      },
+      {
+        "start": 43.549,
+        "end": 46.065000000000005,
         "words": [
           {
             "text": "Pull",
-            "start": 0,
-            "end": 0.221
+            "start": 43.665,
+            "end": 43.874
           },
           {
             "text": "your",
-            "start": 0.279,
-            "end": 0.395
+            "start": 43.932,
+            "end": 44.049
           },
           {
             "text": "own",
-            "start": 0.441,
-            "end": 0.557
+            "start": 44.107,
+            "end": 44.246
           },
           {
             "text": "card",
-            "start": 0.604,
-            "end": 0.871
+            "start": 44.304,
+            "end": 44.571
           },
           {
             "text": "on",
-            "start": 0.929,
-            "end": 1.01
+            "start": 44.629,
+            "end": 44.71
           },
           {
             "text": "Reflect.",
-            "start": 1.068,
-            "end": 1.765
+            "start": 44.768,
+            "end": 45.465
           }
-        ],
-        "voiceId": "EXAVITQu4vr4xnSDxMaL",
-        "speed": 1.06
+        ]
       }
-    }
-  ]
+    ]
+  }
 }

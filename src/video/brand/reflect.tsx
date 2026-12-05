@@ -623,23 +623,27 @@ export function GhostCard({
 }
 
 // The frame of every Reflect scene: the video's backdrop and dust (on the
-// video's clock), the camera's breath, and the scene's own things, which come
-// in softly and leave softly – the backdrop never changes at a cut, so the
-// cut is not seen. `tone="cream"`: the ivory light fades in over the night and
-// back out at the end. `enter`/`leave` false: the things stay as they are at
-// that side (the same card in the same place in the next scene).
+// video's clock, identical in every scene), the camera's breath, and the
+// scene's own things. Scenes are joined with the "blend" transition: the next
+// scene fills in over this one, which stays as it is – so nothing blinks out
+// and the video reads as one shot. Things come in softly (`enter`); they do
+// not fade at the end (`leave`, only for the last scene of a video if you
+// want it to end on the background). `tone="cream"`: the ivory light – the
+// blend brings it in and takes it out (`lightIn`/`lightOut` only for a cream
+// scene that starts or ends the video). `stay`: what continues in the next
+// scene in the same place (drawn at once when `keepIn`).
 export function ReflectScene({
   durationInFrames,
   startFrame = 0,
   tone = "night",
   enter = true,
-  leave = true,
-  lightIn = true,
-  lightOut = true,
+  leave = false,
+  lightIn = false,
+  lightOut = false,
   behind,
   stay,
   keepIn = false,
-  keepOut = false,
+  keepOut = true,
   children,
 }: {
   durationInFrames: number;

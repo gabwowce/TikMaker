@@ -129,7 +129,8 @@ Rules:
   one goes out the way the new one comes in – so do not fade your own scene in at its
   start, and keep its first frame already composed. Kinds: cut, push / slideLeft /
   slideRight / slideUp / slideDown (the next item of a list), zoomThrough (diving into
-  a detail), fromDepth, flip, dissolve (a soft change of mood), flash (a burst of light
+  a detail), fromDepth, flip, dissolve (a soft change of mood), blend (seamless: the new scene fills in over the
+  old one, no blur – for scenes on one shared background), flash (a burst of light
   – into a light scene, a reveal). Follow the style skill on which to use.
 - Sound: for every scene, 0–2 sound effects on its key moments (sounds: the spoken
   word the moment lands on, and the kind). Never play sound in the code – the video

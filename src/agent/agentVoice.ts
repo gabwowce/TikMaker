@@ -12,7 +12,11 @@ import type { AgentRun } from "./run/run";
 const TAIL_SECONDS = 0.35;
 
 // How long a voiced scene is: up to the end of its last word, plus the tail.
+// A part of one take plays from its `start` to its `end` (both in the pause
+// around it, so the parts touch and the voice runs on without a seam).
 export function voicedSceneSeconds(voice: SceneVoice): number {
+  if (voice.start !== undefined && voice.end !== undefined)
+    return voice.end - voice.start;
   return (voice.words[voice.words.length - 1]?.end ?? 0) + TAIL_SECONDS;
 }
 
@@ -49,6 +53,9 @@ export function withAgentVoice(
           sfxId: voice.sfxId,
           from,
           durationInFrames,
+          ...(voice.start !== undefined
+            ? { startFrom: Math.round(voice.start * project.fps) }
+            : {}),
           volume: 1,
           voiceText: scene.vo,
           words: voice.words,

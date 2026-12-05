@@ -48,20 +48,23 @@ gives the viewer something real before Reflect is named.
 - The hook is readable on **frame 0** (`at={-30}`, `enter={false}`) – it is
   the TikTok cover.
 
-## Seamless – the cuts must not be seen
+## Seamless – one shot, one voice
 
-Every scene is joined with `cut`; the kit makes the cut invisible:
+The video must feel like one continuous shot with one continuous voice:
+- **One take**: scripts/reflectVideo.ts voices the whole script in ONE
+  ElevenLabs request and cuts it in the pauses between the lines; each scene
+  plays its part of the same file, the parts touch – the voice never stops,
+  never restarts, never loses a tail. (The agent's voice step does the same.)
+- **Blend**: scenes are joined with the `blend` transition – the next scene
+  fills in over the last (18 frames, no blur), which stays as it is. Never
+  `cut`, `push`, `slide`, `dissolve` or `flash` between Reflect scenes.
 - `ReflectScene` / `Moment` draw the backdrop, the candle glow, the dust and
-  the camera's slow breath on the **video's clock** (`p.startFrame`) – they
-  are identical at both sides of a cut. Always pass `startFrame` (Moment does).
-- The scene's own things fade in over 14 frames and out over the last 12 –
-  so the cut happens on an empty, living background.
-- **What continues** (the same card, the same row of cards, the same journal
-  page) goes in `stay`, in the same place in both scenes: `keepOut` on the
-  first, `keepIn` on the second – it never blinks, only the phrase changes.
-- Two cream scenes in a row: `lightOut={false}` / `lightIn={false}`, so the
-  light does not dip to night between them.
-- Never `push`, `slide`, `dissolve` or `flash` transitions – only `cut`.
+  the camera's slow breath on the **video's clock** (`p.startFrame`) – the
+  same at both sides of a change. Always pass `startFrame` (Moment does).
+- The scene's things come in softly and do NOT fade at the end – the next
+  scene covers them. Nothing ever blinks out to an empty background.
+- What continues (the same card, row of cards, journal page) goes in `stay`
+  in the same place in both scenes, `keepIn` on the second.
 
 ## The pieces
 

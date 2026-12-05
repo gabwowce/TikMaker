@@ -109,3 +109,45 @@ export async function generateVoice(
   await writeJson(SFX_MANIFEST, [...(await readSfxManifest()), clip]);
   return { ...clip, words };
 }
+
+// One take for a whole script: every line voiced in ONE request, so the voice
+// keeps one breath, one pace and one intonation from the first line to the
+// last – voicing each scene on its own made every sentence sound like a new
+// recording and cut its tail. The take is then split into the lines' parts at
+// the middle of the pause between them: each part is [start, end) seconds of
+// the same file, and the parts touch, so laid one after another they play the
+// take without a seam. `words` – each part's words, in seconds of the file.
+export type TakePart = { start: number; end: number; words: CaptionWord[] };
+
+export async function generateVoiceTake(
+  lines: string[],
+  label: string,
+  overrides: Partial<VoiceSettings> = {},
+): Promise<{ clip: GeneratedVoice; parts: TakePart[] }> {
+  const clip = await generateVoice(lines.join("\n\n"), label, overrides);
+  // alignmentToWords splits on whitespace, so each line's words are its
+  // whitespace-separated tokens, in order.
+  const counts = lines.map((line) => line.split(/\s+/).filter(Boolean).length);
+  const total = counts.reduce((a, b) => a + b, 0);
+  if (total !== clip.words.length)
+    throw new VoiceError(
+      `The take has ${clip.words.length} words, the lines ${total}`,
+      "elevenlabs",
+    );
+  const groups: CaptionWord[][] = [];
+  let at = 0;
+  for (const n of counts) {
+    groups.push(clip.words.slice(at, at + n));
+    at += n;
+  }
+  const parts = groups.map((words, i) => {
+    const before = groups[i - 1];
+    const next = groups[i + 1];
+    const first = words[0]?.start ?? 0;
+    const last = words[words.length - 1]?.end ?? first;
+    const start = before ? (before[before.length - 1].end + first) / 2 : 0;
+    const end = next ? (last + next[0].start) / 2 : last + 0.6;
+    return { start, end, words };
+  });
+  return { clip, parts };
+}

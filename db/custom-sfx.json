@@ -1323,206 +1323,24 @@
     "group": "voice"
   },
   {
-    "id": "vo-reflect-c-mirror-v2-scene-1-mxa3b61y",
-    "label": "reflect-c-mirror-v2 scene 1",
-    "file": "vo-reflect-c-mirror-v2-scene-1-mxa3b61y.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-1-mxa3b61y.mp3",
+    "id": "vo-reflect-a-breakup-v2-take-mxa59277",
+    "label": "reflect-a-breakup-v2 take",
+    "file": "vo-reflect-a-breakup-v2-take-mxa59277.mp3",
+    "src": "/assets/voice/vo-reflect-a-breakup-v2-take-mxa59277.mp3",
     "group": "voice"
   },
   {
-    "id": "vo-reflect-c-mirror-v2-scene-2-mxa3b6gq",
-    "label": "reflect-c-mirror-v2 scene 2",
-    "file": "vo-reflect-c-mirror-v2-scene-2-mxa3b6gq.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-2-mxa3b6gq.mp3",
+    "id": "vo-reflect-b-pattern-v2-take-mxa594qw",
+    "label": "reflect-b-pattern-v2 take",
+    "file": "vo-reflect-b-pattern-v2-take-mxa594qw.mp3",
+    "src": "/assets/voice/vo-reflect-b-pattern-v2-take-mxa594qw.mp3",
     "group": "voice"
   },
   {
-    "id": "vo-reflect-c-mirror-v2-scene-3-mxa3b6tr",
-    "label": "reflect-c-mirror-v2 scene 3",
-    "file": "vo-reflect-c-mirror-v2-scene-3-mxa3b6tr.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-3-mxa3b6tr.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-c-mirror-v2-scene-4-mxa3b77g",
-    "label": "reflect-c-mirror-v2 scene 4",
-    "file": "vo-reflect-c-mirror-v2-scene-4-mxa3b77g.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-4-mxa3b77g.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-c-mirror-v2-scene-5-mxa3b7lo",
-    "label": "reflect-c-mirror-v2 scene 5",
-    "file": "vo-reflect-c-mirror-v2-scene-5-mxa3b7lo.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-5-mxa3b7lo.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-c-mirror-v2-scene-6-mxa3b7yj",
-    "label": "reflect-c-mirror-v2 scene 6",
-    "file": "vo-reflect-c-mirror-v2-scene-6-mxa3b7yj.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-6-mxa3b7yj.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-c-mirror-v2-scene-7-mxa3b8hl",
-    "label": "reflect-c-mirror-v2 scene 7",
-    "file": "vo-reflect-c-mirror-v2-scene-7-mxa3b8hl.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-7-mxa3b8hl.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-c-mirror-v2-scene-8-mxa3b8un",
-    "label": "reflect-c-mirror-v2 scene 8",
-    "file": "vo-reflect-c-mirror-v2-scene-8-mxa3b8un.mp3",
-    "src": "/assets/voice/vo-reflect-c-mirror-v2-scene-8-mxa3b8un.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-1-mxa3b9o9",
-    "label": "reflect-a-breakup-v2 scene 1",
-    "file": "vo-reflect-a-breakup-v2-scene-1-mxa3b9o9.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-1-mxa3b9o9.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-2-mxa3ba2z",
-    "label": "reflect-a-breakup-v2 scene 2",
-    "file": "vo-reflect-a-breakup-v2-scene-2-mxa3ba2z.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-2-mxa3ba2z.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-3-mxa3bajs",
-    "label": "reflect-a-breakup-v2 scene 3",
-    "file": "vo-reflect-a-breakup-v2-scene-3-mxa3bajs.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-3-mxa3bajs.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-4-mxa3bazy",
-    "label": "reflect-a-breakup-v2 scene 4",
-    "file": "vo-reflect-a-breakup-v2-scene-4-mxa3bazy.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-4-mxa3bazy.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-5-mxa3bbi2",
-    "label": "reflect-a-breakup-v2 scene 5",
-    "file": "vo-reflect-a-breakup-v2-scene-5-mxa3bbi2.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-5-mxa3bbi2.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-6-mxa3bc0i",
-    "label": "reflect-a-breakup-v2 scene 6",
-    "file": "vo-reflect-a-breakup-v2-scene-6-mxa3bc0i.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-6-mxa3bc0i.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-7-mxa3bcjs",
-    "label": "reflect-a-breakup-v2 scene 7",
-    "file": "vo-reflect-a-breakup-v2-scene-7-mxa3bcjs.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-7-mxa3bcjs.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-8-mxa3bcyp",
-    "label": "reflect-a-breakup-v2 scene 8",
-    "file": "vo-reflect-a-breakup-v2-scene-8-mxa3bcyp.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-8-mxa3bcyp.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-9-mxa3bdah",
-    "label": "reflect-a-breakup-v2 scene 9",
-    "file": "vo-reflect-a-breakup-v2-scene-9-mxa3bdah.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-9-mxa3bdah.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-10-mxa3bdr8",
-    "label": "reflect-a-breakup-v2 scene 10",
-    "file": "vo-reflect-a-breakup-v2-scene-10-mxa3bdr8.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-10-mxa3bdr8.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-a-breakup-v2-scene-11-mxa3be25",
-    "label": "reflect-a-breakup-v2 scene 11",
-    "file": "vo-reflect-a-breakup-v2-scene-11-mxa3be25.mp3",
-    "src": "/assets/voice/vo-reflect-a-breakup-v2-scene-11-mxa3be25.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-1-mxa3besh",
-    "label": "reflect-b-pattern-v2 scene 1",
-    "file": "vo-reflect-b-pattern-v2-scene-1-mxa3besh.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-1-mxa3besh.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-2-mxa3bf9o",
-    "label": "reflect-b-pattern-v2 scene 2",
-    "file": "vo-reflect-b-pattern-v2-scene-2-mxa3bf9o.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-2-mxa3bf9o.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-3-mxa3bfoe",
-    "label": "reflect-b-pattern-v2 scene 3",
-    "file": "vo-reflect-b-pattern-v2-scene-3-mxa3bfoe.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-3-mxa3bfoe.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-4-mxa3bg37",
-    "label": "reflect-b-pattern-v2 scene 4",
-    "file": "vo-reflect-b-pattern-v2-scene-4-mxa3bg37.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-4-mxa3bg37.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-5-mxa3bgie",
-    "label": "reflect-b-pattern-v2 scene 5",
-    "file": "vo-reflect-b-pattern-v2-scene-5-mxa3bgie.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-5-mxa3bgie.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-6-mxa3bh19",
-    "label": "reflect-b-pattern-v2 scene 6",
-    "file": "vo-reflect-b-pattern-v2-scene-6-mxa3bh19.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-6-mxa3bh19.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-7-mxa3bhga",
-    "label": "reflect-b-pattern-v2 scene 7",
-    "file": "vo-reflect-b-pattern-v2-scene-7-mxa3bhga.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-7-mxa3bhga.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-8-mxa3bht6",
-    "label": "reflect-b-pattern-v2 scene 8",
-    "file": "vo-reflect-b-pattern-v2-scene-8-mxa3bht6.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-8-mxa3bht6.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-9-mxa3bifa",
-    "label": "reflect-b-pattern-v2 scene 9",
-    "file": "vo-reflect-b-pattern-v2-scene-9-mxa3bifa.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-9-mxa3bifa.mp3",
-    "group": "voice"
-  },
-  {
-    "id": "vo-reflect-b-pattern-v2-scene-10-mxa3bish",
-    "label": "reflect-b-pattern-v2 scene 10",
-    "file": "vo-reflect-b-pattern-v2-scene-10-mxa3bish.mp3",
-    "src": "/assets/voice/vo-reflect-b-pattern-v2-scene-10-mxa3bish.mp3",
+    "id": "vo-reflect-c-mirror-v2-take-mxa596c1",
+    "label": "reflect-c-mirror-v2 take",
+    "file": "vo-reflect-c-mirror-v2-take-mxa596c1.mp3",
+    "src": "/assets/voice/vo-reflect-c-mirror-v2-take-mxa596c1.mp3",
     "group": "voice"
   }
 ]
