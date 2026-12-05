@@ -15,6 +15,9 @@ export type SceneWord = { text: string; frame: number; endFrame: number };
 export type CodeSceneProps<P = Record<string, unknown>> = {
   index: number; // the scene's number in the video, from 0
   durationInFrames: number;
+  // The frame of the video the scene starts on – for what runs on across
+  // scenes (a background, a glow, drifting dust), so a cut does not restart it.
+  startFrame?: number;
   voiceover: string;
   words: SceneWord[];
   // The editable fields (the module's `schema`) with the values from the

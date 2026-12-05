@@ -39,6 +39,9 @@
   "facts": [
     "Reflect uses the full 78-card Rider–Waite deck; every card has keywords, an upright and a reversed meaning and 2–3 reflection questions – the real list is knowledge/workspaces/reflect/cards.json, the real card pictures /assets/reflect/cards/<id>.jpg. Use a card's own questions, word for word or shortened, never invented ones.",
     "Reflect's line: 'The cards are mirrors, not messengers.' It is a psychological tool, not a prophecy.",
-    "Reflect videos are made without a voiceover: the text is on screen and the creator adds a trending sound in TikTok. Captions are off; the scene draws its own lines."
+    "Reflect videos are voiced (ElevenLabs 'Sarah', calm and warm, speed 1.06): the voice carries the thought, the screen shows only the key phrase of each line (≤ 5 words). Captions are off. Build them with scripts/reflectVideo.ts from knowledge/workspaces/reflect/videos/<name>.json.",
+    "Every video gives value before it mentions Reflect: an insight (why it happens), something to try (a question, a journal line, a way to look at a card) – then the card that asks the same thing, then Reflect.",
+    "Real users' words, with their consent, may close a video – only these, word for word: 'I didn't expect to feel anything. Then the third card stopped me completely.' (Marta, 28); 'It's the first tarot app that doesn't feel like it's trying to sell me something mystical.' (Laura, 31); 'I use it every Sunday morning instead of scrolling.' (Ieva, 25). Never invent a quote, a user or a result.",
+    "No face yet: every hook scene has an optional field 'face' (the creator's selfie clip saying the hook); empty, the scene draws its card picture."
   ]
 }

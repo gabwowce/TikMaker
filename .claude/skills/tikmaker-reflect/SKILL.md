@@ -1,132 +1,118 @@
 ---
 name: tikmaker-reflect
-description: TikMaker visual style "reflect" – the look of the Reflect app (tarot as a mirror): candle-lit midnight indigo or warm cream, the real Rider–Waite cards and the app's gold-lined card back, one quiet Cormorant Garamond line at a time with one italic gold phrase, slow intimate motion, text-led (no voiceover). Use with tikmaker-scene (the scene file contract) and the official Remotion skill.
+description: TikMaker visual style "reflect" – the look of the Reflect app (tarot as a mirror): candle-lit midnight indigo with one cream payoff, the real Rider–Waite cards and the app's gold-lined card back, a calm voice with only the key phrase on screen (Cormorant Garamond, one italic gold part), one continuous light so the cuts are not seen, soft synthesised sounds and an ambient bed. Use with tikmaker-scene (the scene file contract) and the official Remotion skill.
 ---
 
 # TikMaker style: reflect
 
-This skill is the LOOK of the Reflect channel (workspace `reflect`). How a
-scene file is written (zone, slots, sound, technical) is in
-`.claude/skills/tikmaker-scene/SKILL.md`; this style replaces that skill's
-brand kit with its own: **`src/video/brand/reflect.tsx`** (import from
+The look of the Reflect channel (workspace `reflect`). How a scene file is
+written (slots, technical limits) is in `.claude/skills/tikmaker-scene/SKILL.md`;
+this style has its own kit, **`src/video/brand/reflect.tsx`** (import from
 `../../video/brand/reflect`). Read it – every piece below is in it.
 
-**Look at the example frames first** – they ARE the style:
-`.claude/skills/tikmaker-reflect/references/*.jpg` (frames of the three test
-videos, A breakup, B pattern, C card as a mirror) and their code in
-`src/generated/reflect-a-breakup/`, `reflect-b-pattern/`, `reflect-c-mirror/`.
-Your frames are judged against them.
+**Look at the example frames first** – `references/*.jpg` – and the code of
+the three videos in `src/generated/reflect-a-breakup-v2/`,
+`reflect-b-pattern-v2/`, `reflect-c-mirror-v2/` (their scripts:
+`knowledge/workspaces/reflect/videos/*.json`).
 
 ## What it is
 
-The videos lead to Reflect, a tarot app that does not predict anything: you
-draw a card and it asks you something about yourself. So the video feels
-like the app – a quiet room at night, a candle, one card, one honest
-question. Calm is the hook: it stands out in a loud feed.
+The videos lead to Reflect, a tarot app that predicts nothing: you draw a
+card and it asks you something about yourself. The video feels like the app –
+a quiet room at night, one candle, one card, one honest question – and it
+gives the viewer something real before Reflect is named.
 
-## Text-led, no voiceover
+## Script: value first
 
-Reflect videos have **no voiceover and no captions** (the creator adds a
-trending sound in TikTok). The scene draws its own words – this is the one
-style where you do: the on-screen line IS the content.
-- One beat per scene: an optional eyebrow or numeral, then 1–3 short lines.
-  ≤ 12 words on screen per scene; split a longer thought into two scenes
-  (`…or who *you* were when he was around?` continues `Do you miss *him…*`).
-- **The hook is readable on frame 0** (start its `Line` at a negative `at`,
-  gap 2) – TikTok shows the first frame as the cover and people decide in
-  half a second.
-- Scene length = reading time: ~2 words per second + 1 s to sit with it
-  (2.2–5 s). Set `durationSeconds`; `words` is empty – time by frames from
-  `durationInFrames`.
-- Sentence case, never all caps. Second person ("you"), plain words, no
-  mystic promises, no predictions.
-- Mark the ONE key phrase of a line with `*asterisks*`: it is set in italic
-  gold. One per line, at most two per scene.
+1. **Hook** (≤ 14 words, said and shown at once): the viewer's own situation.
+2. **Insight**: why it happens, in plain words (an open loop, a learned
+   pattern, where your attention is) – no diagnoses, no therapy-speak.
+3. **Something to try**: questions (I, II, III), a journal line, a way of
+   looking at a card. The viewer can do it tonight.
+4. **Payoff** on cream – the one line she will remember.
+5. **The card**: "In Reflect, this is the …" – a real card turns over, its
+   own question from `cards.json` (word for word or shortened).
+6. **Proof + CTA**: a real user's words (`QuoteCard`, only the quotes in the
+   workspace facts) and the `Wordmark`; the voice says "Pull your card on
+   Reflect." Never prices, never "download now".
 
-## The pieces (all in `reflect.tsx`)
+35–55 s, 8–11 scenes, one sentence or two short ones per scene.
 
-- `ReflectScene` – the frame of every scene: `Backdrop` (night or cream,
-  one breathing candle glow, grain, vignette), `Dust` (motes of light),
-  a slow push-in. Every scene starts with it (it also waits for the serif).
-- `Beat` – a text scene in one line of code: `eyebrow` / `numeral`, `lines`
-  (`{ text, size, rule }`), `ghost` (a card as the faint motif behind),
-  `tone`. Most body scenes are a `Beat`.
-- `Line` – one serif line rising word by word out of a blur. Sizes: hook
-  104–116, body 88–104, a single word or the payoff 120–150, a lead-in
-  line 80–92.
-- `TarotCard id width flip reversed glow` – **the real Rider–Waite scan**
-  (78 ids in `knowledge/workspaces/reflect/cards.json`: `getCard(id)` gives
-  its name, keywords and its own reflection `questions`). `flip` 0→1 turns
-  it over in 3D from the app's card back.
-- `CardBack` – the app's back: midnight, three gold frames, a crescent moon
-  and a pulsing star. Face-down cards, fans, a deck.
-- `GhostCard` – the motif: a giant blurred card at ~5 % behind the text.
-- `Eyebrow` (letter-spaced gold caps between ✧), `Numeral` (I, II, III in
-  gold serif between rules), `Rule` (a thin gold line), `Wordmark`
-  ("Reflect" + "Reflect. Ask. Listen.").
-- Colours `R` (night, midnight, plum, lavender, gold, cream, ink, …), fonts
-  `SERIF` (Cormorant Garamond – everything you read) and `SANS` (only the
-  small letter-spaced labels). No other colours, no other fonts. Gold is
-  the only accent.
+## Voice, and only the key phrase on screen
+
+- The voice carries the thought (scripts/reflectVideo.ts voices every scene,
+  times it by its voice and lays the sounds on words). Captions are OFF.
+- The screen shows **only the key phrase** of the line, ≤ 5 words, appearing
+  on the word it belongs to: `Moment` with `phrase` + `on="word"`, or
+  `onWord(p, "word")` for your own timing. One *italic gold* part per phrase.
+- The hook is readable on **frame 0** (`at={-30}`, `enter={false}`) – it is
+  the TikTok cover.
+
+## Seamless – the cuts must not be seen
+
+Every scene is joined with `cut`; the kit makes the cut invisible:
+- `ReflectScene` / `Moment` draw the backdrop, the candle glow, the dust and
+  the camera's slow breath on the **video's clock** (`p.startFrame`) – they
+  are identical at both sides of a cut. Always pass `startFrame` (Moment does).
+- The scene's own things fade in over 14 frames and out over the last 12 –
+  so the cut happens on an empty, living background.
+- **What continues** (the same card, the same row of cards, the same journal
+  page) goes in `stay`, in the same place in both scenes: `keepOut` on the
+  first, `keepIn` on the second – it never blinks, only the phrase changes.
+- Two cream scenes in a row: `lightOut={false}` / `lightIn={false}`, so the
+  light does not dip to night between them.
+- Never `push`, `slide`, `dissolve` or `flash` transitions – only `cut`.
+
+## The pieces
+
+- `Moment` – a voiced scene: `phrase`, `on`, `numeral` / `eyebrow`, `ghost`
+  (a faint card behind), `tone`, `stay`, children for the picture.
+- `TarotCard id width flip glow` – **the real Rider–Waite scan**; `flip` 0→1
+  turns it over from the app's back. `getCard(id)` → name, keywords,
+  `questions`. Avoid cards with nudes as the big focal card (The Star, The
+  Sun, The Lovers) – TikTok may restrict them; fine small or as a ghost.
+- `CardBack`, fans and rows of backs (see the videos' `shared.tsx`).
+- `Spot card x y` – candlelight on one detail of a card, the rest dimmed
+  (fractions of the card) – "look here", synced to the word.
+- `Journal text from at prompt` – a cream page that writes itself; `from`
+  continues the same page in the next scene.
+- `QuoteCard quote name` – a real user's words. `Wordmark`.
+- Drawn symbols where a thought has no card: a gold loop that never closes, a
+  pulse line wild → calm, a spark, a road of card backs fading – thin gold
+  lines with a soft glow, nothing else.
+- `FaceSlot` – the hook's optional `face` field (the creator's selfie clip);
+  empty, the scene draws its card picture. Every hook scene has it.
+- Colours `R`, fonts `SERIF` (all reading) and `SANS` (small labels only).
+  Gold is the only accent.
 
 ## Composition
 
-- One focal thing per scene: a line, or a card, or a card and its line.
-  Everything centred on x = 515 inside x 130–900 (TikTok's buttons cover
-  the right side). Lines 770 px wide.
-- Text block centred around y 650–760; a card above its line (card top
-  ≥ 260, the line under it, nothing below y 1340 – TikTok's description
-  covers the bottom).
-- A card on its own: 440–520 px wide; a card with its question: 260–300 px
-  wide on top; three in a row: 220–250 px.
-- Lots of empty dark space. Never fill the frame.
+One focal thing per scene, centred on x = 515 inside x 130–900. Phrase lines
+770 px wide; a card above its phrase (card top ≥ 260, nothing below y 1340).
+A card alone 420–520 px wide; with its question 260–300 px on top.
+Lots of empty dark space.
 
-## Light and colour
+## Motion – slow, never jumpy
 
-- Most scenes are **night**: midnight indigo with one warm candle glow
-  behind the focal thing (`glowY` = its y).
-- **One cream scene per video** – the payoff (the line she will remember),
-  in ink with the key phrase in deep gold. Come in with `flash`.
-- The real card scan is the only saturated colour. Do not tint it.
+Words rise out of a blur 3 frames apart; a card turns in ~24 frames, then
+floats; light glides; glow breathes; dust drifts. No springs with overshoot,
+no shakes, no fast zooms.
 
-## Motion (30 fps) – slow, never jumpy
+## Sound (sfx/reflect-*.wav, made by scripts/reflectSounds.py)
 
-- Words rise out of a blur (`Line`), 4 frames apart; lines follow each
-  other when the one before has landed (`Beat` does it).
-- A card turns over in ~26 frames (`ease`), then floats (`sin(frame/14)*6`).
-- Glow breathes, dust drifts, the scene pushes in 1.00 → 1.04: nothing is
-  ever frozen, nothing ever pops or bounces. No springs with overshoot, no
-  shakes, no fast zooms – except one slow push into a detail of a card (the
-  two standing cups of the Five of Cups) when the line is about it.
-- Transitions: `dissolve` between beats, `flash` into the cream scene,
-  `zoomThrough` into a card detail; never `push`/`slide`/`cut`.
-
-## The shape of a video (25–32 s, 7–8 scenes)
-
-1. Hook on frame 0 (+ a card back or a fan of backs, so the card is there
-   from the start).
-2. 3–5 beats, one thought each (questions numbered I, II, III; or a
-   pattern named in short steps).
-3. The payoff on cream.
-4. The card: "the card for this" – a real card turns over, its name.
-5. Its question (from `cards.json`, the card's own words) + the
-   `Wordmark`. Never prices or "download".
-
-The three directions: **A** breakup – questions for the night you want to
-text him (cards: Eight of Cups, Three of Swords, The Moon, Five of Cups);
-**B** understanding yourself – one pattern, plainly (The Devil, Two of
-Swords, The Lovers, The Hermit); **C** the card as a mirror – pull, turn,
-it asks you (any card; `CARD` in the video's `shared.tsx` makes a series).
-
-## Sound
-
-Few and soft: `paper-slide` on a card turning, `bloom` on the payoff or the
-card's reveal, `soft-whoosh` on a card lifting. 0–1 per scene, most scenes
-none – the trending sound carries the video.
+- `reflect-bowl` – a soft singing bowl: the hook's first frame (`"^"`), the CTA.
+- `reflect-bell` – a soft bell: a numeral (one, two, three), a key word.
+- `reflect-card` – a card turning over.
+- `reflect-air` – a breath of air: a card lifting.
+- `reflect-shimmer` – the payoff's key word, a reveal.
+- `reflect-ambient` – the bed under the whole video (the script sets it; it
+  ducks under the voice).
+0–1 per scene; most scenes none.
 
 ## Do not
 
 - No predictions, no "he will…", no zodiac, no "the universe".
+- No invented quotes, users or results; no AI person "recommending" Reflect.
 - No drawn tarot cards – only the real scans and the app's back.
-- No neon, no bright colours, no glass cards, no logos, no dock, no emoji.
-- No all caps lines, no Tanker or Clash, no more than ~12 words a scene.
+- No neon, no glass cards, no logos, no emoji, no all caps lines.
+- No full sentences on screen – the voice says them.

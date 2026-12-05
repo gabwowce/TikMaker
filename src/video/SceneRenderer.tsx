@@ -36,7 +36,7 @@ type TransitionedSceneProps = {
   hoistedLayerIds?: Set<string>;
   contentOverride?: Scene["content"];
   // A code scene's own picture, drawn under its ordinary layers.
-  code?: { index: number; words: SceneWord[] };
+  code?: { index: number; words: SceneWord[]; startFrame: number };
 };
 function TransitionedScene({
   scene,
@@ -65,6 +65,7 @@ function TransitionedScene({
             index={code.index}
             durationInFrames={durationInFrames}
             words={code.words}
+            startFrame={code.startFrame}
           />
         ) : null}
         <Component
@@ -276,6 +277,7 @@ export function SceneRenderer({ project }: SceneRendererProps) {
               scene.type === "code"
                 ? {
                     index,
+                    startFrame: from,
                     words: sceneWords(
                       project,
                       { from, durationInFrames, vo: scene.vo },

@@ -10,13 +10,14 @@ type Props = {
   index: number;
   durationInFrames: number;
   words: SceneWord[];
+  startFrame?: number;
 };
 
 // A code scene in the video: loads the scene's file, then draws its component
 // with the scene's words and fields. The render waits for the file
 // (delayRender); a file that does not load or a component that throws shows
 // what went wrong in the scene's place instead of breaking the whole video.
-export function CodeScene({ scene, index, durationInFrames, words }: Props) {
+export function CodeScene({ scene, index, durationInFrames, words, startFrame = 0 }: Props) {
   const file = scene.code?.file;
   const module = useCodeSceneModule(file);
   if (!file) return <CodeSceneError message="This code scene has no file" />;
@@ -34,6 +35,7 @@ export function CodeScene({ scene, index, durationInFrames, words }: Props) {
         <Picture
           index={index}
           durationInFrames={durationInFrames}
+          startFrame={startFrame}
           voiceover={scene.vo ?? ""}
           words={words}
           params={sceneParams(module, scene.code?.params)}

@@ -1,0 +1,802 @@
+{
+  "id": "reflect-c-mirror-v2",
+  "title": "C · How to use a tarot card as a mirror",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "workspaceId": "reflect",
+  "storyPlan": {
+    "premise": "Direction C – the card as a mirror. A method the viewer can use: pull one card, don't look up its meaning, notice what you see first – that is where your attention is. Five of Cups: the spilled cups or the two still standing. The card's own questions. A real user's words, Reflect."
+  },
+  "scenes": [
+    {
+      "id": "reflect-c-mirror-v2-1",
+      "type": "code",
+      "plan": {
+        "role": "hook",
+        "visualBrief": "Hook phrase over a fan of card backs"
+      },
+      "vo": "Tarot isn't for predicting your future. Here's how to use it as a mirror.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.5,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-1.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-2",
+      "type": "code",
+      "plan": {
+        "role": "setup",
+        "visualBrief": "The middle card lifts out of the fan"
+      },
+      "vo": "Pull one card. Don't look up what it means yet.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.3666666666666667,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-2.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-3",
+      "type": "code",
+      "plan": {
+        "role": "demo",
+        "visualBrief": "The card turns: Five of Cups"
+      },
+      "vo": "Just look at it. What do you notice first?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-3.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-4",
+      "type": "code",
+      "plan": {
+        "role": "demo",
+        "visualBrief": "Light on the three spilled cups"
+      },
+      "vo": "Most people see the three spilled cups. Someone grieving what's gone.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 5.133333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-4.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-5",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "visualBrief": "Light moves to the two standing cups"
+      },
+      "vo": "Very few notice the two cups still standing behind them.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.333333333333333,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-5.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-6",
+      "type": "code",
+      "plan": {
+        "role": "payoff",
+        "visualBrief": "Cream: 'what you see first is where you are'"
+      },
+      "vo": "What you see first is usually where your attention is in your life right now.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.7,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-6.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-7",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "visualBrief": "The card small, its two questions"
+      },
+      "vo": "So the card asks: what loss am I still mourning? And what am I not turning around to see?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 6.933333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-7.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-v2-8",
+      "type": "code",
+      "plan": {
+        "role": "cta",
+        "visualBrief": "A real user's quote (Marta, 28) and the Reflect wordmark"
+      },
+      "vo": "Pull your card on Reflect. No predictions. Just a better question.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 6.666666666666667,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror-v2/scene-8.tsx"
+      }
+    }
+  ],
+  "audioClips": [
+    {
+      "id": "vo-reflect-c-mirror-v2-1",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-1-mxa3b61y",
+      "from": 5,
+      "durationInFrames": 128,
+      "volume": 1,
+      "voiceText": "Tarot isn't for predicting your future. Here's how to use it as a mirror.",
+      "words": [
+        {
+          "text": "Tarot",
+          "start": 0,
+          "end": 0.441
+        },
+        {
+          "text": "isn't",
+          "start": 0.488,
+          "end": 0.72
+        },
+        {
+          "text": "for",
+          "start": 0.778,
+          "end": 0.894
+        },
+        {
+          "text": "predicting",
+          "start": 0.952,
+          "end": 1.347
+        },
+        {
+          "text": "your",
+          "start": 1.393,
+          "end": 1.498
+        },
+        {
+          "text": "future.",
+          "start": 1.544,
+          "end": 2.067
+        },
+        {
+          "text": "Here's",
+          "start": 2.264,
+          "end": 2.519
+        },
+        {
+          "text": "how",
+          "start": 2.554,
+          "end": 2.635
+        },
+        {
+          "text": "to",
+          "start": 2.682,
+          "end": 2.728
+        },
+        {
+          "text": "use",
+          "start": 2.786,
+          "end": 2.961
+        },
+        {
+          "text": "it",
+          "start": 2.984,
+          "end": 3.042
+        },
+        {
+          "text": "as",
+          "start": 3.077,
+          "end": 3.158
+        },
+        {
+          "text": "a",
+          "start": 3.204,
+          "end": 3.228
+        },
+        {
+          "text": "mirror.",
+          "start": 3.274,
+          "end": 3.947
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-1-0",
+      "sfxId": "reflect-bowl",
+      "from": 0,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-2",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-2-mxa3b6gq",
+      "from": 140,
+      "durationInFrames": 94,
+      "volume": 1,
+      "voiceText": "Pull one card. Don't look up what it means yet.",
+      "words": [
+        {
+          "text": "Pull",
+          "start": 0,
+          "end": 0.255
+        },
+        {
+          "text": "one",
+          "start": 0.325,
+          "end": 0.488
+        },
+        {
+          "text": "card.",
+          "start": 0.534,
+          "end": 0.906
+        },
+        {
+          "text": "Don't",
+          "start": 1.01,
+          "end": 1.265
+        },
+        {
+          "text": "look",
+          "start": 1.312,
+          "end": 1.474
+        },
+        {
+          "text": "up",
+          "start": 1.521,
+          "end": 1.602
+        },
+        {
+          "text": "what",
+          "start": 1.649,
+          "end": 1.765
+        },
+        {
+          "text": "it",
+          "start": 1.811,
+          "end": 1.869
+        },
+        {
+          "text": "means",
+          "start": 1.916,
+          "end": 2.148
+        },
+        {
+          "text": "yet.",
+          "start": 2.206,
+          "end": 2.833
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-2-0",
+      "sfxId": "reflect-air",
+      "from": 138,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-3",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-3-mxa3b6tr",
+      "from": 241,
+      "durationInFrames": 86,
+      "volume": 1,
+      "voiceText": "Just look at it. What do you notice first?",
+      "words": [
+        {
+          "text": "Just",
+          "start": 0,
+          "end": 0.244
+        },
+        {
+          "text": "look",
+          "start": 0.279,
+          "end": 0.418
+        },
+        {
+          "text": "at",
+          "start": 0.464,
+          "end": 0.546
+        },
+        {
+          "text": "it.",
+          "start": 0.604,
+          "end": 0.824
+        },
+        {
+          "text": "What",
+          "start": 1.091,
+          "end": 1.254
+        },
+        {
+          "text": "do",
+          "start": 1.277,
+          "end": 1.324
+        },
+        {
+          "text": "you",
+          "start": 1.347,
+          "end": 1.416
+        },
+        {
+          "text": "notice",
+          "start": 1.463,
+          "end": 1.73
+        },
+        {
+          "text": "first?",
+          "start": 1.765,
+          "end": 2.554
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-3-0",
+      "sfxId": "reflect-card",
+      "from": 247,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-4",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-4-mxa3b77g",
+      "from": 343,
+      "durationInFrames": 147,
+      "volume": 1,
+      "voiceText": "Most people see the three spilled cups. Someone grieving what's gone.",
+      "words": [
+        {
+          "text": "Most",
+          "start": 0,
+          "end": 0.302
+        },
+        {
+          "text": "people",
+          "start": 0.36,
+          "end": 0.65
+        },
+        {
+          "text": "see",
+          "start": 0.697,
+          "end": 0.859
+        },
+        {
+          "text": "the",
+          "start": 0.906,
+          "end": 0.975
+        },
+        {
+          "text": "three",
+          "start": 1.022,
+          "end": 1.265
+        },
+        {
+          "text": "spilled",
+          "start": 1.324,
+          "end": 1.683
+        },
+        {
+          "text": "cups.",
+          "start": 1.741,
+          "end": 2.345
+        },
+        {
+          "text": "Someone",
+          "start": 2.647,
+          "end": 3.042
+        },
+        {
+          "text": "grieving",
+          "start": 3.088,
+          "end": 3.495
+        },
+        {
+          "text": "what's",
+          "start": 3.541,
+          "end": 3.762
+        },
+        {
+          "text": "gone.",
+          "start": 3.796,
+          "end": 4.598
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-5",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-5-mxa3b7lo",
+      "from": 497,
+      "durationInFrames": 117,
+      "volume": 1,
+      "voiceText": "Very few notice the two cups still standing behind them.",
+      "words": [
+        {
+          "text": "Very",
+          "start": 0,
+          "end": 0.337
+        },
+        {
+          "text": "few",
+          "start": 0.418,
+          "end": 0.639
+        },
+        {
+          "text": "notice",
+          "start": 0.731,
+          "end": 1.068
+        },
+        {
+          "text": "the",
+          "start": 1.103,
+          "end": 1.173
+        },
+        {
+          "text": "two",
+          "start": 1.207,
+          "end": 1.347
+        },
+        {
+          "text": "cups",
+          "start": 1.416,
+          "end": 1.672
+        },
+        {
+          "text": "still",
+          "start": 1.776,
+          "end": 2.055
+        },
+        {
+          "text": "standing",
+          "start": 2.113,
+          "end": 2.45
+        },
+        {
+          "text": "behind",
+          "start": 2.508,
+          "end": 2.821
+        },
+        {
+          "text": "them.",
+          "start": 2.879,
+          "end": 3.576
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-5-0",
+      "sfxId": "reflect-shimmer",
+      "from": 558,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-6",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-6-mxa3b7yj",
+      "from": 627,
+      "durationInFrames": 128,
+      "volume": 1,
+      "voiceText": "What you see first is usually where your attention is in your life right now.",
+      "words": [
+        {
+          "text": "What",
+          "start": 0,
+          "end": 0.232
+        },
+        {
+          "text": "you",
+          "start": 0.279,
+          "end": 0.36
+        },
+        {
+          "text": "see",
+          "start": 0.418,
+          "end": 0.557
+        },
+        {
+          "text": "first",
+          "start": 0.604,
+          "end": 0.906
+        },
+        {
+          "text": "is",
+          "start": 0.964,
+          "end": 1.057
+        },
+        {
+          "text": "usually",
+          "start": 1.138,
+          "end": 1.556
+        },
+        {
+          "text": "where",
+          "start": 1.602,
+          "end": 1.788
+        },
+        {
+          "text": "your",
+          "start": 1.823,
+          "end": 1.939
+        },
+        {
+          "text": "attention",
+          "start": 1.974,
+          "end": 2.368
+        },
+        {
+          "text": "is",
+          "start": 2.426,
+          "end": 2.508
+        },
+        {
+          "text": "in",
+          "start": 2.566,
+          "end": 2.624
+        },
+        {
+          "text": "your",
+          "start": 2.67,
+          "end": 2.786
+        },
+        {
+          "text": "life",
+          "start": 2.844,
+          "end": 3.053
+        },
+        {
+          "text": "right",
+          "start": 3.088,
+          "end": 3.262
+        },
+        {
+          "text": "now.",
+          "start": 3.297,
+          "end": 3.947
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-7",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-7-mxa3b8hl",
+      "from": 768,
+      "durationInFrames": 192,
+      "volume": 1,
+      "voiceText": "So the card asks: what loss am I still mourning? And what am I not turning around to see?",
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.163
+        },
+        {
+          "text": "the",
+          "start": 0.221,
+          "end": 0.29
+        },
+        {
+          "text": "card",
+          "start": 0.337,
+          "end": 0.592
+        },
+        {
+          "text": "asks:",
+          "start": 0.65,
+          "end": 1.126
+        },
+        {
+          "text": "what",
+          "start": 1.428,
+          "end": 1.66
+        },
+        {
+          "text": "loss",
+          "start": 1.741,
+          "end": 2.032
+        },
+        {
+          "text": "am",
+          "start": 2.067,
+          "end": 2.148
+        },
+        {
+          "text": "I",
+          "start": 2.206,
+          "end": 2.229
+        },
+        {
+          "text": "still",
+          "start": 2.299,
+          "end": 2.519
+        },
+        {
+          "text": "mourning?",
+          "start": 2.577,
+          "end": 3.111
+        },
+        {
+          "text": "And",
+          "start": 3.413,
+          "end": 3.611
+        },
+        {
+          "text": "what",
+          "start": 3.68,
+          "end": 3.843
+        },
+        {
+          "text": "am",
+          "start": 3.866,
+          "end": 3.959
+        },
+        {
+          "text": "I",
+          "start": 4.029,
+          "end": 4.052
+        },
+        {
+          "text": "not",
+          "start": 4.145,
+          "end": 4.4
+        },
+        {
+          "text": "turning",
+          "start": 4.435,
+          "end": 4.725
+        },
+        {
+          "text": "around",
+          "start": 4.76,
+          "end": 5.016
+        },
+        {
+          "text": "to",
+          "start": 5.062,
+          "end": 5.12
+        },
+        {
+          "text": "see?",
+          "start": 5.19,
+          "end": 6.084
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-7-0",
+      "sfxId": "reflect-bell",
+      "from": 786,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-c-mirror-v2-8",
+      "sfxId": "vo-reflect-c-mirror-v2-scene-8-mxa3b8un",
+      "from": 976,
+      "durationInFrames": 121,
+      "volume": 1,
+      "voiceText": "Pull your card on Reflect. No predictions. Just a better question.",
+      "words": [
+        {
+          "text": "Pull",
+          "start": 0,
+          "end": 0.267
+        },
+        {
+          "text": "your",
+          "start": 0.313,
+          "end": 0.406
+        },
+        {
+          "text": "card",
+          "start": 0.453,
+          "end": 0.662
+        },
+        {
+          "text": "on",
+          "start": 0.72,
+          "end": 0.801
+        },
+        {
+          "text": "Reflect.",
+          "start": 0.882,
+          "end": 1.463
+        },
+        {
+          "text": "No",
+          "start": 1.567,
+          "end": 1.707
+        },
+        {
+          "text": "predictions.",
+          "start": 1.776,
+          "end": 2.415
+        },
+        {
+          "text": "Just",
+          "start": 2.519,
+          "end": 2.705
+        },
+        {
+          "text": "a",
+          "start": 2.74,
+          "end": 2.763
+        },
+        {
+          "text": "better",
+          "start": 2.798,
+          "end": 2.984
+        },
+        {
+          "text": "question.",
+          "start": 3.03,
+          "end": 3.715
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-c-mirror-v2-8-0",
+      "sfxId": "reflect-bowl",
+      "from": 974,
+      "volume": 0.5,
+      "lane": 1
+    }
+  ],
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "sfxId": "reflect-ambient",
+    "volume": 0.3,
+    "duckVolume": 0.13,
+    "fadeInFrames": 20,
+    "fadeOutFrames": 50
+  }
+}

@@ -1,0 +1,1099 @@
+{
+  "id": "reflect-a-breakup-v2",
+  "title": "A · Can't stop thinking about him? Ask yourself these 3 questions",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "workspaceId": "reflect",
+  "storyPlan": {
+    "premise": "Direction A – the breakup. Three questions that separate missing him from missing what he stood for, why the mind keeps looping (an open loop, not love), one exercise to try tonight, the card that asks the same thing (Eight of Cups), a real user's words, Reflect."
+  },
+  "scenes": [
+    {
+      "id": "reflect-a-breakup-v2-1",
+      "type": "code",
+      "plan": {
+        "role": "hook",
+        "visualBrief": "Hook phrase over one floating card back (or the creator's face when added)"
+      },
+      "vo": "If you can't stop thinking about him, ask yourself these three questions.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.766666666666667,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-1.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-2",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "visualBrief": "Numeral I, phrase 'or who you were?'"
+      },
+      "vo": "One. Do you miss him, or who you were when you were with him?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.233333333333333,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-2.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-3",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "visualBrief": "A card turns: The Star – 'the version of you'"
+      },
+      "vo": "Sometimes we don't grieve the person. We grieve who we were around them.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.633333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-3.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-4",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "visualBrief": "Numeral II, phrase 'the future you planned'"
+      },
+      "vo": "Two. Do you miss him, or the future you had already planned?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.9,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-4.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-5",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "visualBrief": "A gold circle that never closes – 'an open loop'"
+      },
+      "vo": "Your mind replays what feels unfinished. That's not always love. It's an open loop.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 6.633333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-5.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-6",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "visualBrief": "Numeral III, phrase 'exactly as he was?'"
+      },
+      "vo": "Three. If he came back exactly as he was, would you say yes?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 5.2,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-6.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-7",
+      "type": "code",
+      "plan": {
+        "role": "payoff",
+        "visualBrief": "Cream: 'who you hoped he'd become'"
+      },
+      "vo": "If the honest answer is no, you don't miss him. You miss who you hoped he'd become.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 6,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-7.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-8",
+      "type": "code",
+      "plan": {
+        "role": "example",
+        "visualBrief": "A journal page writes 'I'm still waiting for him to say…'"
+      },
+      "vo": "Try this tonight. Write down what you're still waiting for him to say.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.133333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-8.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-9",
+      "type": "code",
+      "plan": {
+        "role": "example",
+        "visualBrief": "The page: 'Can I say it to myself?'"
+      },
+      "vo": "Then say it to yourself.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 2.2333333333333334,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-9.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-10",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "visualBrief": "Eight of Cups turns over, its question"
+      },
+      "vo": "In Reflect, this is the Eight of Cups. It asks: what am I staying in that no longer serves me?",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 6.8,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-10.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-v2-11",
+      "type": "code",
+      "plan": {
+        "role": "cta",
+        "visualBrief": "A real user's quote (Ieva, 25) and the Reflect wordmark"
+      },
+      "vo": "Pull your own card on Reflect.",
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.5,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup-v2/scene-11.tsx"
+      }
+    }
+  ],
+  "audioClips": [
+    {
+      "id": "vo-reflect-a-breakup-v2-1",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-1-mxa3b9o9",
+      "from": 5,
+      "durationInFrames": 136,
+      "volume": 1,
+      "voiceText": "If you can't stop thinking about him, ask yourself these three questions.",
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.116
+        },
+        {
+          "text": "you",
+          "start": 0.174,
+          "end": 0.255
+        },
+        {
+          "text": "can't",
+          "start": 0.313,
+          "end": 0.522
+        },
+        {
+          "text": "stop",
+          "start": 0.557,
+          "end": 0.778
+        },
+        {
+          "text": "thinking",
+          "start": 0.836,
+          "end": 1.138
+        },
+        {
+          "text": "about",
+          "start": 1.184,
+          "end": 1.405
+        },
+        {
+          "text": "him,",
+          "start": 1.451,
+          "end": 1.683
+        },
+        {
+          "text": "ask",
+          "start": 1.73,
+          "end": 2.032
+        },
+        {
+          "text": "yourself",
+          "start": 2.09,
+          "end": 2.485
+        },
+        {
+          "text": "these",
+          "start": 2.554,
+          "end": 2.833
+        },
+        {
+          "text": "three",
+          "start": 2.879,
+          "end": 3.123
+        },
+        {
+          "text": "questions.",
+          "start": 3.17,
+          "end": 4.226
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-1-0",
+      "sfxId": "reflect-bowl",
+      "from": 0,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-2",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-2-mxa3ba2z",
+      "from": 148,
+      "durationInFrames": 120,
+      "volume": 1,
+      "voiceText": "One. Do you miss him, or who you were when you were with him?",
+      "words": [
+        {
+          "text": "One.",
+          "start": 0,
+          "end": 0.476
+        },
+        {
+          "text": "Do",
+          "start": 0.743,
+          "end": 0.871
+        },
+        {
+          "text": "you",
+          "start": 0.94,
+          "end": 1.033
+        },
+        {
+          "text": "miss",
+          "start": 1.115,
+          "end": 1.312
+        },
+        {
+          "text": "him,",
+          "start": 1.37,
+          "end": 1.602
+        },
+        {
+          "text": "or",
+          "start": 1.672,
+          "end": 1.811
+        },
+        {
+          "text": "who",
+          "start": 1.869,
+          "end": 1.997
+        },
+        {
+          "text": "you",
+          "start": 2.067,
+          "end": 2.136
+        },
+        {
+          "text": "were",
+          "start": 2.194,
+          "end": 2.357
+        },
+        {
+          "text": "when",
+          "start": 2.392,
+          "end": 2.519
+        },
+        {
+          "text": "you",
+          "start": 2.554,
+          "end": 2.624
+        },
+        {
+          "text": "were",
+          "start": 2.659,
+          "end": 2.786
+        },
+        {
+          "text": "with",
+          "start": 2.821,
+          "end": 2.972
+        },
+        {
+          "text": "him?",
+          "start": 3.019,
+          "end": 3.669
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-2-0",
+      "sfxId": "reflect-bell",
+      "from": 146,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-3",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-3-mxa3bajs",
+      "from": 275,
+      "durationInFrames": 132,
+      "volume": 1,
+      "voiceText": "Sometimes we don't grieve the person. We grieve who we were around them.",
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 0,
+          "end": 0.476
+        },
+        {
+          "text": "we",
+          "start": 0.522,
+          "end": 0.604
+        },
+        {
+          "text": "don't",
+          "start": 0.65,
+          "end": 0.836
+        },
+        {
+          "text": "grieve",
+          "start": 0.894,
+          "end": 1.231
+        },
+        {
+          "text": "the",
+          "start": 1.265,
+          "end": 1.335
+        },
+        {
+          "text": "person.",
+          "start": 1.382,
+          "end": 1.892
+        },
+        {
+          "text": "We",
+          "start": 2.032,
+          "end": 2.171
+        },
+        {
+          "text": "grieve",
+          "start": 2.229,
+          "end": 2.508
+        },
+        {
+          "text": "who",
+          "start": 2.531,
+          "end": 2.635
+        },
+        {
+          "text": "we",
+          "start": 2.694,
+          "end": 2.775
+        },
+        {
+          "text": "were",
+          "start": 2.833,
+          "end": 3.03
+        },
+        {
+          "text": "around",
+          "start": 3.065,
+          "end": 3.344
+        },
+        {
+          "text": "them.",
+          "start": 3.402,
+          "end": 4.087
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-4",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-4-mxa3bazy",
+      "from": 414,
+      "durationInFrames": 140,
+      "volume": 1,
+      "voiceText": "Two. Do you miss him, or the future you had already planned?",
+      "words": [
+        {
+          "text": "Two.",
+          "start": 0,
+          "end": 0.546
+        },
+        {
+          "text": "Do",
+          "start": 0.964,
+          "end": 1.08
+        },
+        {
+          "text": "you",
+          "start": 1.149,
+          "end": 1.231
+        },
+        {
+          "text": "miss",
+          "start": 1.289,
+          "end": 1.486
+        },
+        {
+          "text": "him,",
+          "start": 1.533,
+          "end": 1.811
+        },
+        {
+          "text": "or",
+          "start": 2.078,
+          "end": 2.206
+        },
+        {
+          "text": "the",
+          "start": 2.252,
+          "end": 2.322
+        },
+        {
+          "text": "future",
+          "start": 2.368,
+          "end": 2.728
+        },
+        {
+          "text": "you",
+          "start": 2.786,
+          "end": 2.879
+        },
+        {
+          "text": "had",
+          "start": 2.937,
+          "end": 3.03
+        },
+        {
+          "text": "already",
+          "start": 3.065,
+          "end": 3.355
+        },
+        {
+          "text": "planned?",
+          "start": 3.402,
+          "end": 4.365
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-4-0",
+      "sfxId": "reflect-bell",
+      "from": 412,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-5",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-5-mxa3bbi2",
+      "from": 561,
+      "durationInFrames": 192,
+      "volume": 1,
+      "voiceText": "Your mind replays what feels unfinished. That's not always love. It's an open loop.",
+      "words": [
+        {
+          "text": "Your",
+          "start": 0,
+          "end": 0.232
+        },
+        {
+          "text": "mind",
+          "start": 0.29,
+          "end": 0.557
+        },
+        {
+          "text": "replays",
+          "start": 0.65,
+          "end": 1.184
+        },
+        {
+          "text": "what",
+          "start": 1.231,
+          "end": 1.382
+        },
+        {
+          "text": "feels",
+          "start": 1.428,
+          "end": 1.695
+        },
+        {
+          "text": "unfinished.",
+          "start": 1.765,
+          "end": 2.566
+        },
+        {
+          "text": "That's",
+          "start": 2.868,
+          "end": 3.111
+        },
+        {
+          "text": "not",
+          "start": 3.158,
+          "end": 3.309
+        },
+        {
+          "text": "always",
+          "start": 3.367,
+          "end": 3.773
+        },
+        {
+          "text": "love.",
+          "start": 3.843,
+          "end": 4.296
+        },
+        {
+          "text": "It's",
+          "start": 4.598,
+          "end": 4.853
+        },
+        {
+          "text": "an",
+          "start": 4.888,
+          "end": 4.946
+        },
+        {
+          "text": "open",
+          "start": 5.004,
+          "end": 5.259
+        },
+        {
+          "text": "loop.",
+          "start": 5.329,
+          "end": 6.084
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-6",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-6-mxa3bc0i",
+      "from": 760,
+      "durationInFrames": 149,
+      "volume": 1,
+      "voiceText": "Three. If he came back exactly as he was, would you say yes?",
+      "words": [
+        {
+          "text": "Three.",
+          "start": 0,
+          "end": 0.615
+        },
+        {
+          "text": "If",
+          "start": 0.975,
+          "end": 1.115
+        },
+        {
+          "text": "he",
+          "start": 1.173,
+          "end": 1.242
+        },
+        {
+          "text": "came",
+          "start": 1.312,
+          "end": 1.509
+        },
+        {
+          "text": "back",
+          "start": 1.544,
+          "end": 1.741
+        },
+        {
+          "text": "exactly",
+          "start": 1.823,
+          "end": 2.345
+        },
+        {
+          "text": "as",
+          "start": 2.415,
+          "end": 2.496
+        },
+        {
+          "text": "he",
+          "start": 2.554,
+          "end": 2.624
+        },
+        {
+          "text": "was,",
+          "start": 2.705,
+          "end": 3.158
+        },
+        {
+          "text": "would",
+          "start": 3.32,
+          "end": 3.518
+        },
+        {
+          "text": "you",
+          "start": 3.553,
+          "end": 3.622
+        },
+        {
+          "text": "say",
+          "start": 3.669,
+          "end": 3.843
+        },
+        {
+          "text": "yes?",
+          "start": 3.889,
+          "end": 4.644
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-6-0",
+      "sfxId": "reflect-bell",
+      "from": 758,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-7",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-7-mxa3bcjs",
+      "from": 916,
+      "durationInFrames": 167,
+      "volume": 1,
+      "voiceText": "If the honest answer is no, you don't miss him. You miss who you hoped he'd become.",
+      "words": [
+        {
+          "text": "If",
+          "start": 0,
+          "end": 0.186
+        },
+        {
+          "text": "the",
+          "start": 0.221,
+          "end": 0.302
+        },
+        {
+          "text": "honest",
+          "start": 0.36,
+          "end": 0.662
+        },
+        {
+          "text": "answer",
+          "start": 0.708,
+          "end": 0.964
+        },
+        {
+          "text": "is",
+          "start": 1.022,
+          "end": 1.103
+        },
+        {
+          "text": "no,",
+          "start": 1.173,
+          "end": 1.533
+        },
+        {
+          "text": "you",
+          "start": 1.73,
+          "end": 1.834
+        },
+        {
+          "text": "don't",
+          "start": 1.881,
+          "end": 2.078
+        },
+        {
+          "text": "miss",
+          "start": 2.125,
+          "end": 2.322
+        },
+        {
+          "text": "him.",
+          "start": 2.368,
+          "end": 2.635
+        },
+        {
+          "text": "You",
+          "start": 2.868,
+          "end": 3.03
+        },
+        {
+          "text": "miss",
+          "start": 3.135,
+          "end": 3.402
+        },
+        {
+          "text": "who",
+          "start": 3.448,
+          "end": 3.599
+        },
+        {
+          "text": "you",
+          "start": 3.669,
+          "end": 3.762
+        },
+        {
+          "text": "hoped",
+          "start": 3.855,
+          "end": 4.098
+        },
+        {
+          "text": "he'd",
+          "start": 4.145,
+          "end": 4.319
+        },
+        {
+          "text": "become.",
+          "start": 4.354,
+          "end": 5.248
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-7-0",
+      "sfxId": "reflect-shimmer",
+      "from": 1030,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-8",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-8-mxa3bcyp",
+      "from": 1096,
+      "durationInFrames": 117,
+      "volume": 1,
+      "voiceText": "Try this tonight. Write down what you're still waiting for him to say.",
+      "words": [
+        {
+          "text": "Try",
+          "start": 0,
+          "end": 0.221
+        },
+        {
+          "text": "this",
+          "start": 0.279,
+          "end": 0.418
+        },
+        {
+          "text": "tonight.",
+          "start": 0.464,
+          "end": 0.882
+        },
+        {
+          "text": "Write",
+          "start": 1.045,
+          "end": 1.3
+        },
+        {
+          "text": "down",
+          "start": 1.335,
+          "end": 1.509
+        },
+        {
+          "text": "what",
+          "start": 1.556,
+          "end": 1.66
+        },
+        {
+          "text": "you're",
+          "start": 1.695,
+          "end": 1.869
+        },
+        {
+          "text": "still",
+          "start": 1.892,
+          "end": 2.101
+        },
+        {
+          "text": "waiting",
+          "start": 2.159,
+          "end": 2.438
+        },
+        {
+          "text": "for",
+          "start": 2.496,
+          "end": 2.601
+        },
+        {
+          "text": "him",
+          "start": 2.647,
+          "end": 2.752
+        },
+        {
+          "text": "to",
+          "start": 2.798,
+          "end": 2.844
+        },
+        {
+          "text": "say.",
+          "start": 2.914,
+          "end": 3.576
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-9",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-9-mxa3bdah",
+      "from": 1220,
+      "durationInFrames": 60,
+      "volume": 1,
+      "voiceText": "Then say it to yourself.",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0,
+          "end": 0.29
+        },
+        {
+          "text": "say",
+          "start": 0.383,
+          "end": 0.557
+        },
+        {
+          "text": "it",
+          "start": 0.604,
+          "end": 0.673
+        },
+        {
+          "text": "to",
+          "start": 0.708,
+          "end": 0.755
+        },
+        {
+          "text": "yourself.",
+          "start": 0.813,
+          "end": 1.672
+        }
+      ]
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-10",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-10-mxa3bdr8",
+      "from": 1287,
+      "durationInFrames": 188,
+      "volume": 1,
+      "voiceText": "In Reflect, this is the Eight of Cups. It asks: what am I staying in that no longer serves me?",
+      "words": [
+        {
+          "text": "In",
+          "start": 0,
+          "end": 0.209
+        },
+        {
+          "text": "Reflect,",
+          "start": 0.29,
+          "end": 0.859
+        },
+        {
+          "text": "this",
+          "start": 0.929,
+          "end": 1.126
+        },
+        {
+          "text": "is",
+          "start": 1.196,
+          "end": 1.3
+        },
+        {
+          "text": "the",
+          "start": 1.358,
+          "end": 1.44
+        },
+        {
+          "text": "Eight",
+          "start": 1.509,
+          "end": 1.683
+        },
+        {
+          "text": "of",
+          "start": 1.707,
+          "end": 1.753
+        },
+        {
+          "text": "Cups.",
+          "start": 1.811,
+          "end": 2.241
+        },
+        {
+          "text": "It",
+          "start": 2.473,
+          "end": 2.624
+        },
+        {
+          "text": "asks:",
+          "start": 2.67,
+          "end": 3.077
+        },
+        {
+          "text": "what",
+          "start": 3.135,
+          "end": 3.32
+        },
+        {
+          "text": "am",
+          "start": 3.344,
+          "end": 3.413
+        },
+        {
+          "text": "I",
+          "start": 3.483,
+          "end": 3.506
+        },
+        {
+          "text": "staying",
+          "start": 3.587,
+          "end": 3.936
+        },
+        {
+          "text": "in",
+          "start": 4.017,
+          "end": 4.145
+        },
+        {
+          "text": "that",
+          "start": 4.214,
+          "end": 4.365
+        },
+        {
+          "text": "no",
+          "start": 4.435,
+          "end": 4.54
+        },
+        {
+          "text": "longer",
+          "start": 4.609,
+          "end": 4.865
+        },
+        {
+          "text": "serves",
+          "start": 4.923,
+          "end": 5.213
+        },
+        {
+          "text": "me?",
+          "start": 5.271,
+          "end": 5.944
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-10-0",
+      "sfxId": "reflect-card",
+      "from": 1330,
+      "volume": 0.5,
+      "lane": 1
+    },
+    {
+      "id": "vo-reflect-a-breakup-v2-11",
+      "sfxId": "vo-reflect-a-breakup-v2-scene-11-mxa3be25",
+      "from": 1491,
+      "durationInFrames": 62,
+      "volume": 1,
+      "voiceText": "Pull your own card on Reflect.",
+      "words": [
+        {
+          "text": "Pull",
+          "start": 0,
+          "end": 0.221
+        },
+        {
+          "text": "your",
+          "start": 0.279,
+          "end": 0.395
+        },
+        {
+          "text": "own",
+          "start": 0.441,
+          "end": 0.557
+        },
+        {
+          "text": "card",
+          "start": 0.604,
+          "end": 0.871
+        },
+        {
+          "text": "on",
+          "start": 0.929,
+          "end": 1.01
+        },
+        {
+          "text": "Reflect.",
+          "start": 1.068,
+          "end": 1.765
+        }
+      ]
+    },
+    {
+      "id": "sfx-reflect-a-breakup-v2-11-0",
+      "sfxId": "reflect-bowl",
+      "from": 1489,
+      "volume": 0.5,
+      "lane": 1
+    }
+  ],
+  "captions": {
+    "enabled": false
+  },
+  "music": {
+    "sfxId": "reflect-ambient",
+    "volume": 0.3,
+    "duckVolume": 0.13,
+    "fadeInFrames": 20,
+    "fadeOutFrames": 50
+  }
+}

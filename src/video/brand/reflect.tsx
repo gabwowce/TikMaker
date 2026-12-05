@@ -1,8 +1,9 @@
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import {
   AbsoluteFill,
   Easing,
   Img,
+  OffthreadVideo,
   continueRender,
   delayRender,
   interpolate,
@@ -12,6 +13,8 @@ import {
 import cards from "../../../knowledge/workspaces/reflect/cards.json";
 import { assetUrl } from "../../utils/assetUrl";
 import { ensureFontsLoaded } from "../typography/fonts";
+import type { CodeSceneProps } from "../code/types";
+import { wordFrame } from "./kit";
 
 // The Reflect brand kit for code scenes in the "reflect" style
 // (.claude/skills/tikmaker-reflect). Everything a Reflect scene draws comes
@@ -91,56 +94,69 @@ export function ease(frame: number, start: number, length: number) {
   return interpolate(frame, [start, start + length], [0, 1], { ...clamp, easing: SOFT });
 }
 
+// ---- one clock for the whole video ----
+// What runs on across scenes – the backdrop, the glow, the dust, a floating
+// card – runs on the VIDEO's frame (the scene's startFrame + its own frame),
+// so at a cut it simply continues: the cut is not seen.
+const VideoStart = createContext(0);
+export function useVideoFrame() {
+  return useContext(VideoStart) + useCurrentFrame();
+}
+
+// 0 → 1 slowly at both ends (sine in-out) – for light changing over the whole
+// frame, where an ease-out would read as a flash.
+export function glide(frame: number, start: number, length: number) {
+  return interpolate(frame, [start, start + length], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+}
+
 // ---- background ----
 // The scene's first layer. "night": midnight with one warm candle glow;
 // "cream": the app's ivory with a faint lavender-gold wash. The glow breathes
 // and drifts a little, so nothing is ever frozen. Grain + vignette on top.
-export function Backdrop({
-  tone = "night",
-  glowX = 540,
-  glowY = 700,
-  glow = R.gold,
-}: {
-  tone?: "night" | "cream";
-  glowX?: number;
-  glowY?: number;
-  glow?: string;
-}) {
-  const frame = useCurrentFrame();
+export function Backdrop({ cream = 0 }: { cream?: number }) {
+  const frame = useVideoFrame();
   const breathe = 0.5 + 0.5 * Math.sin(frame / 38);
-  const x = glowX + Math.sin(frame / 61) * 40;
-  const y = glowY + Math.cos(frame / 73) * 30;
-  const night = tone === "night";
+  // one candle for the whole video: always near the frame's centre, drifting
+  const x = 515 + Math.sin(frame / 97) * 60;
+  const y = 760 + Math.cos(frame / 113) * 70;
   return (
     <AbsoluteFill>
       <AbsoluteFill
-        style={{
-          background: night
-            ? `linear-gradient(180deg, ${R.night} 0%, ${R.midnight} 55%, ${R.plum} 100%)`
-            : `linear-gradient(160deg, #EFE8F3 0%, ${R.cream} 45%, #F1E5CF 100%)`,
-        }}
+        style={{ background: `linear-gradient(180deg, ${R.night} 0%, ${R.midnight} 55%, ${R.plum} 100%)` }}
       />
       <AbsoluteFill
         style={{
-          background: `radial-gradient(circle at ${x}px ${y}px, ${glow}${night ? "" : ""} 0%, transparent ${night ? 46 : 52}%)`,
-          opacity: night ? 0.16 + breathe * 0.1 : 0.18 + breathe * 0.08,
+          background: `radial-gradient(circle at ${x}px ${y}px, ${R.gold} 0%, transparent 46%)`,
+          opacity: 0.16 + breathe * 0.1,
         }}
       />
       <AbsoluteFill
-        style={{
-          background: night
-            ? "radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(4,5,14,0.75) 100%)"
-            : "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(120,100,70,0.16) 100%)",
-        }}
+        style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(4,5,14,0.75) 100%)" }}
       />
-      <Grain opacity={night ? 0.07 : 0.05} />
+      {cream > 0 ? (
+        <AbsoluteFill style={{ opacity: cream }}>
+          <AbsoluteFill
+            style={{ background: `linear-gradient(160deg, #EFE8F3 0%, ${R.cream} 45%, #F1E5CF 100%)` }}
+          />
+          <AbsoluteFill
+            style={{
+              background: `radial-gradient(circle at ${x}px ${y}px, ${R.gold} 0%, transparent 52%)`,
+              opacity: 0.18 + breathe * 0.08,
+            }}
+          />
+          <AbsoluteFill
+            style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(120,100,70,0.16) 100%)" }}
+          />
+        </AbsoluteFill>
+      ) : null}
+      <Grain opacity={0.07 - cream * 0.02} />
     </AbsoluteFill>
   );
 }
 
 // Film grain: a fixed noise tile that shifts every frame.
 function Grain({ opacity }: { opacity: number }) {
-  const frame = useCurrentFrame();
+  const frame = useVideoFrame();
   const shift = Math.floor(random(`grain-${frame}`) * 200);
   return (
     <AbsoluteFill
@@ -167,7 +183,7 @@ export function Dust({
   color?: string;
   opacity?: number;
 }) {
-  const frame = useCurrentFrame();
+  const frame = useVideoFrame();
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       {Array.from({ length: count }, (_, i) => {
@@ -203,7 +219,7 @@ export function Dust({
 // The Reflect card back, as the app draws it: midnight, three gold frames, a
 // crescent moon and a pulsing star.
 export function CardBack({ width, style }: { width: number; style?: CSSProperties }) {
-  const frame = useCurrentFrame();
+  const frame = useVideoFrame();
   const pulse = 0.35 + 0.45 * (0.5 + 0.5 * Math.sin(frame / 12));
   const height = width * 1.714;
   const radius = width * 0.07;
@@ -558,19 +574,17 @@ export function Zone({ children, style }: { children: ReactNode; style?: CSSProp
   );
 }
 
-// The whole scene gently pushes in, 1.00 → `to`, over its length.
-export function PushIn({
-  durationInFrames,
-  to = 1.04,
-  children,
-}: {
-  durationInFrames: number;
-  to?: number;
-  children: ReactNode;
-}) {
-  const frame = useCurrentFrame();
-  const s = interpolate(frame, [0, durationInFrames], [1, to], clamp);
-  return <AbsoluteFill style={{ transform: `scale(${s})`, transformOrigin: "50% 40%" }}>{children}</AbsoluteFill>;
+// The camera breathes very slowly on the video's clock – alive, and the same
+// at both sides of a cut.
+export function Breathe({ children }: { children: ReactNode }) {
+  const frame = useVideoFrame();
+  const s = 1.02 + Math.sin(frame / 120) * 0.015;
+  const y = Math.sin(frame / 150) * 8;
+  return (
+    <AbsoluteFill style={{ transform: `translateY(${y}px) scale(${s})`, transformOrigin: "50% 42%" }}>
+      {children}
+    </AbsoluteFill>
+  );
 }
 
 // A giant faint card behind everything (the style's motif): blurred, tilted,
@@ -590,7 +604,7 @@ export function GhostCard({
   width?: number;
   tilt?: number;
 }) {
-  const frame = useCurrentFrame();
+  const frame = useVideoFrame();
   const drift = Math.sin(frame / 50) * 10;
   return (
     <div
@@ -608,38 +622,73 @@ export function GhostCard({
   );
 }
 
-// The frame of every Reflect scene: its background, the dust, the slow push-in
-// around the content. Put the scene's things inside as children.
+// The frame of every Reflect scene: the video's backdrop and dust (on the
+// video's clock), the camera's breath, and the scene's own things, which come
+// in softly and leave softly – the backdrop never changes at a cut, so the
+// cut is not seen. `tone="cream"`: the ivory light fades in over the night and
+// back out at the end. `enter`/`leave` false: the things stay as they are at
+// that side (the same card in the same place in the next scene).
 export function ReflectScene({
   durationInFrames,
+  startFrame = 0,
   tone = "night",
-  glowX,
-  glowY,
-  dust = true,
+  enter = true,
+  leave = true,
+  lightIn = true,
+  lightOut = true,
   behind,
+  stay,
+  keepIn = false,
+  keepOut = false,
   children,
 }: {
   durationInFrames: number;
+  startFrame?: number;
   tone?: "night" | "cream";
+  enter?: boolean;
+  leave?: boolean;
+  // cream: false = the ivory light is already there at the start / stays at
+  // the end (the scene next to it is cream too)
+  lightIn?: boolean;
+  lightOut?: boolean;
+  // what stays across the cut (drawn, never faded): the same card or row in
+  // the same place in the scene before / after
+  stay?: ReactNode;
+  // the `stay` things are already there at the start (keepIn) / remain at the
+  // end (keepOut) – otherwise they come and go with the rest
+  keepIn?: boolean;
+  keepOut?: boolean;
+  glowY?: number; // (kept for old scenes; the glow is one for the video now)
   glowX?: number;
-  glowY?: number;
   dust?: boolean;
-  behind?: ReactNode; // the motif, under the push-in
+  behind?: ReactNode; // the motif, under the breath
   children: ReactNode;
 }) {
   useReflectFonts();
+  const frame = useCurrentFrame();
+  const inT = enter ? ease(frame, 0, 14) : 1;
+  const outT = leave ? 1 - ease(frame, durationInFrames - 12, 12) : 1;
+  const shown = Math.min(inT, outT);
+  const cream =
+    tone === "cream"
+      ? Math.min(lightIn ? glide(frame, 0, 24) : 1, lightOut ? 1 - glide(frame, durationInFrames - 22, 22) : 1)
+      : 0;
   return (
-    <AbsoluteFill>
-      <Backdrop tone={tone} glowX={glowX} glowY={glowY} />
-      {behind}
-      {dust ? (
-        <Dust
-          color={tone === "night" ? R.goldSoft : "#C9A25E"}
-          opacity={tone === "night" ? 0.7 : 0.45}
-        />
-      ) : null}
-      <PushIn durationInFrames={durationInFrames}>{children}</PushIn>
-    </AbsoluteFill>
+    <VideoStart.Provider value={startFrame}>
+      <AbsoluteFill>
+        <Backdrop cream={cream} />
+        <AbsoluteFill style={{ opacity: shown }}>{behind}</AbsoluteFill>
+        <Dust color={R.goldSoft} opacity={0.7 - cream * 0.3} />
+        <Breathe>
+          {stay ? (
+            <AbsoluteFill style={{ opacity: Math.min(keepIn ? 1 : inT, keepOut ? 1 : outT) }}>{stay}</AbsoluteFill>
+          ) : null}
+          <AbsoluteFill style={{ opacity: shown, filter: shown < 1 ? `blur(${(1 - shown) * 6}px)` : undefined }}>
+            {children}
+          </AbsoluteFill>
+        </Breathe>
+      </AbsoluteFill>
+    </VideoStart.Provider>
   );
 }
 
@@ -647,9 +696,10 @@ export function ReflectScene({
 // eyebrow, then 1–3 serif lines, each starting when the one before has
 // landed, centred in the picture zone. `ghost` – a card id (or "back") as the
 // faint motif behind. Lines may mark one *key phrase* each.
-export type BeatLine = { text: string; size?: number; rule?: boolean };
+export type BeatLine = { text: string; size?: number; rule?: boolean; at?: number };
 export function Beat({
   durationInFrames,
+  startFrame,
   eyebrow,
   numeral,
   lines,
@@ -661,6 +711,7 @@ export function Beat({
   children,
 }: {
   durationInFrames: number;
+  startFrame?: number;
   eyebrow?: string;
   // a roman numeral over the lines (I, II, III) – a list of questions
   numeral?: string;
@@ -675,15 +726,15 @@ export function Beat({
   let at = start + (eyebrow || numeral ? 8 : 0);
   const timed = lines.map((line) => {
     const words = line.text.split(/\s+/).filter(Boolean).length;
-    const item = { ...line, at };
-    at += words * gap + 10;
+    const item = { ...line, at: line.at ?? at };
+    at = item.at + words * gap + 10;
     return item;
   });
   return (
     <ReflectScene
       durationInFrames={durationInFrames}
+      startFrame={startFrame}
       tone={tone}
-      glowY={center}
       behind={ghost ? <GhostCard id={ghost === "back" ? undefined : ghost} y={center + 60} opacity={tone === "night" ? 0.055 : 0.05} /> : undefined}
     >
       <div
@@ -726,5 +777,289 @@ export function Numeral({ text, at = 0, tone = "night" }: { text: string; at?: n
       <div style={{ fontFamily: SERIF, fontSize: 64, fontWeight: 500, color, letterSpacing: "0.08em" }}>{text}</div>
       <div style={rule} />
     </div>
+  );
+}
+
+// A real user's words (the creator has their consent): the quote in italic
+// serif between gold marks, the name and age under it – social proof at the
+// end of a video. Never invent a quote.
+export function QuoteCard({
+  quote,
+  name,
+  at = 0,
+  width = 770,
+}: {
+  quote: string;
+  name: string;
+  at?: number;
+  width?: number;
+}) {
+  const frame = useCurrentFrame();
+  const t = ease(frame, at, 22);
+  const t2 = ease(frame, at + 18, 20);
+  return (
+    <div
+      style={{
+        width,
+        boxSizing: "border-box",
+        padding: "56px 60px 50px",
+        borderRadius: 36,
+        background: "linear-gradient(180deg, rgba(246,241,231,0.08), rgba(246,241,231,0.03))",
+        border: `1.5px solid ${R.gold}40`,
+        boxShadow: `0 30px 80px rgba(0,0,0,0.45), 0 0 80px ${R.gold}18`,
+        opacity: t,
+        transform: `translateY(${(1 - t) * 30}px)`,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: 28,
+      }}
+    >
+      <div style={{ fontFamily: SERIF, fontSize: 130, lineHeight: 0.5, height: 50, color: R.gold, opacity: 0.8 }}>“</div>
+      <div
+        style={{
+          fontFamily: SERIF,
+          fontStyle: "italic",
+          fontSize: 62,
+          lineHeight: 1.18,
+          color: R.text,
+          textAlign: "center",
+          textWrap: "balance",
+        }}
+      >
+        {quote}
+      </div>
+      <div
+        style={{
+          fontFamily: SANS,
+          fontSize: 24,
+          letterSpacing: "0.3em",
+          textTransform: "uppercase",
+          color: R.gold,
+          opacity: t2,
+        }}
+      >
+        {name}
+      </div>
+    </div>
+  );
+}
+
+// A journal page (cream paper, faint rules) on which a line writes itself
+// letter by letter in italic serif – an exercise for the viewer to try.
+export function Journal({
+  text,
+  from = 0,
+  at = 0,
+  speed = 1.6, // letters per frame
+  width = 700,
+  prompt,
+}: {
+  text: string;
+  from?: number; // letters already written when the scene starts
+  at?: number;
+  speed?: number; // letters per frame
+  width?: number;
+  prompt?: string; // a small printed line above the writing
+}) {
+  const frame = useCurrentFrame();
+  const vframe = useVideoFrame();
+  const t = from > 0 ? 1 : ease(frame, 0, 18);
+  const shown = from + Math.max(0, Math.floor((frame - at) * speed));
+  const typed = text.slice(0, shown);
+  const height = width * 0.9;
+  return (
+    <div
+      style={{
+        width,
+        height,
+        boxSizing: "border-box",
+        padding: "70px 64px",
+        borderRadius: 18,
+        backgroundColor: "#F7F1E4",
+        boxShadow: "0 12px 30px rgba(0,0,0,0.35), 0 50px 100px rgba(0,0,0,0.5)",
+        transform: `rotate(${-2 + Math.sin(vframe / 60) * 0.5}deg) translateY(${(1 - t) * 40}px)`,
+        opacity: t,
+        backgroundImage: `repeating-linear-gradient(180deg, transparent 0 77px, rgba(108,106,126,0.18) 77px 79px), linear-gradient(170deg, #FBF7EE 0%, ${R.creamDeep} 100%)`,
+        backgroundPosition: "0 52px, 0 0",
+        position: "relative",
+      }}
+    >
+      {prompt ? (
+        <div
+          style={{
+            fontFamily: SANS,
+            fontSize: 22,
+            letterSpacing: "0.28em",
+            textTransform: "uppercase",
+            color: "#A8772E",
+            marginBottom: 26,
+          }}
+        >
+          {prompt}
+        </div>
+      ) : null}
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 58, lineHeight: "78px", color: R.ink, whiteSpace: "pre-wrap" }}>
+        {typed}
+        {shown < text.length && frame >= at ? (
+          <span style={{ opacity: 0.5 + 0.5 * Math.sin(frame / 3) }}>|</span>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+// The creator's own face, when they add a recording (field.recording – a
+// selfie-camera clip saying the hook): it fills the frame under a soft
+// midnight veil, so the video's look holds and a line can sit over it. Until
+// then the scene draws `fallback` – never an empty box in a finished video.
+export function FaceSlot({ src, fallback }: { src?: string; fallback: ReactNode }) {
+  if (!src) return <>{fallback}</>;
+  return (
+    <AbsoluteFill>
+      <OffthreadVideo src={assetUrl(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      <AbsoluteFill
+        style={{
+          background: `linear-gradient(180deg, ${R.night}CC 0%, ${R.night}33 35%, ${R.night}22 60%, ${R.night}AA 100%)`,
+        }}
+      />
+    </AbsoluteFill>
+  );
+}
+
+// ---- voiced scenes ----
+// The frame (from the scene's start) a word is said on, minus a few frames so
+// the picture lands with the word, not after it. `fallback` when the word is
+// not in the line.
+export function onWord(p: CodeSceneProps, word: string, fallback = 0, early = 4) {
+  return Math.max(0, wordFrame(p.words, word, fallback + early) - early);
+}
+
+// A voiced Reflect moment: the voice says the line, the screen shows only its
+// KEY PHRASE (≤ 5 words, one *italic gold* part), appearing on the word `on`.
+// `numeral` / `eyebrow` above it; anything else (a card, a picture) as
+// children, positioned by the scene. `y` – where the phrase sits.
+export function Moment({
+  p,
+  phrase,
+  on,
+  at,
+  size = 100,
+  y = 700,
+  numeral,
+  eyebrow,
+  tone = "night",
+  ghost,
+  enter,
+  leave,
+  lightIn,
+  lightOut,
+  stay,
+  keepIn,
+  keepOut,
+  children,
+}: {
+  p: CodeSceneProps<any>;
+  phrase?: string;
+  on?: string; // the spoken word the phrase appears on (default: at once)
+  at?: number; // or an exact frame
+  size?: number;
+  y?: number;
+  numeral?: string;
+  eyebrow?: string;
+  tone?: "night" | "cream";
+  ghost?: string;
+  enter?: boolean;
+  leave?: boolean;
+  lightIn?: boolean;
+  lightOut?: boolean;
+  stay?: ReactNode; // what stays across the cut (see ReflectScene)
+  keepIn?: boolean;
+  keepOut?: boolean;
+  children?: ReactNode;
+}) {
+  const start = at ?? (on ? onWord(p, on, 6) : 6);
+  return (
+    <ReflectScene
+      durationInFrames={p.durationInFrames}
+      startFrame={p.startFrame}
+      tone={tone}
+      enter={enter}
+      leave={leave}
+      lightIn={lightIn}
+      lightOut={lightOut}
+      stay={stay}
+      keepIn={keepIn}
+      keepOut={keepOut}
+      behind={ghost ? <GhostCard id={ghost === "back" ? undefined : ghost} y={820} opacity={0.055} /> : undefined}
+    >
+      {children}
+      {phrase || numeral || eyebrow ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 130,
+            width: 770,
+            top: y,
+            transform: "translateY(-50%)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            gap: 30,
+          }}
+        >
+          {numeral ? <Numeral text={numeral} at={Math.min(start, 4)} tone={tone} /> : null}
+          {eyebrow ? <Eyebrow text={eyebrow} at={Math.min(start, 4)} tone={tone} /> : null}
+          {phrase ? <Line text={phrase} at={start} gap={3} size={size} tone={tone} width={770} /> : null}
+        </div>
+      ) : null}
+    </ReflectScene>
+  );
+}
+
+// A pool of candle light on one part of a card (x, y – fractions of the
+// card), the rest of the frame dimmed: "look here". `amount` 0–1 fades it.
+// `card` – the card's box on the frame.
+export function Spot({
+  card,
+  x,
+  y,
+  radius = 230,
+  amount = 1,
+}: {
+  card: { left: number; top: number; width: number };
+  x: number;
+  y: number;
+  radius?: number;
+  amount?: number;
+}) {
+  const frame = useVideoFrame();
+  const cx = card.left + card.width * x;
+  const cy = card.top + card.width * 1.714 * y;
+  const flicker = 0.9 + 0.1 * Math.sin(frame / 7) * Math.sin(frame / 11);
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          inset: -200,
+          background: `radial-gradient(circle at ${cx + 200}px ${cy + 200}px, transparent ${radius * 0.55}px, ${R.night}D9 ${radius * 1.5}px)`,
+          opacity: amount,
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: cx - radius,
+          top: cy - radius,
+          width: radius * 2,
+          height: radius * 2,
+          borderRadius: "50%",
+          background: `radial-gradient(circle, ${R.goldSoft}50 0%, transparent 65%)`,
+          mixBlendMode: "screen",
+          opacity: amount * flicker,
+        }}
+      />
+    </>
   );
 }

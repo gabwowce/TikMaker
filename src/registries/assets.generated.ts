@@ -443,6 +443,36 @@ export const generatedSfx: AssetManifestEntry[] = [
     "label": "paper slide"
   },
   {
+    "id": "reflect-air",
+    "file": "reflect-air.wav",
+    "label": "reflect air"
+  },
+  {
+    "id": "reflect-ambient",
+    "file": "reflect-ambient.mp3",
+    "label": "reflect ambient"
+  },
+  {
+    "id": "reflect-bell",
+    "file": "reflect-bell.wav",
+    "label": "reflect bell"
+  },
+  {
+    "id": "reflect-bowl",
+    "file": "reflect-bowl.wav",
+    "label": "reflect bowl"
+  },
+  {
+    "id": "reflect-card",
+    "file": "reflect-card.wav",
+    "label": "reflect card"
+  },
+  {
+    "id": "reflect-shimmer",
+    "file": "reflect-shimmer.wav",
+    "label": "reflect shimmer"
+  },
+  {
     "id": "riser",
     "file": "riser.mp3",
     "label": "riser"
