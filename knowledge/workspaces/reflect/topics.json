@@ -1,0 +1,21 @@
+{
+  "about": "What the topic scanner (npm run topics:scan) looks at for this channel. youtubeQueries = what this channel's audience types into a search box; the scanner takes the videos uploaded this week, sorted by views, and compares each with its channel's usual views. creator = what the creator has, so a topic is only picked when it can be made.",
+  "creator": "Makes faceless, text-led videos in TikMaker in the Reflect style: the real Rider–Waite cards (all 78, with their reflection questions), the Reflect palette and serif, no voiceover – a trending sound is added in TikTok. Can show Reflect's own screens. No studio, no face on camera.",
+  "youtubeQueries": [
+    "can't stop thinking about him",
+    "how to get over someone",
+    "why do i keep choosing the wrong person",
+    "attachment style",
+    "situationship",
+    "healing after a breakup",
+    "questions to ask yourself",
+    "self reflection",
+    "shadow work",
+    "tarot for self reflection",
+    "pick a card",
+    "journaling prompts"
+  ],
+  "trendsGeo": ["US", "GB"],
+  "hnQueries": [],
+  "newsFeeds": []
+}

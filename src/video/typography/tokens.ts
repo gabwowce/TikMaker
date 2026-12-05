@@ -23,6 +23,8 @@ export const fontFamilies = {
   panchangSemibold: "Panchang-Semibold",
   panchangMedium: "Panchang-Medium",
   tanker: "Tanker-Regular",
+  // Reflect's serif (variable: weights 300–700, an italic of its own)
+  cormorant: "CormorantGaramond",
 } as const;
 export const videoDefaults = {
   width: 1080,

@@ -4,7 +4,7 @@ import { z } from "zod";
 // is a skill in .claude/skills/ that the code step reads on top of the shared
 // scene contract (tikmaker-scene), with its own example frames. Picked in the
 // form; one video is in one style.
-export const visualStyleId = z.enum(["clear", "depth"]);
+export const visualStyleId = z.enum(["clear", "depth", "reflect"]);
 export type VisualStyleId = z.infer<typeof visualStyleId>;
 
 export type VisualStyle = {
@@ -40,6 +40,16 @@ export const VISUAL_STYLES: Record<VisualStyleId, VisualStyle> = {
     reviewSheet: "depth-glass",
     reviewNote:
       "STYLE depth: 2.5D glass cards tilted in perspective, one focal card ~78 % wide, layered depth, a scene-coloured background orb, max 5 headline words",
+  },
+  reflect: {
+    id: "reflect",
+    label: "Reflect",
+    description:
+      "Candle-lit midnight and cream, real Rider–Waite cards, one quiet serif line at a time, slow and intimate",
+    skill: "tikmaker-reflect",
+    reviewImagesDir: ".claude/skills/tikmaker-reflect/references",
+    reviewNote:
+      "STYLE reflect: deep midnight indigo or warm cream, a soft gold glow, the real Rider–Waite card (or its gold-lined back) as the one focal object, one short serif line (Cormorant Garamond) in sentence case with one italic gold word, slow calm motion, lots of empty space",
   },
 };
 

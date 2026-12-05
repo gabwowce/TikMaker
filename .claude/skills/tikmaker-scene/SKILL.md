@@ -1,6 +1,6 @@
 ---
 name: tikmaker-scene
-description: How to write a TikMaker code scene (src/generated/<project>/scene-N.tsx) – the picture zone, the brand kit, the file contract (component, photo/recording slots, description), sound cues and the technical limits. Shared by every TikMaker visual style (tikmaker-explainer = clear, tikmaker-depth = depth).
+description: How to write a TikMaker code scene (src/generated/<project>/scene-N.tsx) – the picture zone, the brand kit, the file contract (component, photo/recording slots, description), sound cues and the technical limits. Shared by every TikMaker visual style (tikmaker-explainer = clear, tikmaker-depth = depth, tikmaker-reflect = reflect).
 ---
 
 # A TikMaker code scene
@@ -48,6 +48,9 @@ style shares.
   Recordings are 2x too, but an enlarged area is always sharper as a still.
 
 ## The brand kit (fixed – do not invent your own)
+
+(The "reflect" style has its own kit, `src/video/brand/reflect.tsx`, and
+draws its own words – see its skill. Everything below is for the others.)
 
 Import from `src/video/brand/kit.tsx` (relative path from the scene file:
 `../../video/brand/kit`):
@@ -113,7 +116,8 @@ The contract:
   in the code – the creator changes them by writing to the agent, who rewrites
   the scene. Do not invent other editable fields.
 - `export const description` – one sentence, what the picture shows.
-- Self-contained: imports only `remotion`, `react`, `zod`, the brand kit,
+- Self-contained: imports only `remotion`, `react`, `zod`, the brand kit
+  (or, in the "reflect" style, `../../video/brand/reflect`),
   `../../video/code/types` and files in its own folder (`./shared`).
 
 ## Technical

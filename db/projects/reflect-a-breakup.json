@@ -1,0 +1,206 @@
+{
+  "id": "reflect-a-breakup",
+  "title": "A · Ask yourself this if you can't stop thinking about him",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "workspaceId": "reflect",
+  "storyPlan": {
+    "premise": "Direction A – the breakup. Three honest questions for the night you want to text him; the answer reframes missing him as missing who you hoped he'd become. One card closes it (Eight of Cups) with its question, then Reflect."
+  },
+  "scenes": [
+    {
+      "id": "reflect-a-breakup-1",
+      "type": "code",
+      "plan": {
+        "role": "hook",
+        "purpose": "On screen: ask yourself this · if you can't stop thinking about him",
+        "visualBrief": "Hook line, one card back floating below"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.2,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-1.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-2",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "purpose": "On screen: I · Do you miss him…",
+        "visualBrief": "Question I over a faint Moon card"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 2.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-2.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-3",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "purpose": "On screen: I · …or who you were when he was around?",
+        "visualBrief": "Question I, second half"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-3.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-4",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "purpose": "On screen: II · Do you miss him, or the future he kept promising?",
+        "visualBrief": "Question II over a faint Lovers card"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.0,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-4.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-5",
+      "type": "code",
+      "plan": {
+        "role": "item",
+        "purpose": "On screen: III · Would you take him back exactly as he is today?",
+        "visualBrief": "Question III over a faint Three of Swords"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.8,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-5.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-6",
+      "type": "code",
+      "plan": {
+        "role": "payoff",
+        "purpose": "On screen: If the answer is no, you don't miss him. You miss who you hoped he'd become.",
+        "visualBrief": "Cream payoff, two lines and a gold rule"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.8,
+      "motion": {
+        "transition": "flash",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-6.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-7",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "purpose": "On screen: the card for this · Eight of Cups",
+        "visualBrief": "The Eight of Cups turns over"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-7.tsx"
+      }
+    },
+    {
+      "id": "reflect-a-breakup-8",
+      "type": "code",
+      "plan": {
+        "role": "cta",
+        "purpose": "On screen: What am I staying in that no longer serves me? · Reflect",
+        "visualBrief": "Its question, then the Reflect wordmark"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 5.0,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-a-breakup/scene-8.tsx"
+      }
+    }
+  ],
+  "audioClips": [
+    {
+      "id": "sfx-reflect-a-breakup-4-0",
+      "sfxId": "paper-slide",
+      "from": 273,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-a-breakup-5-0",
+      "sfxId": "paper-slide",
+      "from": 393,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-a-breakup-6-0",
+      "sfxId": "bloom",
+      "from": 552,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-a-breakup-7-0",
+      "sfxId": "paper-slide",
+      "from": 657,
+      "volume": 0.35,
+      "lane": 1
+    }
+  ],
+  "captions": {
+    "enabled": false
+  }
+}

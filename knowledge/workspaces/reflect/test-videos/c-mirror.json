@@ -1,0 +1,15 @@
+{
+  "id": "reflect-c-mirror",
+  "folder": "reflect-c-mirror",
+  "title": "C · Pull a card. It's asking you something. (Five of Cups)",
+  "premise": "Direction C – the card as a mirror. A card is pulled from the deck, turns over (Five of Cups), and instead of predicting anything it asks the viewer a question about themselves. Ends on Reflect.",
+  "scenes": [
+    {"role": "hook", "seconds": 3.0, "text": "Pull a card. It's asking you something.", "brief": "A fan of card backs swaying under the hook line", "sfx": []},
+    {"role": "setup", "seconds": 2.6, "text": "your card", "brief": "The middle card lifts out of the fan with a gold glow", "sfx": [[0.2, "soft-whoosh"]]},
+    {"role": "reveal", "seconds": 3.2, "text": "Five of Cups", "brief": "The card turns over: the real Five of Cups", "transition": "dissolve", "sfx": [[0.2, "paper-slide"], [0.9, "bloom"]]},
+    {"role": "mechanism", "seconds": 4.4, "text": "it asks you · What loss am I still mourning?", "brief": "Small card on top, its question below", "sfx": []},
+    {"role": "reveal", "seconds": 4.6, "text": "Two cups are still standing behind you.", "brief": "Zoom into the two standing cups, gold glow", "transition": "zoomThrough", "sfx": [[1.0, "riser-2"]]},
+    {"role": "payoff", "seconds": 3.4, "text": "Not a prediction. A mirror.", "brief": "Cream scene, the line alone", "transition": "flash", "sfx": []},
+    {"role": "cta", "seconds": 3.4, "text": "draw yours · Reflect · Reflect. Ask. Listen.", "brief": "Card back glowing, the Reflect wordmark", "transition": "dissolve", "sfx": [[0.5, "bloom"]]}
+  ]
+}

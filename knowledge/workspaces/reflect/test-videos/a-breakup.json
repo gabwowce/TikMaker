@@ -1,0 +1,16 @@
+{
+  "id": "reflect-a-breakup",
+  "folder": "reflect-a-breakup",
+  "title": "A · Ask yourself this if you can't stop thinking about him",
+  "premise": "Direction A – the breakup. Three honest questions for the night you want to text him; the answer reframes missing him as missing who you hoped he'd become. One card closes it (Eight of Cups) with its question, then Reflect.",
+  "scenes": [
+    {"role": "hook", "seconds": 3.2, "text": "ask yourself this · if you can't stop thinking about him", "brief": "Hook line, one card back floating below", "sfx": []},
+    {"role": "item", "seconds": 2.4, "text": "I · Do you miss him…", "brief": "Question I over a faint Moon card", "transition": "dissolve", "sfx": []},
+    {"role": "item", "seconds": 3.4, "text": "I · …or who you were when he was around?", "brief": "Question I, second half", "transition": "dissolve", "sfx": []},
+    {"role": "item", "seconds": 4.0, "text": "II · Do you miss him, or the future he kept promising?", "brief": "Question II over a faint Lovers card", "transition": "dissolve", "sfx": [[0.1, "paper-slide"]]},
+    {"role": "item", "seconds": 3.8, "text": "III · Would you take him back exactly as he is today?", "brief": "Question III over a faint Three of Swords", "transition": "dissolve", "sfx": [[0.1, "paper-slide"]]},
+    {"role": "payoff", "seconds": 4.8, "text": "If the answer is no, you don't miss him. You miss who you hoped he'd become.", "brief": "Cream payoff, two lines and a gold rule", "transition": "flash", "sfx": [[1.6, "bloom"]]},
+    {"role": "reveal", "seconds": 3.4, "text": "the card for this · Eight of Cups", "brief": "The Eight of Cups turns over", "transition": "dissolve", "sfx": [[0.3, "paper-slide"]]},
+    {"role": "cta", "seconds": 5.0, "text": "What am I staying in that no longer serves me? · Reflect", "brief": "Its question, then the Reflect wordmark", "transition": "dissolve", "sfx": []}
+  ]
+}

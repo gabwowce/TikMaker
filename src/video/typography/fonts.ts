@@ -5,26 +5,31 @@ const fontFiles: Record<
   {
     file: string;
     weight: string;
-  }
+    italic?: boolean;
+  }[]
 > = {
-  [fontFamilies.clashBold]: { file: "ClashDisplay-Bold.woff2", weight: "700" },
-  [fontFamilies.clashSemibold]: {
+  [fontFamilies.clashBold]: [{ file: "ClashDisplay-Bold.woff2", weight: "700" }],
+  [fontFamilies.clashSemibold]: [{
     file: "ClashDisplay-Semibold.woff2",
     weight: "600",
-  },
-  [fontFamilies.clashMedium]: {
+  }],
+  [fontFamilies.clashMedium]: [{
     file: "ClashDisplay-Medium.woff2",
     weight: "500",
-  },
-  [fontFamilies.panchangSemibold]: {
+  }],
+  [fontFamilies.panchangSemibold]: [{
     file: "Panchang-Semibold.woff2",
     weight: "600",
-  },
-  [fontFamilies.panchangMedium]: {
+  }],
+  [fontFamilies.panchangMedium]: [{
     file: "Panchang-Medium.woff2",
     weight: "500",
-  },
-  [fontFamilies.tanker]: { file: "Tanker-Regular.otf", weight: "400" },
+  }],
+  [fontFamilies.tanker]: [{ file: "Tanker-Regular.otf", weight: "400" }],
+  [fontFamilies.cormorant]: [
+    { file: "CormorantGaramond-Variable.ttf", weight: "300 700" },
+    { file: "CormorantGaramond-Italic-Variable.ttf", weight: "300 700", italic: true },
+  ],
 };
 let injected = false;
 export function ensureFontsLoaded() {
@@ -32,13 +37,14 @@ export function ensureFontsLoaded() {
   injected = true;
   const style = document.createElement("style");
   style.textContent = Object.entries(fontFiles)
+    .flatMap(([family, faces]) => faces.map(({ file, weight, italic }) => [family, file, weight, italic] as const))
     .map(
-      ([family, { file, weight }]) => `
+      ([family, file, weight, italic]) => `
         @font-face {
           font-family: "${family}";
-          src: url("${assetUrl(`/fonts/${file}`)}") format("${file.endsWith(".otf") ? "opentype" : "woff2"}");
+          src: url("${assetUrl(`/fonts/${file}`)}") format("${file.endsWith(".otf") ? "opentype" : file.endsWith(".ttf") ? "truetype" : "woff2"}");
           font-weight: ${weight};
-          font-style: normal;
+          font-style: ${italic ? "italic" : "normal"};
           font-display: block;
         }
       `,

@@ -1,0 +1,193 @@
+{
+  "id": "reflect-c-mirror",
+  "title": "C · Pull a card. It's asking you something. (Five of Cups)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "workspaceId": "reflect",
+  "storyPlan": {
+    "premise": "Direction C – the card as a mirror. A card is pulled from the deck, turns over (Five of Cups), and instead of predicting anything it asks the viewer a question about themselves. Ends on Reflect."
+  },
+  "scenes": [
+    {
+      "id": "reflect-c-mirror-1",
+      "type": "code",
+      "plan": {
+        "role": "hook",
+        "purpose": "On screen: Pull a card. It's asking you something.",
+        "visualBrief": "A fan of card backs swaying under the hook line"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.0,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-1.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-2",
+      "type": "code",
+      "plan": {
+        "role": "setup",
+        "purpose": "On screen: your card",
+        "visualBrief": "The middle card lifts out of the fan with a gold glow"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 2.6,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-2.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-3",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "purpose": "On screen: Five of Cups",
+        "visualBrief": "The card turns over: the real Five of Cups"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.2,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-3.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-4",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "purpose": "On screen: it asks you · What loss am I still mourning?",
+        "visualBrief": "Small card on top, its question below"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-4.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-5",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "purpose": "On screen: Two cups are still standing behind you.",
+        "visualBrief": "Zoom into the two standing cups, gold glow"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.6,
+      "motion": {
+        "transition": "zoomThrough",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-5.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-6",
+      "type": "code",
+      "plan": {
+        "role": "payoff",
+        "purpose": "On screen: Not a prediction. A mirror.",
+        "visualBrief": "Cream scene, the line alone"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "flash",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-6.tsx"
+      }
+    },
+    {
+      "id": "reflect-c-mirror-7",
+      "type": "code",
+      "plan": {
+        "role": "cta",
+        "purpose": "On screen: draw yours · Reflect · Reflect. Ask. Listen.",
+        "visualBrief": "Card back glowing, the Reflect wordmark"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-c-mirror/scene-7.tsx"
+      }
+    }
+  ],
+  "audioClips": [
+    {
+      "id": "sfx-reflect-c-mirror-2-0",
+      "sfxId": "soft-whoosh",
+      "from": 96,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-c-mirror-3-0",
+      "sfxId": "paper-slide",
+      "from": 174,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-c-mirror-3-1",
+      "sfxId": "bloom",
+      "from": 195,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-c-mirror-5-0",
+      "sfxId": "riser-2",
+      "from": 426,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-c-mirror-7-0",
+      "sfxId": "bloom",
+      "from": 651,
+      "volume": 0.35,
+      "lane": 1
+    }
+  ],
+  "captions": {
+    "enabled": false
+  }
+}

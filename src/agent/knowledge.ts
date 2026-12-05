@@ -4,6 +4,7 @@ import {
   type AnalysisVocabularyField,
 } from "../knowledge/analysisVocabulary";
 import { backgroundIdSchema, richTextFontSchema } from "../schema/capabilities";
+import { visualStyleId } from "./visualStyles";
 
 // The knowledge base (knowledge/): what the analysis of real videos taught,
 // written in TikMaker's own words so the agent can only pick what TikMaker can
@@ -63,6 +64,9 @@ export const workspaceSchema = z
     // on a question): true for every video of the channel, so every prompt
     // gets them.
     facts: z.array(z.string().min(1)).optional(),
+    // The visual style the channel's videos are made in by default
+    // (src/agent/visualStyles.ts); the form starts on it.
+    visualStyle: visualStyleId.optional(),
   })
   .strict();
 

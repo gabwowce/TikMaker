@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "the-fool",
+    "name": "The Fool",
+    "arcana": "major",
+    "number": 0,
+    "keywords": [
+      "beginnings",
+      "innocence",
+      "spontaneity",
+      "free spirit",
+      "leap of faith"
+    ],
+    "upright": "A leap into the unknown with trust and openness.",
+    "reversed": "Hesitation or recklessness blocking a new beginning.",
+    "questions": [
+      "What new beginning am I resisting or rushing toward?",
+      "Where might more trust—or more caution—serve me?",
+      "What would I do if I weren't afraid of looking foolish?"
+    ],
+    "image": "/assets/reflect/cards/the-fool.jpg"
+  },
+  {
+    "id": "the-magician",
+    "name": "The Magician",
+    "arcana": "major",
+    "number": 1,
+    "keywords": [
+      "manifestation",
+      "resourcefulness",
+      "power",
+      "skill",
+      "concentration"
+    ],
+    "upright": "You have all the tools you need to create what you desire.",
+    "reversed": "Untapped potential or scattered energy preventing manifestation.",
+    "questions": [
+      "What resources do I already have that I'm overlooking?",
+      "Where am I scattering my energy instead of focusing it?",
+      "How might I be getting in my own way?"
+    ],
+    "image": "/assets/reflect/cards/the-magician.jpg"
+  },
+  {
+    "id": "the-high-priestess",
+    "name": "The High Priestess",
+    "arcana": "major",
+    "number": 2,
+    "keywords": [
+      "intuition",
+      "mystery",
+      "inner knowledge",
+      "stillness",
+      "the unconscious"
+    ],
+    "upright": "Trust your inner wisdom and the knowledge that comes from stillness.",
+    "reversed": "Disconnection from intuition or secrets that need acknowledgment.",
+    "questions": [
+      "What do I know deep down that I'm not acknowledging?",
+      "When did I last create space for silence and reflection?",
+      "What might I discover if I stopped seeking answers externally?"
+    ],
+    "image": "/assets/reflect/cards/the-high-priestess.jpg"
+  },
+  {
+    "id": "the-empress",
+    "name": "The Empress",
+    "arcana": "major",
+    "number": 3,
+    "keywords": [
+      "abundance",
+      "nurturing",
+      "creativity",
+      "nature",
+      "fertility"
+    ],
+    "upright": "A time of growth, creativity, and nurturing what matters.",
+    "reversed": "Creative blocks or neglect of self-care and growth.",
+    "questions": [
+      "What am I nurturing, and what needs more attention?",
+      "How well am I caring for my physical and emotional needs?",
+      "Where might I be blocking natural creative expression?"
+    ],
+    "image": "/assets/reflect/cards/the-empress.jpg"
+  },
+  {
+    "id": "the-emperor",
+    "name": "The Emperor",
+    "arcana": "major",
+    "number": 4,
+    "keywords": [
+      "authority",
+      "structure",
+      "stability",
+      "leadership",
+      "discipline"
+    ],
+    "upright": "Building solid foundations through discipline and clear boundaries.",
+    "reversed": "Rigidity, control issues, or lack of structure causing problems.",
+    "questions": [
+      "Where do I need more structure or discipline in my life?",
+      "Am I being too controlling or not taking enough responsibility?",
+      "What does healthy authority look like in my situation?"
+    ],
+    "image": "/assets/reflect/cards/the-emperor.jpg"
+  },
+  {
+    "id": "the-hierophant",
+    "name": "The Hierophant",
+    "arcana": "major",
+    "number": 5,
+    "keywords": [
+      "tradition",
+      "guidance",
+      "institutions",
+      "beliefs",
+      "conformity"
+    ],
+    "upright": "Learning from established wisdom and finding meaning in shared beliefs.",
+    "reversed": "Questioning traditions or feeling constrained by convention.",
+    "questions": [
+      "Which traditions serve me, and which feel constraining?",
+      "What beliefs have I inherited that may need questioning?",
+      "Where might I benefit from guidance or mentorship?"
+    ],
+    "image": "/assets/reflect/cards/the-hierophant.jpg"
+  },
+  {
+    "id": "the-lovers",
+    "name": "The Lovers",
+    "arcana": "major",
+    "number": 6,
+    "keywords": [
+      "relationships",
+      "choices",
+      "alignment",
+      "values",
+      "harmony"
+    ],
+    "upright": "A meaningful choice about relationships or values—harmony through authenticity.",
+    "reversed": "Disharmony, misaligned values, or difficult relationship dynamics.",
+    "questions": [
+      "Are my relationships reflecting my authentic values?",
+      "What choice am I avoiding or struggling to make?",
+      "Where is there disharmony that needs attention?"
+    ],
+    "image": "/assets/reflect/cards/the-lovers.jpg"
+  },
+  {
+    "id": "the-chariot",
+    "name": "The Chariot",
+    "arcana": "major",
+    "number": 7,
+    "keywords": [
+      "determination",
+      "willpower",
+      "success",
+      "direction",
+      "control"
+    ],
+    "upright": "Moving forward with determination and focused willpower.",
+    "reversed": "Lack of direction, loss of control, or obstacles blocking progress.",
+    "questions": [
+      "What competing forces do I need to harness?",
+      "Is my determination focused or scattered?",
+      "What's blocking my forward movement?"
+    ],
+    "image": "/assets/reflect/cards/the-chariot.jpg"
+  },
+  {
+    "id": "strength",
+    "name": "Strength",
+    "arcana": "major",
+    "number": 8,
+    "keywords": [
+      "courage",
+      "patience",
+      "compassion",
+      "inner strength",
+      "gentle power"
+    ],
+    "upright": "True strength through gentleness, patience, and compassionate self-mastery.",
+    "reversed": "Self-doubt, raw emotion, or inner conflict undermining your power.",
+    "questions": [
+      "Where might gentleness be more effective than force?",
+      "What fears am I ready to face with quiet courage?",
+      "How can I show myself more compassion right now?"
+    ],
+    "image": "/assets/reflect/cards/strength.jpg"
+  },
+  {
+    "id": "the-hermit",
+    "name": "The Hermit",
+    "arcana": "major",
+    "number": 9,
+    "keywords": [
+      "introspection",
+      "solitude",
+      "guidance",
+      "wisdom",
+      "soul-searching"
+    ],
+    "upright": "A time for withdrawal, reflection, and seeking inner wisdom.",
+    "reversed": "Isolation becoming unhealthy, or avoiding necessary reflection.",
+    "questions": [
+      "What might I discover if I spent more time in reflection?",
+      "Am I isolating out of wisdom or avoidance?",
+      "What inner wisdom am I not acknowledging?"
+    ],
+    "image": "/assets/reflect/cards/the-hermit.jpg"
+  },
+  {
+    "id": "wheel-of-fortune",
+    "name": "Wheel of Fortune",
+    "arcana": "major",
+    "number": 10,
+    "keywords": [
+      "change",
+      "cycles",
+      "fate",
+      "turning points",
+      "luck"
+    ],
+    "upright": "Life moves in cycles—change is coming, embrace the turning wheel.",
+    "reversed": "Resistance to change, bad luck, or feeling stuck in cycles.",
+    "questions": [
+      "What cycles in my life are ready to shift?",
+      "Am I resisting changes that are ultimately positive?",
+      "How can I work with change rather than against it?"
+    ],
+    "image": "/assets/reflect/cards/wheel-of-fortune.jpg"
+  },
+  {
+    "id": "justice",
+    "name": "Justice",
+    "arcana": "major",
+    "number": 11,
+    "keywords": [
+      "fairness",
+      "truth",
+      "cause and effect",
+      "accountability",
+      "clarity"
+    ],
+    "upright": "Truth and fairness guide the way—actions have consequences.",
+    "reversed": "Unfairness, dishonesty, or avoiding accountability.",
+    "questions": [
+      "What truth am I avoiding or need to acknowledge?",
+      "Where do I need to take more responsibility?",
+      "Is there a decision I need to make with clearer judgment?"
+    ],
+    "image": "/assets/reflect/cards/justice.jpg"
+  },
+  {
+    "id": "the-hanged-man",
+    "name": "The Hanged Man",
+    "arcana": "major",
+    "number": 12,
+    "keywords": [
+      "pause",
+      "surrender",
+      "new perspective",
+      "sacrifice",
+      "letting go"
+    ],
+    "upright": "Pause and surrender—a shift in perspective reveals what action cannot.",
+    "reversed": "Unnecessary sacrifice, stalling, or resistance to needed perspective shifts.",
+    "questions": [
+      "What might I see if I looked at this situation completely differently?",
+      "Am I pausing productively or just stalling?",
+      "What am I resisting surrendering?"
+    ],
+    "image": "/assets/reflect/cards/the-hanged-man.jpg"
+  },
+  {
+    "id": "death",
+    "name": "Death",
+    "arcana": "major",
+    "number": 13,
+    "keywords": [
+      "endings",
+      "transformation",
+      "transition",
+      "release",
+      "change"
+    ],
+    "upright": "An ending that makes way for transformation—release the old to embrace the new.",
+    "reversed": "Resistance to necessary endings or fear of change blocking transformation.",
+    "questions": [
+      "What needs to end in my life for something new to begin?",
+      "What am I afraid to let go of?",
+      "How am I resisting a transformation that's already underway?"
+    ],
+    "image": "/assets/reflect/cards/death.jpg"
+  },
+  {
+    "id": "temperance",
+    "name": "Temperance",
+    "arcana": "major",
+    "number": 14,
+    "keywords": [
+      "balance",
+      "moderation",
+      "patience",
+      "harmony",
+      "integration"
+    ],
+    "upright": "Finding balance through patience, moderation, and integrating opposites.",
+    "reversed": "Imbalance, excess, or lack of harmony disrupting your life.",
+    "questions": [
+      "Where in my life is balance lacking?",
+      "What opposing forces need integration?",
+      "Am I being patient enough with this process?"
+    ],
+    "image": "/assets/reflect/cards/temperance.jpg"
+  },
+  {
+    "id": "the-devil",
+    "name": "The Devil",
+    "arcana": "major",
+    "number": 15,
+    "keywords": [
+      "shadow",
+      "attachment",
+      "bondage",
+      "materialism",
+      "temptation"
+    ],
+    "upright": "Examine what binds you—the chains we wear are often of our own making.",
+    "reversed": "Breaking free from attachments or beginning to face shadow aspects.",
+    "questions": [
+      "What am I attached to that may not be serving me?",
+      "What shadow aspects of myself need acknowledgment?",
+      "Where have I given away my power?"
+    ],
+    "image": "/assets/reflect/cards/the-devil.jpg"
+  },
+  {
+    "id": "the-tower",
+    "name": "The Tower",
+    "arcana": "major",
+    "number": 16,
+    "keywords": [
+      "upheaval",
+      "sudden change",
+      "revelation",
+      "awakening",
+      "destruction"
+    ],
+    "upright": "Sudden disruption clears away false structures—truth emerges through upheaval.",
+    "reversed": "Avoiding necessary change, fear of disruption, or prolonging the inevitable.",
+    "questions": [
+      "What structures in my life are built on shaky foundations?",
+      "What truth am I avoiding that might feel disruptive?",
+      "How might current upheaval be serving my growth?"
+    ],
+    "image": "/assets/reflect/cards/the-tower.jpg"
+  },
+  {
+    "id": "the-star",
+    "name": "The Star",
+    "arcana": "major",
+    "number": 17,
+    "keywords": [
+      "hope",
+      "faith",
+      "renewal",
+      "serenity",
+      "inspiration"
+    ],
+    "upright": "A light in the darkness—hope, healing, and renewed faith are possible.",
+    "reversed": "Despair, loss of faith, or disconnection from hope and inspiration.",
+    "questions": [
+      "What gives me hope, even in difficult times?",
+      "How might I reconnect with inspiration?",
+      "What healing is available to me right now?"
+    ],
+    "image": "/assets/reflect/cards/the-star.jpg"
+  },
+  {
+    "id": "the-moon",
+    "name": "The Moon",
+    "arcana": "major",
+    "number": 18,
+    "keywords": [
+      "illusion",
+      "fear",
+      "subconscious",
+      "intuition",
+      "uncertainty"
+    ],
+    "upright": "Not everything is as it appears—navigate uncertainty by trusting deeper instincts.",
+    "reversed": "Confusion lifting, repressed fears surfacing, or illusions being dispelled.",
+    "questions": [
+      "What fears or anxieties am I not fully acknowledging?",
+      "Where might I be deceiving myself or being deceived?",
+      "What is my intuition telling me that my mind resists?"
+    ],
+    "image": "/assets/reflect/cards/the-moon.jpg"
+  },
+  {
+    "id": "the-sun",
+    "name": "The Sun",
+    "arcana": "major",
+    "number": 19,
+    "keywords": [
+      "joy",
+      "success",
+      "vitality",
+      "clarity",
+      "positivity"
+    ],
+    "upright": "Clarity, warmth, and joy—a time of optimism and authentic expression.",
+    "reversed": "Temporary setbacks, dampened enthusiasm, or difficulty accessing joy.",
+    "questions": [
+      "What brings me genuine joy and vitality?",
+      "Where am I dimming my own light?",
+      "How can I express myself more authentically?"
+    ],
+    "image": "/assets/reflect/cards/the-sun.jpg"
+  },
+  {
+    "id": "judgement",
+    "name": "Judgement",
+    "arcana": "major",
+    "number": 20,
+    "keywords": [
+      "reflection",
+      "reckoning",
+      "awakening",
+      "renewal",
+      "calling"
+    ],
+    "upright": "A call to rise to your higher purpose—honest self-evaluation leads to renewal.",
+    "reversed": "Self-doubt, ignoring a calling, or harsh self-judgment blocking renewal.",
+    "questions": [
+      "What is calling me that I might be ignoring?",
+      "Where do I need to make peace with my past?",
+      "Am I being too harsh or too lenient in my self-evaluation?"
+    ],
+    "image": "/assets/reflect/cards/judgement.jpg"
+  },
+  {
+    "id": "the-world",
+    "name": "The World",
+    "arcana": "major",
+    "number": 21,
+    "keywords": [
+      "completion",
+      "integration",
+      "accomplishment",
+      "wholeness",
+      "fulfillment"
+    ],
+    "upright": "A cycle completed—celebration of accomplishment and the beginning of a new chapter.",
+    "reversed": "Incompletion, shortcuts, or delays in reaching a sense of fulfillment.",
+    "questions": [
+      "What cycle in my life is completing or ready to complete?",
+      "What have I accomplished that I haven't fully acknowledged?",
+      "What remains unfinished that needs attention?"
+    ],
+    "image": "/assets/reflect/cards/the-world.jpg"
+  },
+  {
+    "id": "ace-of-wands",
+    "name": "Ace of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "ace",
+    "keywords": [
+      "inspiration",
+      "new beginnings",
+      "potential",
+      "creativity",
+      "spark"
+    ],
+    "upright": "A spark of inspiration and creative potential emerges.",
+    "reversed": "Creative blocks, delays, or misdirected energy.",
+    "questions": [
+      "What new creative possibility is trying to emerge?",
+      "How can I nurture this spark into something bigger?"
+    ],
+    "image": "/assets/reflect/cards/ace-of-wands.jpg"
+  },
+  {
+    "id": "two-of-wands",
+    "name": "Two of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "two",
+    "keywords": [
+      "planning",
+      "future vision",
+      "decisions",
+      "discovery",
+      "direction"
+    ],
+    "upright": "Planning your next steps and envisioning future possibilities.",
+    "reversed": "Fear of the unknown, poor planning, or staying in your comfort zone.",
+    "questions": [
+      "What future am I envisioning for myself?",
+      "What's holding me back from taking the next step?"
+    ],
+    "image": "/assets/reflect/cards/two-of-wands.jpg"
+  },
+  {
+    "id": "three-of-wands",
+    "name": "Three of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "three",
+    "keywords": [
+      "expansion",
+      "foresight",
+      "progress",
+      "exploration",
+      "momentum"
+    ],
+    "upright": "Your plans are taking shape—expansion and progress are underway.",
+    "reversed": "Delays in plans, frustration with progress, or obstacles to expansion.",
+    "questions": [
+      "How are my plans progressing, and what adjustments might help?",
+      "What new horizons am I ready to explore?"
+    ],
+    "image": "/assets/reflect/cards/three-of-wands.jpg"
+  },
+  {
+    "id": "four-of-wands",
+    "name": "Four of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "four",
+    "keywords": [
+      "celebration",
+      "homecoming",
+      "harmony",
+      "community",
+      "milestone"
+    ],
+    "upright": "A celebration of achievement, harmony, and community.",
+    "reversed": "Lack of harmony, feeling unwelcome, or incomplete celebrations.",
+    "questions": [
+      "What achievements deserve celebration?",
+      "Where do I feel most at home and welcomed?"
+    ],
+    "image": "/assets/reflect/cards/four-of-wands.jpg"
+  },
+  {
+    "id": "five-of-wands",
+    "name": "Five of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "five",
+    "keywords": [
+      "conflict",
+      "competition",
+      "tension",
+      "disagreement",
+      "struggle"
+    ],
+    "upright": "Healthy competition or conflict that leads to growth.",
+    "reversed": "Avoiding conflict, internal struggle, or competition turning destructive.",
+    "questions": [
+      "What conflicts am I avoiding that need addressing?",
+      "Is this competition helping or hindering my growth?"
+    ],
+    "image": "/assets/reflect/cards/five-of-wands.jpg"
+  },
+  {
+    "id": "six-of-wands",
+    "name": "Six of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "six",
+    "keywords": [
+      "victory",
+      "recognition",
+      "success",
+      "confidence",
+      "acclaim"
+    ],
+    "upright": "Public recognition and success—your efforts are being celebrated.",
+    "reversed": "Lack of recognition, self-doubt despite success, or ego problems.",
+    "questions": [
+      "What successes am I not fully owning?",
+      "How do I handle recognition—with grace or discomfort?"
+    ],
+    "image": "/assets/reflect/cards/six-of-wands.jpg"
+  },
+  {
+    "id": "seven-of-wands",
+    "name": "Seven of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "seven",
+    "keywords": [
+      "defense",
+      "perseverance",
+      "standing ground",
+      "challenge",
+      "courage"
+    ],
+    "upright": "Standing your ground against challenges—courage in defense of your position.",
+    "reversed": "Feeling overwhelmed, giving up too easily, or fighting the wrong battles.",
+    "questions": [
+      "What am I defending, and is it worth the fight?",
+      "Where do I need to stand firmer?"
+    ],
+    "image": "/assets/reflect/cards/seven-of-wands.jpg"
+  },
+  {
+    "id": "eight-of-wands",
+    "name": "Eight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "eight",
+    "keywords": [
+      "speed",
+      "movement",
+      "swift action",
+      "progress",
+      "momentum"
+    ],
+    "upright": "Rapid movement and swift progress—things are happening quickly.",
+    "reversed": "Delays, frustration with pace, or scattered energy.",
+    "questions": [
+      "How can I best work with the current pace of events?",
+      "What delays am I experiencing, and how might I address them?"
+    ],
+    "image": "/assets/reflect/cards/eight-of-wands.jpg"
+  },
+  {
+    "id": "nine-of-wands",
+    "name": "Nine of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "nine",
+    "keywords": [
+      "resilience",
+      "persistence",
+      "boundaries",
+      "last stand",
+      "courage"
+    ],
+    "upright": "Resilience after challenges—one last push toward your goal.",
+    "reversed": "Exhaustion, paranoia, or struggling to keep going.",
+    "questions": [
+      "What reserves of strength can I draw on?",
+      "Do I need to push through or take a rest?"
+    ],
+    "image": "/assets/reflect/cards/nine-of-wands.jpg"
+  },
+  {
+    "id": "ten-of-wands",
+    "name": "Ten of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "ten",
+    "keywords": [
+      "burden",
+      "responsibility",
+      "hard work",
+      "overwhelm",
+      "duty"
+    ],
+    "upright": "Carrying a heavy burden—the weight of responsibility or overcommitment.",
+    "reversed": "Learning to delegate, releasing burdens, or avoiding responsibility.",
+    "questions": [
+      "What burdens am I carrying that aren't mine to bear?",
+      "How might I delegate or release some responsibility?"
+    ],
+    "image": "/assets/reflect/cards/ten-of-wands.jpg"
+  },
+  {
+    "id": "page-of-wands",
+    "name": "Page of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "page",
+    "keywords": [
+      "enthusiasm",
+      "exploration",
+      "discovery",
+      "free spirit",
+      "curiosity"
+    ],
+    "upright": "Youthful enthusiasm and the excitement of new creative ventures.",
+    "reversed": "Lack of direction, hasty decisions, or creative blocks.",
+    "questions": [
+      "What new adventure is calling to me?",
+      "How can I channel my enthusiasm more effectively?"
+    ],
+    "image": "/assets/reflect/cards/page-of-wands.jpg"
+  },
+  {
+    "id": "knight-of-wands",
+    "name": "Knight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "knight",
+    "keywords": [
+      "action",
+      "adventure",
+      "passion",
+      "impulsiveness",
+      "energy"
+    ],
+    "upright": "Bold action and passionate pursuit of your goals.",
+    "reversed": "Recklessness, frustration, or energy without direction.",
+    "questions": [
+      "Where do I need to take bolder action?",
+      "Am I acting with passion or recklessness?"
+    ],
+    "image": "/assets/reflect/cards/knight-of-wands.jpg"
+  },
+  {
+    "id": "queen-of-wands",
+    "name": "Queen of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "queen",
+    "keywords": [
+      "confidence",
+      "independence",
+      "warmth",
+      "determination",
+      "vibrancy"
+    ],
+    "upright": "Confident leadership and magnetic warmth that inspires others.",
+    "reversed": "Self-doubt, jealousy, or demanding behavior.",
+    "questions": [
+      "How can I lead with both confidence and warmth?",
+      "Where might insecurity be affecting my behavior?"
+    ],
+    "image": "/assets/reflect/cards/queen-of-wands.jpg"
+  },
+  {
+    "id": "king-of-wands",
+    "name": "King of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": "king",
+    "keywords": [
+      "leadership",
+      "vision",
+      "entrepreneur",
+      "honor",
+      "bold action"
+    ],
+    "upright": "Visionary leadership and the courage to pursue big goals.",
+    "reversed": "Tyrannical leadership, setting unrealistic expectations, or losing vision.",
+    "questions": [
+      "What vision am I called to lead toward?",
+      "Am I inspiring others or trying to control them?"
+    ],
+    "image": "/assets/reflect/cards/king-of-wands.jpg"
+  },
+  {
+    "id": "ace-of-cups",
+    "name": "Ace of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "ace",
+    "keywords": [
+      "love",
+      "new feelings",
+      "emotional awakening",
+      "intuition",
+      "compassion"
+    ],
+    "upright": "An outpouring of love and emotional new beginnings.",
+    "reversed": "Emotional blocks, repressed feelings, or love withheld.",
+    "questions": [
+      "What new emotional experience is emerging for me?",
+      "How open am I to giving and receiving love?"
+    ],
+    "image": "/assets/reflect/cards/ace-of-cups.jpg"
+  },
+  {
+    "id": "two-of-cups",
+    "name": "Two of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "two",
+    "keywords": [
+      "partnership",
+      "connection",
+      "mutual attraction",
+      "unity",
+      "respect"
+    ],
+    "upright": "Deep connection and partnership based on mutual respect.",
+    "reversed": "Imbalance in relationships, disconnection, or broken bonds.",
+    "questions": [
+      "Which relationships in my life feel truly balanced?",
+      "How can I deepen my connections with others?"
+    ],
+    "image": "/assets/reflect/cards/two-of-cups.jpg"
+  },
+  {
+    "id": "three-of-cups",
+    "name": "Three of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "three",
+    "keywords": [
+      "celebration",
+      "friendship",
+      "community",
+      "joy",
+      "gathering"
+    ],
+    "upright": "Joyful celebration with friends and community.",
+    "reversed": "Isolation, gossip, or overindulgence in social situations.",
+    "questions": [
+      "How am I celebrating life with others?",
+      "What friendships need more attention?"
+    ],
+    "image": "/assets/reflect/cards/three-of-cups.jpg"
+  },
+  {
+    "id": "four-of-cups",
+    "name": "Four of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "four",
+    "keywords": [
+      "contemplation",
+      "apathy",
+      "reevaluation",
+      "discontent",
+      "meditation"
+    ],
+    "upright": "Contemplation and possible disconnection from available opportunities.",
+    "reversed": "Emerging from apathy, renewed motivation, or seizing opportunities.",
+    "questions": [
+      "What opportunities might I be overlooking?",
+      "Is my introspection serving me or holding me back?"
+    ],
+    "image": "/assets/reflect/cards/four-of-cups.jpg"
+  },
+  {
+    "id": "five-of-cups",
+    "name": "Five of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "five",
+    "keywords": [
+      "grief",
+      "loss",
+      "regret",
+      "disappointment",
+      "mourning"
+    ],
+    "upright": "Grief over loss while overlooking what remains.",
+    "reversed": "Acceptance, moving on from grief, or finding unexpected sources of comfort.",
+    "questions": [
+      "What loss am I still mourning?",
+      "What blessings might I be overlooking in my grief?"
+    ],
+    "image": "/assets/reflect/cards/five-of-cups.jpg"
+  },
+  {
+    "id": "six-of-cups",
+    "name": "Six of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "six",
+    "keywords": [
+      "nostalgia",
+      "innocence",
+      "childhood",
+      "reunion",
+      "memories"
+    ],
+    "upright": "Sweet nostalgia and the comfort of cherished memories.",
+    "reversed": "Living in the past, stuck in childhood patterns, or nostalgia becoming unhealthy.",
+    "questions": [
+      "What past memories am I drawing comfort from?",
+      "Am I using nostalgia to avoid the present?"
+    ],
+    "image": "/assets/reflect/cards/six-of-cups.jpg"
+  },
+  {
+    "id": "seven-of-cups",
+    "name": "Seven of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "seven",
+    "keywords": [
+      "choices",
+      "fantasy",
+      "illusion",
+      "wishful thinking",
+      "options"
+    ],
+    "upright": "Many choices and possibilities—but beware of illusions.",
+    "reversed": "Clarity emerging, making a choice, or being overwhelmed by options.",
+    "questions": [
+      "Which of my dreams are realistic and which are fantasies?",
+      "What decision have I been avoiding?"
+    ],
+    "image": "/assets/reflect/cards/seven-of-cups.jpg"
+  },
+  {
+    "id": "eight-of-cups",
+    "name": "Eight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "eight",
+    "keywords": [
+      "departure",
+      "walking away",
+      "seeking truth",
+      "disappointment",
+      "journey"
+    ],
+    "upright": "Walking away from what no longer fulfills you to seek something deeper.",
+    "reversed": "Fear of leaving, aimless wandering, or avoiding necessary departure.",
+    "questions": [
+      "What am I staying in despite knowing it no longer serves me?",
+      "What deeper truth am I seeking?"
+    ],
+    "image": "/assets/reflect/cards/eight-of-cups.jpg"
+  },
+  {
+    "id": "nine-of-cups",
+    "name": "Nine of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "nine",
+    "keywords": [
+      "satisfaction",
+      "contentment",
+      "wish fulfillment",
+      "gratitude",
+      "pleasure"
+    ],
+    "upright": "Deep satisfaction and wishes fulfilled—a time of contentment.",
+    "reversed": "Dissatisfaction despite having what you wanted, or inner emptiness.",
+    "questions": [
+      "What am I truly grateful for right now?",
+      "Am I appreciating what I have?"
+    ],
+    "image": "/assets/reflect/cards/nine-of-cups.jpg"
+  },
+  {
+    "id": "ten-of-cups",
+    "name": "Ten of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "ten",
+    "keywords": [
+      "harmony",
+      "family",
+      "emotional fulfillment",
+      "happiness",
+      "alignment"
+    ],
+    "upright": "Complete emotional fulfillment and harmonious relationships.",
+    "reversed": "Family discord, broken dreams, or disconnection from loved ones.",
+    "questions": [
+      "What does emotional fulfillment truly look like for me?",
+      "How can I create more harmony in my relationships?"
+    ],
+    "image": "/assets/reflect/cards/ten-of-cups.jpg"
+  },
+  {
+    "id": "page-of-cups",
+    "name": "Page of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "page",
+    "keywords": [
+      "creativity",
+      "intuition",
+      "sensitivity",
+      "dreamer",
+      "messages"
+    ],
+    "upright": "Creative inspiration and emotional openness—a dreamer's spirit.",
+    "reversed": "Emotional immaturity, creative blocks, or escapism through fantasy.",
+    "questions": [
+      "What creative or intuitive message am I receiving?",
+      "How can I balance imagination with reality?"
+    ],
+    "image": "/assets/reflect/cards/page-of-cups.jpg"
+  },
+  {
+    "id": "knight-of-cups",
+    "name": "Knight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "knight",
+    "keywords": [
+      "romance",
+      "charm",
+      "imagination",
+      "idealism",
+      "beauty"
+    ],
+    "upright": "Following your heart and pursuing dreams with romantic idealism.",
+    "reversed": "Unrealistic expectations, moodiness, or disappointment in love.",
+    "questions": [
+      "What dream am I being called to pursue?",
+      "Are my expectations realistic?"
+    ],
+    "image": "/assets/reflect/cards/knight-of-cups.jpg"
+  },
+  {
+    "id": "queen-of-cups",
+    "name": "Queen of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "queen",
+    "keywords": [
+      "compassion",
+      "intuition",
+      "emotional depth",
+      "nurturing",
+      "calm"
+    ],
+    "upright": "Deep emotional wisdom and nurturing compassion for self and others.",
+    "reversed": "Emotional overwhelm, codependency, or disconnection from feelings.",
+    "questions": [
+      "How can I trust my emotional wisdom more?",
+      "Am I nurturing others at the expense of myself?"
+    ],
+    "image": "/assets/reflect/cards/queen-of-cups.jpg"
+  },
+  {
+    "id": "king-of-cups",
+    "name": "King of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": "king",
+    "keywords": [
+      "emotional balance",
+      "diplomacy",
+      "compassion",
+      "calm",
+      "mastery"
+    ],
+    "upright": "Mastery of emotions—leading with calm wisdom and compassionate presence.",
+    "reversed": "Emotional manipulation, volatility, or suppression of feelings.",
+    "questions": [
+      "How well am I managing my emotional responses?",
+      "Am I expressing or suppressing my true feelings?"
+    ],
+    "image": "/assets/reflect/cards/king-of-cups.jpg"
+  },
+  {
+    "id": "ace-of-swords",
+    "name": "Ace of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "ace",
+    "keywords": [
+      "clarity",
+      "breakthrough",
+      "truth",
+      "mental clarity",
+      "new ideas"
+    ],
+    "upright": "A breakthrough of clarity and the power of truth.",
+    "reversed": "Confusion, miscommunication, or using intellect destructively.",
+    "questions": [
+      "What truth is becoming clear to me?",
+      "How am I using—or misusing—my mental power?"
+    ],
+    "image": "/assets/reflect/cards/ace-of-swords.jpg"
+  },
+  {
+    "id": "two-of-swords",
+    "name": "Two of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "two",
+    "keywords": [
+      "indecision",
+      "stalemate",
+      "denial",
+      "blocked emotions",
+      "difficult choice"
+    ],
+    "upright": "A difficult decision requiring you to face what you'd rather not see.",
+    "reversed": "Information coming to light, making a decision, or overwhelm from too much information.",
+    "questions": [
+      "What decision am I avoiding?",
+      "What am I refusing to see?"
+    ],
+    "image": "/assets/reflect/cards/two-of-swords.jpg"
+  },
+  {
+    "id": "three-of-swords",
+    "name": "Three of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "three",
+    "keywords": [
+      "heartbreak",
+      "grief",
+      "sorrow",
+      "painful truth",
+      "betrayal"
+    ],
+    "upright": "Heartbreak and the pain of confronting difficult truths.",
+    "reversed": "Healing from heartbreak, releasing pain, or suppressed grief.",
+    "questions": [
+      "What pain am I carrying that needs acknowledgment?",
+      "Am I allowing myself to grieve, or am I suppressing it?"
+    ],
+    "image": "/assets/reflect/cards/three-of-swords.jpg"
+  },
+  {
+    "id": "four-of-swords",
+    "name": "Four of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "four",
+    "keywords": [
+      "rest",
+      "recovery",
+      "contemplation",
+      "retreat",
+      "restoration"
+    ],
+    "upright": "A necessary period of rest, recovery, and mental restoration.",
+    "reversed": "Restlessness, burnout, or premature return to activity.",
+    "questions": [
+      "What rest does my mind or body need?",
+      "Am I resisting or rushing necessary recovery?"
+    ],
+    "image": "/assets/reflect/cards/four-of-swords.jpg"
+  },
+  {
+    "id": "five-of-swords",
+    "name": "Five of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "five",
+    "keywords": [
+      "conflict",
+      "defeat",
+      "hollow victory",
+      "betrayal",
+      "loss"
+    ],
+    "upright": "Conflict where winning comes at too high a cost.",
+    "reversed": "Reconciliation after conflict, learning from defeat, or ongoing resentment.",
+    "questions": [
+      "What am I fighting for, and is it worth the cost?",
+      "What conflicts need resolution or release?"
+    ],
+    "image": "/assets/reflect/cards/five-of-swords.jpg"
+  },
+  {
+    "id": "six-of-swords",
+    "name": "Six of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "six",
+    "keywords": [
+      "transition",
+      "moving on",
+      "leaving behind",
+      "travel",
+      "healing"
+    ],
+    "upright": "Moving toward calmer waters—transition away from difficulty.",
+    "reversed": "Difficulty moving on, resistance to necessary change, or returning to old patterns.",
+    "questions": [
+      "What difficult situation am I ready to leave behind?",
+      "What's preventing me from moving toward calmer waters?"
+    ],
+    "image": "/assets/reflect/cards/six-of-swords.jpg"
+  },
+  {
+    "id": "seven-of-swords",
+    "name": "Seven of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "seven",
+    "keywords": [
+      "deception",
+      "strategy",
+      "stealth",
+      "cunning",
+      "getting away with something"
+    ],
+    "upright": "Strategy and cunning—but watch for deception, yours or others'.",
+    "reversed": "Deception discovered, coming clean, or failed schemes.",
+    "questions": [
+      "Where might I be deceiving myself or others?",
+      "Is my strategy ethical, or am I taking shortcuts?"
+    ],
+    "image": "/assets/reflect/cards/seven-of-swords.jpg"
+  },
+  {
+    "id": "eight-of-swords",
+    "name": "Eight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "eight",
+    "keywords": [
+      "restriction",
+      "victim mentality",
+      "self-imposed limitations",
+      "trapped",
+      "fear"
+    ],
+    "upright": "Feeling trapped by circumstances, often more than is really true.",
+    "reversed": "Breaking free from limitations, seeing options, or temporary relief.",
+    "questions": [
+      "What limitations might I be imposing on myself?",
+      "What options am I not seeing because of fear?"
+    ],
+    "image": "/assets/reflect/cards/eight-of-swords.jpg"
+  },
+  {
+    "id": "nine-of-swords",
+    "name": "Nine of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "nine",
+    "keywords": [
+      "anxiety",
+      "worry",
+      "nightmares",
+      "despair",
+      "fear"
+    ],
+    "upright": "Anxiety and worry that weighs heavily, often in the dark hours.",
+    "reversed": "Anxiety beginning to ease, reaching out for help, or learning to manage worry.",
+    "questions": [
+      "What worries are keeping me up at night?",
+      "How much of my fear is based on reality versus imagination?"
+    ],
+    "image": "/assets/reflect/cards/nine-of-swords.jpg"
+  },
+  {
+    "id": "ten-of-swords",
+    "name": "Ten of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "ten",
+    "keywords": [
+      "ending",
+      "rock bottom",
+      "betrayal",
+      "loss",
+      "painful endings"
+    ],
+    "upright": "A painful ending—but also the promise that the worst is over.",
+    "reversed": "Recovery beginning, surviving the worst, or refusing to let go of pain.",
+    "questions": [
+      "What painful ending am I facing or recovering from?",
+      "Can I see that this ending might make space for new beginnings?"
+    ],
+    "image": "/assets/reflect/cards/ten-of-swords.jpg"
+  },
+  {
+    "id": "page-of-swords",
+    "name": "Page of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "page",
+    "keywords": [
+      "curiosity",
+      "restlessness",
+      "mental energy",
+      "vigilance",
+      "new ideas"
+    ],
+    "upright": "Mental curiosity and the eager energy of new ideas.",
+    "reversed": "Scattered thinking, gossip, or using words carelessly.",
+    "questions": [
+      "What am I curious about learning or understanding?",
+      "Am I using my words and ideas constructively?"
+    ],
+    "image": "/assets/reflect/cards/page-of-swords.jpg"
+  },
+  {
+    "id": "knight-of-swords",
+    "name": "Knight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "knight",
+    "keywords": [
+      "action",
+      "ambition",
+      "drive",
+      "assertiveness",
+      "speed"
+    ],
+    "upright": "Swift action and determined pursuit of truth or goals.",
+    "reversed": "Recklessness, impatience, or scattered direction.",
+    "questions": [
+      "Where do I need to be more assertive?",
+      "Am I moving forward thoughtfully or recklessly?"
+    ],
+    "image": "/assets/reflect/cards/knight-of-swords.jpg"
+  },
+  {
+    "id": "queen-of-swords",
+    "name": "Queen of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "queen",
+    "keywords": [
+      "perception",
+      "clear boundaries",
+      "independence",
+      "honest communication",
+      "discernment"
+    ],
+    "upright": "Clear perception and the wisdom of healthy boundaries.",
+    "reversed": "Coldness, bitterness, or overly harsh judgment.",
+    "questions": [
+      "Where do I need clearer boundaries?",
+      "Am I being honest or harsh in my communication?"
+    ],
+    "image": "/assets/reflect/cards/queen-of-swords.jpg"
+  },
+  {
+    "id": "king-of-swords",
+    "name": "King of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": "king",
+    "keywords": [
+      "intellectual power",
+      "authority",
+      "truth",
+      "justice",
+      "clarity"
+    ],
+    "upright": "Mastery of the mind—clear thinking and ethical authority.",
+    "reversed": "Abuse of power, cold manipulation, or tyrannical thinking.",
+    "questions": [
+      "Where do I need to think more clearly or ethically?",
+      "Am I using my mental power wisely or manipulatively?"
+    ],
+    "image": "/assets/reflect/cards/king-of-swords.jpg"
+  },
+  {
+    "id": "ace-of-pentacles",
+    "name": "Ace of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "ace",
+    "keywords": [
+      "opportunity",
+      "prosperity",
+      "new venture",
+      "manifestation",
+      "abundance"
+    ],
+    "upright": "A new opportunity for material prosperity or practical accomplishment.",
+    "reversed": "Missed opportunities, poor planning, or financial setbacks.",
+    "questions": [
+      "What new opportunity is presenting itself?",
+      "Am I prepared to do the work to make this real?"
+    ],
+    "image": "/assets/reflect/cards/ace-of-pentacles.jpg"
+  },
+  {
+    "id": "two-of-pentacles",
+    "name": "Two of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "two",
+    "keywords": [
+      "balance",
+      "adaptability",
+      "juggling",
+      "flexibility",
+      "priorities"
+    ],
+    "upright": "Juggling multiple priorities with adaptability and grace.",
+    "reversed": "Overwhelm, poor time management, or dropping responsibilities.",
+    "questions": [
+      "How am I managing my competing priorities?",
+      "What might I need to let go of to create more balance?"
+    ],
+    "image": "/assets/reflect/cards/two-of-pentacles.jpg"
+  },
+  {
+    "id": "three-of-pentacles",
+    "name": "Three of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "three",
+    "keywords": [
+      "teamwork",
+      "collaboration",
+      "skill",
+      "implementation",
+      "craftsmanship"
+    ],
+    "upright": "Successful collaboration and the rewards of skilled work.",
+    "reversed": "Lack of teamwork, poor quality work, or skills going unrecognized.",
+    "questions": [
+      "How am I contributing my skills to collaborative efforts?",
+      "Is my work being recognized appropriately?"
+    ],
+    "image": "/assets/reflect/cards/three-of-pentacles.jpg"
+  },
+  {
+    "id": "four-of-pentacles",
+    "name": "Four of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "four",
+    "keywords": [
+      "security",
+      "control",
+      "conservation",
+      "possessiveness",
+      "stability"
+    ],
+    "upright": "Holding onto security, perhaps too tightly.",
+    "reversed": "Letting go of control, generosity, or financial instability.",
+    "questions": [
+      "What am I holding onto too tightly?",
+      "Is my desire for security limiting my growth?"
+    ],
+    "image": "/assets/reflect/cards/four-of-pentacles.jpg"
+  },
+  {
+    "id": "five-of-pentacles",
+    "name": "Five of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "five",
+    "keywords": [
+      "hardship",
+      "isolation",
+      "worry",
+      "insecurity",
+      "struggle"
+    ],
+    "upright": "Material or spiritual hardship—but help may be closer than you realize.",
+    "reversed": "Recovery from hardship, finding help, or end of isolation.",
+    "questions": [
+      "What help might be available that I haven't sought?",
+      "What would it take to ask for support?"
+    ],
+    "image": "/assets/reflect/cards/five-of-pentacles.jpg"
+  },
+  {
+    "id": "six-of-pentacles",
+    "name": "Six of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "six",
+    "keywords": [
+      "generosity",
+      "charity",
+      "sharing",
+      "fairness",
+      "reciprocity"
+    ],
+    "upright": "The flow of giving and receiving—generosity and fair exchange.",
+    "reversed": "Strings attached, unfair exchange, or imbalanced giving.",
+    "questions": [
+      "How is the flow of giving and receiving in my life?",
+      "Am I generous without strings attached?"
+    ],
+    "image": "/assets/reflect/cards/six-of-pentacles.jpg"
+  },
+  {
+    "id": "seven-of-pentacles",
+    "name": "Seven of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "seven",
+    "keywords": [
+      "assessment",
+      "patience",
+      "investment",
+      "waiting",
+      "evaluation"
+    ],
+    "upright": "Pausing to assess progress and consider whether your investment is paying off.",
+    "reversed": "Impatience with results, poor returns, or lack of planning.",
+    "questions": [
+      "What investments am I making, and are they paying off?",
+      "Do I need to continue cultivating, or is it time to change direction?"
+    ],
+    "image": "/assets/reflect/cards/seven-of-pentacles.jpg"
+  },
+  {
+    "id": "eight-of-pentacles",
+    "name": "Eight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "eight",
+    "keywords": [
+      "skill development",
+      "diligence",
+      "mastery",
+      "detail",
+      "craftsmanship"
+    ],
+    "upright": "Dedicated effort to develop skills and master your craft.",
+    "reversed": "Shortcuts, lack of focus, or wasted effort.",
+    "questions": [
+      "What skill am I developing through dedicated practice?",
+      "Am I taking shortcuts or doing the real work?"
+    ],
+    "image": "/assets/reflect/cards/eight-of-pentacles.jpg"
+  },
+  {
+    "id": "nine-of-pentacles",
+    "name": "Nine of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "nine",
+    "keywords": [
+      "abundance",
+      "self-sufficiency",
+      "luxury",
+      "accomplishment",
+      "independence"
+    ],
+    "upright": "Enjoying the fruits of your labor—self-sufficient abundance.",
+    "reversed": "Over-investment in work, superficial success, or financial setbacks.",
+    "questions": [
+      "What abundance have I created through my efforts?",
+      "Am I enjoying my success, or is work consuming my life?"
+    ],
+    "image": "/assets/reflect/cards/nine-of-pentacles.jpg"
+  },
+  {
+    "id": "ten-of-pentacles",
+    "name": "Ten of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "ten",
+    "keywords": [
+      "legacy",
+      "inheritance",
+      "family wealth",
+      "long-term success",
+      "tradition"
+    ],
+    "upright": "Lasting wealth and the security of family or legacy.",
+    "reversed": "Family financial issues, squandered inheritance, or focusing too much on material legacy.",
+    "questions": [
+      "What legacy am I building or receiving?",
+      "Is my focus on material security balanced with other values?"
+    ],
+    "image": "/assets/reflect/cards/ten-of-pentacles.jpg"
+  },
+  {
+    "id": "page-of-pentacles",
+    "name": "Page of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "page",
+    "keywords": [
+      "ambition",
+      "desire to learn",
+      "opportunity",
+      "planning",
+      "studiousness"
+    ],
+    "upright": "The beginning of a practical venture or new skill to learn.",
+    "reversed": "Lack of focus, procrastination, or missed opportunities.",
+    "questions": [
+      "What practical skill or opportunity is emerging for me?",
+      "Am I taking concrete steps toward my material goals?"
+    ],
+    "image": "/assets/reflect/cards/page-of-pentacles.jpg"
+  },
+  {
+    "id": "knight-of-pentacles",
+    "name": "Knight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "knight",
+    "keywords": [
+      "responsibility",
+      "routine",
+      "hard work",
+      "reliability",
+      "persistence"
+    ],
+    "upright": "Steady, reliable progress through dedicated work.",
+    "reversed": "Stubbornness, boredom, or stagnation from too much routine.",
+    "questions": [
+      "Where do I need more steadiness and dedication?",
+      "Is my routine supporting growth or creating stagnation?"
+    ],
+    "image": "/assets/reflect/cards/knight-of-pentacles.jpg"
+  },
+  {
+    "id": "queen-of-pentacles",
+    "name": "Queen of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "queen",
+    "keywords": [
+      "nurturing",
+      "abundance",
+      "practical wisdom",
+      "security",
+      "generosity"
+    ],
+    "upright": "Creating abundance through practical wisdom and generous nurturing.",
+    "reversed": "Neglecting self or others, financial insecurity, or material obsession.",
+    "questions": [
+      "How am I nurturing myself and others?",
+      "Is my relationship with material security healthy?"
+    ],
+    "image": "/assets/reflect/cards/queen-of-pentacles.jpg"
+  },
+  {
+    "id": "king-of-pentacles",
+    "name": "King of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": "king",
+    "keywords": [
+      "abundance",
+      "security",
+      "leadership",
+      "discipline",
+      "success"
+    ],
+    "upright": "Mastery of the material world—successful, secure, and generous leadership.",
+    "reversed": "Greed, materialism, or using wealth for power.",
+    "questions": [
+      "How am I using my material resources and success?",
+      "Is my pursuit of security balanced with generosity?"
+    ],
+    "image": "/assets/reflect/cards/king-of-pentacles.jpg"
+  }
+]

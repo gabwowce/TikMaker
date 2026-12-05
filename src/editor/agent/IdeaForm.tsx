@@ -7,7 +7,7 @@ import {
 } from "@mantine/core";
 import { useState } from "react";
 import { ideaFromUser } from "../../agent/run/1-idea";
-import { useStartRun, useTemplates } from "../../api/agent";
+import { useStartRun, useTemplates, useWorkspaces } from "../../api/agent";
 import {
   VISUAL_STYLES,
   type VisualStyleId,
@@ -21,6 +21,9 @@ export function IdeaForm({ projectId }: { projectId: string }) {
   const [motionOnly, setMotionOnly] = useState(false);
   const [generateVoice, setGenerateVoice] = useState(false);
   const [visualStyle, setVisualStyle] = useState<VisualStyleId>("clear");
+  // The channel the video is for; picking one starts the style on its own.
+  const [workspaceId, setWorkspaceId] = useState("dev");
+  const { data: workspaces = [] } = useWorkspaces();
   // "" = let the AI pick (FR-04); a template id = use that one, no AI call.
   const [videoTemplateId, setVideoTemplateId] = useState("");
   const { data: templates = [] } = useTemplates();
@@ -31,7 +34,7 @@ export function IdeaForm({ projectId }: { projectId: string }) {
   // something the server would refuse.
   const input = ideaFromUser.safeParse({
     idea,
-    workspaceId: "dev",
+    workspaceId,
     targetSeconds,
     withFace,
     motionOnly,
@@ -52,6 +55,19 @@ export function IdeaForm({ projectId }: { projectId: string }) {
         value={idea}
         onChange={(event) => setIdea(event.currentTarget.value)}
       />
+      {workspaces.length > 1 ? (
+        <NativeSelect
+          label="Channel"
+          value={workspaceId}
+          onChange={(event) => {
+            const id = event.currentTarget.value;
+            setWorkspaceId(id);
+            const style = workspaces.find((w) => w.id === id)?.visualStyle;
+            if (style) setVisualStyle(style);
+          }}
+          data={workspaces.map((w) => ({ value: w.id, label: w.name }))}
+        />
+      ) : null}
       <NumberInput
         label="Length, seconds"
         min={7}

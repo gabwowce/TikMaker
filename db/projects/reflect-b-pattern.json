@@ -1,0 +1,213 @@
+{
+  "id": "reflect-b-pattern",
+  "title": "B · Why you keep choosing the wrong people",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "workspaceId": "reflect",
+  "storyPlan": {
+    "premise": "Direction B – self-understanding. Not bad luck but a pattern: familiar feels safe, chaos feels like chemistry, calm feels boring. Three cards turn over and they are all the same card (The Devil – attachment). The pattern breaks with one question. Ends on the card's question and Reflect."
+  },
+  "scenes": [
+    {
+      "id": "reflect-b-pattern-1",
+      "type": "code",
+      "plan": {
+        "role": "hook",
+        "purpose": "On screen: Why you keep choosing the wrong people",
+        "visualBrief": "Hook line, three face-down cards"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.2,
+      "motion": {
+        "transition": "cut",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-1.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-2",
+      "type": "code",
+      "plan": {
+        "role": "setup",
+        "purpose": "On screen: It's not bad luck.",
+        "visualBrief": "One line alone"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 2.2,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-2.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-3",
+      "type": "code",
+      "plan": {
+        "role": "reveal",
+        "purpose": "On screen: It's a pattern.",
+        "visualBrief": "Three cards turn – all The Devil"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-3.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-4",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "purpose": "On screen: Familiar feels safe, even when it hurts.",
+        "visualBrief": "Two lines over a faint Devil card"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.4,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-4.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-5",
+      "type": "code",
+      "plan": {
+        "role": "mechanism",
+        "purpose": "On screen: If love once meant earning attention, chaos feels like chemistry.",
+        "visualBrief": "Two lines"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.0,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-5.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-6",
+      "type": "code",
+      "plan": {
+        "role": "escalation",
+        "purpose": "On screen: And calm people feel… boring.",
+        "visualBrief": "Two lines, 'boring' big"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 3.0,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-6.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-7",
+      "type": "code",
+      "plan": {
+        "role": "payoff",
+        "purpose": "On screen: The pattern breaks with one question: Who does this person remind me of?",
+        "visualBrief": "Cream, the question big"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 4.6,
+      "motion": {
+        "transition": "flash",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-7.tsx"
+      }
+    },
+    {
+      "id": "reflect-b-pattern-8",
+      "type": "code",
+      "plan": {
+        "role": "cta",
+        "purpose": "On screen: the devil asks · What am I attached to that isn't serving me? · Reflect",
+        "visualBrief": "The Devil card, its question, Reflect"
+      },
+      "background": "stage",
+      "content": {},
+      "stage": "full",
+      "durationSeconds": 5.0,
+      "motion": {
+        "transition": "dissolve",
+        "entrance": "none"
+      },
+      "code": {
+        "file": "reflect-b-pattern/scene-8.tsx"
+      }
+    }
+  ],
+  "audioClips": [
+    {
+      "id": "sfx-reflect-b-pattern-3-0",
+      "sfxId": "paper-slide",
+      "from": 165,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-b-pattern-3-1",
+      "sfxId": "paper-slide",
+      "from": 180,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-b-pattern-3-2",
+      "sfxId": "paper-slide",
+      "from": 195,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-b-pattern-3-3",
+      "sfxId": "bloom",
+      "from": 210,
+      "volume": 0.35,
+      "lane": 1
+    },
+    {
+      "id": "sfx-reflect-b-pattern-7-0",
+      "sfxId": "bloom",
+      "from": 630,
+      "volume": 0.35,
+      "lane": 1
+    }
+  ],
+  "captions": {
+    "enabled": false
+  }
+}

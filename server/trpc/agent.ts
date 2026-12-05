@@ -46,6 +46,15 @@ export const agentRouter = router({
       oneLine: t.oneLine,
     }));
   }),
+  // The channels the form can make a video for, with their default style.
+  workspaces: procedure.query(async () => {
+    const { knowledge } = await loadKnowledge(KNOWLEDGE_DIR);
+    return knowledge.workspaces.map(({ workspace }) => ({
+      id: workspace.id,
+      name: workspace.name,
+      visualStyle: workspace.visualStyle,
+    }));
+  }),
   // Screen 2: the card shows the agent's pick; the user swaps it for another
   // one from the list. The agent then writes new hooks.
   changeTemplate: procedure

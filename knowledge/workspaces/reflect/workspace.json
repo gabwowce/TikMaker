@@ -1,0 +1,44 @@
+{
+  "id": "reflect",
+  "name": "Reflect – cards as a mirror",
+  "brief": "Short, quiet, text-led videos that lead to Reflect (a tarot app that is not about predicting the future: you draw a Rider–Waite card, sit with the question it asks about you, and notice your patterns). Three directions, tested against each other: A – the breakup ('ask yourself this if you can't stop thinking about him'): honest questions for the night you want to text them; B – understanding yourself ('why you keep choosing the wrong people'): one psychological pattern named plainly; C – the card as a mirror: a card is pulled, turns over, and asks the viewer something about themselves – the most direct road to Reflect. Every video ends on a real card and the question it asks, then the Reflect wordmark.",
+  "audience": "Women 18–34 (US, UK) in or just out of a relationship, who journal, save quotes, watch 'healing' and attachment-style content late at night and like tarot as a tool for thinking rather than fortune telling.",
+  "tone": "Calm, intimate and honest, like a friend who asks the one question you have been avoiding. Second person, short sentences, sentence case. Never mystical promises, never 'the universe is telling you', never predictions, never therapy-speak or diagnoses. Warm, a little poetic, never cheesy.",
+  "direction": "Each video stops the scroll in the first second with a line the viewer feels is about her (the hook is on screen at frame 0), then gives 2–4 short beats that each land one honest thought, and ends on one question she will still be thinking about – so she saves it, sends it to a friend or comments her answer. The card is a mirror, not a messenger: it asks, it does not foretell. Value is the question she takes away; Reflect is where she can draw her own.",
+  "offTopic": [
+    "Predictions, 'what he is thinking about you', 'will he come back', timelines – Reflect never claims to know the future",
+    "Zodiac, manifestation, love spells, 'the universe' messages",
+    "Mental-health advice or diagnoses ('he is a narcissist', 'you have anxious attachment')",
+    "Bashing exes or men in general; revenge and 'glow-up to make him regret it'",
+    "Hard selling: prices, discounts, 'download now' – the video ends on the wordmark, not an ad"
+  ],
+  "language": "en",
+  "visualStyle": "reflect",
+  "screens": [
+    {
+      "name": "Landing page",
+      "shows": "Reflect's landing page on warm ivory: the eyebrow 'Reflect. Ask. Listen.', the serif headline 'A quiet space to understand yourself more clearly.', a fan of Rider–Waite cards, the buttons 'Begin a Ritual' and 'Enter Your Space'."
+    },
+    {
+      "name": "Choose a ritual",
+      "shows": "Four ritual types to pick from: Open Reflection, Decision Clarity, Emotional Release and Daily Symbol, each a calm card with a line under it."
+    },
+    {
+      "name": "Draw",
+      "shows": "A text box for what is on your mind, then face-down cards (midnight backs with a gold crescent moon and star) that turn over one by one in 3D to show the real Rider–Waite cards with their position labels (e.g. Present, Influences, Guidance)."
+    },
+    {
+      "name": "Reading",
+      "shows": "The drawn cards with a grounded interpretation in serif text and the card's reflection questions, then a mood check-in to close the ritual."
+    },
+    {
+      "name": "My Space",
+      "shows": "A private space: past reflections, a journal, a calendar of rituals and a monthly mood overview."
+    }
+  ],
+  "facts": [
+    "Reflect uses the full 78-card Rider–Waite deck; every card has keywords, an upright and a reversed meaning and 2–3 reflection questions – the real list is knowledge/workspaces/reflect/cards.json, the real card pictures /assets/reflect/cards/<id>.jpg. Use a card's own questions, word for word or shortened, never invented ones.",
+    "Reflect's line: 'The cards are mirrors, not messengers.' It is a psychological tool, not a prophecy.",
+    "Reflect videos are made without a voiceover: the text is on screen and the creator adds a trending sound in TikTok. Captions are off; the scene draws its own lines."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "reflect-b-pattern",
+  "folder": "reflect-b-pattern",
+  "title": "B · Why you keep choosing the wrong people",
+  "premise": "Direction B – self-understanding. Not bad luck but a pattern: familiar feels safe, chaos feels like chemistry, calm feels boring. Three cards turn over and they are all the same card (The Devil – attachment). The pattern breaks with one question. Ends on the card's question and Reflect.",
+  "scenes": [
+    {"role": "hook", "seconds": 3.2, "text": "Why you keep choosing the wrong people", "brief": "Hook line, three face-down cards", "sfx": []},
+    {"role": "setup", "seconds": 2.2, "text": "It's not bad luck.", "brief": "One line alone", "transition": "dissolve", "sfx": []},
+    {"role": "reveal", "seconds": 3.4, "text": "It's a pattern.", "brief": "Three cards turn – all The Devil", "transition": "dissolve", "sfx": [[0.1, "paper-slide"], [0.6, "paper-slide"], [1.1, "paper-slide"], [1.6, "bloom"]]},
+    {"role": "mechanism", "seconds": 3.4, "text": "Familiar feels safe, even when it hurts.", "brief": "Two lines over a faint Devil card", "transition": "dissolve", "sfx": []},
+    {"role": "mechanism", "seconds": 4.0, "text": "If love once meant earning attention, chaos feels like chemistry.", "brief": "Two lines", "transition": "dissolve", "sfx": []},
+    {"role": "escalation", "seconds": 3.0, "text": "And calm people feel… boring.", "brief": "Two lines, 'boring' big", "transition": "dissolve", "sfx": []},
+    {"role": "payoff", "seconds": 4.6, "text": "The pattern breaks with one question: Who does this person remind me of?", "brief": "Cream, the question big", "transition": "flash", "sfx": [[1.8, "bloom"]]},
+    {"role": "cta", "seconds": 5.0, "text": "the devil asks · What am I attached to that isn't serving me? · Reflect", "brief": "The Devil card, its question, Reflect", "transition": "dissolve", "sfx": []}
+  ]
+}
