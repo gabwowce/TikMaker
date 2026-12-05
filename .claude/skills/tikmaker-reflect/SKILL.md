@@ -12,7 +12,7 @@ brand kit with its own: **`src/video/brand/reflect.tsx`** (import from
 `../../video/brand/reflect`). Read it – every piece below is in it.
 
 **Look at the example frames first** – they ARE the style:
-`.claude/skills/tikmaker-reflect/references/*.png` (frames of the three test
+`.claude/skills/tikmaker-reflect/references/*.jpg` (frames of the three test
 videos, A breakup, B pattern, C card as a mirror) and their code in
 `src/generated/reflect-a-breakup/`, `reflect-b-pattern/`, `reflect-c-mirror/`.
 Your frames are judged against them.
