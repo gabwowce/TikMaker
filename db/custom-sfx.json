@@ -1349,5 +1349,12 @@
     "file": "vo-reflect-story-waiter-take-mxbpbysu.mp3",
     "src": "/assets/voice/vo-reflect-story-waiter-take-mxbpbysu.mp3",
     "group": "voice"
+  },
+  {
+    "id": "vo-reflect-story-waiter-take-mxbqhfsz",
+    "label": "reflect-story-waiter take",
+    "file": "vo-reflect-story-waiter-take-mxbqhfsz.mp3",
+    "src": "/assets/voice/vo-reflect-story-waiter-take-mxbqhfsz.mp3",
+    "group": "voice"
   }
 ]

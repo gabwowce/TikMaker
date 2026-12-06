@@ -1,46 +1,46 @@
 import { useCurrentFrame } from "remotion";
-import { ease, Moment, onWord, R, useVideoFrame } from "../../video/brand/reflect";
+import { ease, Eyebrow, Moment, onWord, R, SANS } from "../../video/brand/reflect";
 import type { CodeSceneProps } from "../../video/code/types";
-import { Head, LOOP, Slip } from "./shared";
 
-export const description = "The same head; the heart slip starts circling an open gold loop inside it, round and round; 'again, and *again*'.";
+export const description = "'Bluma Zeigarnik · 1927'; two bars rise – 'finished' and 'unfinished'; on 'twice' the unfinished one grows to double; '*twice* as well'.";
+
+function Bar({ x, h, label, lit }: { x: number; h: number; label: string; lit: boolean }) {
+  const base = 1020;
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          left: x - 70,
+          top: base - h,
+          width: 140,
+          height: h,
+          borderRadius: "10px 10px 0 0",
+          border: `3px solid ${lit ? R.goldSoft : "rgba(230,201,148,0.35)"}`,
+          borderBottom: "none",
+          background: lit ? "linear-gradient(180deg, rgba(209,160,79,0.45), rgba(209,160,79,0.08))" : "rgba(230,201,148,0.05)",
+          boxShadow: lit ? "0 0 40px rgba(209,160,79,0.35)" : undefined,
+        }}
+      />
+      <div style={{ position: "absolute", left: x - 150, top: base + 22, width: 300, textAlign: "center", fontFamily: SANS, fontSize: 28, letterSpacing: 5, color: lit ? R.goldSoft : R.textSoft }}>
+        {label}
+      </div>
+    </>
+  );
+}
 
 export default function Scene6(p: CodeSceneProps) {
   const frame = useCurrentFrame();
-  const vf = useVideoFrame();
-  const go = ease(frame, 4, 30);
-  // the angle runs on, slowly gathering speed; it starts at the top
-  const angle = -90 + Math.max(0, frame - 4) * 4.2 * go;
-  const a = (angle * Math.PI) / 180;
-  const x = LOOP.x + LOOP.r * Math.cos(a);
-  const y = LOOP.y + LOOP.r * Math.sin(a);
-  const ring = ease(frame, 2, 20);
-  const c = 2 * Math.PI * LOOP.r;
+  const grow = ease(frame, onWord(p, "experiment", 30), 24);
+  const twice = ease(frame, onWord(p, "twice", 90) - 4, 26);
   return (
-    <Moment
-      p={p}
-      phrase="again, and *again*"
-      on="again"
-      size={104}
-      y={980}
-      keepIn
-      stay={<Head />}
-    >
-      <svg width={1080} height={1000} style={{ position: "absolute", left: 0, top: 0 }}>
-        <circle
-          cx={LOOP.x}
-          cy={LOOP.y}
-          r={LOOP.r}
-          fill="none"
-          stroke={R.gold}
-          strokeOpacity={0.55 * ring}
-          strokeWidth={3}
-          strokeDasharray={`${c * 0.92} ${c}`}
-          transform={`rotate(${angle + 20} ${LOOP.x} ${LOOP.y})`}
-          style={{ filter: "drop-shadow(0 0 10px rgba(230,201,148,0.6))" }}
-        />
-      </svg>
-      <Slip x={x} y={y} width={120} rot={-4 + Math.sin(vf / 9) * 4} icon="heart" no={1} style={{ boxShadow: "0 0 80px rgba(209,160,79,0.6)" }} />
+    <Moment p={p} phrase="*twice* as well" on="twice" size={116} y={1190}>
+      <div style={{ position: "absolute", left: 130, top: 300, width: 770, display: "flex", justifyContent: "center" }}>
+        <Eyebrow text="Bluma Zeigarnik · 1927" at={onWord(p, "bluma", 10)} />
+      </div>
+      <div style={{ position: "absolute", left: 250, top: 1020, width: 530, height: 3, background: "rgba(230,201,148,0.3)" }} />
+      <Bar x={380} h={210 * grow} label="finished" lit={false} />
+      <Bar x={650} h={210 * grow + 210 * twice} label="unfinished" lit />
     </Moment>
   );
 }

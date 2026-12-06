@@ -1,17 +1,17 @@
-import { Moment, QuoteCard, Wordmark } from "../../video/brand/reflect";
+import { useCurrentFrame } from "remotion";
+import { ease, Moment, onWord, useVideoFrame } from "../../video/brand/reflect";
 import type { CodeSceneProps } from "../../video/code/types";
+import { Slip } from "./shared";
 
-export const description = "A real user's words (Laura, 31) – the Reflect wordmark under it.";
+export const description = "Cream: the heart slip, large and still; on 'own' a gold CLOSED stamp lands on it; 'your *own ending*'.";
 
 export default function Scene10(p: CodeSceneProps) {
+  const frame = useCurrentFrame();
+  const vf = useVideoFrame();
+  const stamp = ease(frame, onWord(p, "own", 50) - 2, 10);
   return (
-    <Moment p={p}>
-      <div style={{ position: "absolute", left: 130, top: 330, width: 770 }}>
-        <QuoteCard quote="It's the first tarot app that doesn't feel like it's trying to sell me something mystical." name="Laura, 31" at={2} />
-      </div>
-      <div style={{ position: "absolute", left: 130, top: 1060, width: 770, display: "flex", justifyContent: "center" }}>
-        <Wordmark at={18} size={110} />
-      </div>
+    <Moment p={p} tone="cream" phrase="your *own ending*" on="own" size={116} y={1080}>
+      <Slip x={515} y={600 + Math.sin(vf / 16) * 6} width={280} rot={-3} icon="heart" no={1} stamp={stamp} stampText="CLOSED" />
     </Moment>
   );
 }

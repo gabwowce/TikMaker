@@ -9,7 +9,7 @@ const GLOW = "drop-shadow(0 0 10px rgba(230,201,148,0.45))";
 // The waiter: tray with a steaming cup on the raised hand, a towel on the
 // other arm. His head's centre is at (515, 730), his feet at y 1250.
 export const WAITER = { x: 515, headY: 730 };
-export function Waiter({ opacity = 1 }: { opacity?: number }) {
+export function Waiter({ opacity = 1, blank = 0 }: { opacity?: number; blank?: number }) {
   const vf = useVideoFrame();
   const bob = Math.sin(vf / 22) * 3;
   const steam = (k: number) => 0.35 + 0.35 * Math.sin(vf / 10 + k);
@@ -44,8 +44,17 @@ export function Waiter({ opacity = 1 }: { opacity?: number }) {
       {/* head */}
       <circle cx={200} cy={90} r={72} {...s} fill={R.night} />
       <path d="M130 84 C134 24 266 24 270 84 C238 60 162 60 130 84 Z" fill={R.goldSoft} fillOpacity={0.9} stroke={R.goldSoft} strokeWidth={3} />
-      <path d="M166 100 q 11 -11 22 0 M212 100 q 11 -11 22 0" {...s} strokeWidth={3.5} />
-      <path d="M182 124 q 18 14 36 0" {...s} strokeWidth={3.5} />
+      {/* happy (closed eyes, smile) → blank (dots, flat mouth, a question mark) */}
+      <g opacity={1 - blank}>
+        <path d="M166 100 q 11 -11 22 0 M212 100 q 11 -11 22 0" {...s} strokeWidth={3.5} />
+        <path d="M182 124 q 18 14 36 0" {...s} strokeWidth={3.5} />
+      </g>
+      <g opacity={blank}>
+        <circle cx={177} cy={98} r={6} fill={R.goldSoft} />
+        <circle cx={223} cy={98} r={6} fill={R.goldSoft} />
+        <path d="M186 128 L214 128" {...s} strokeWidth={3.5} />
+        <text x={286} y={30 - blank * 10} fontFamily="Georgia, serif" fontSize={64} fill={R.goldSoft}>?</text>
+      </g>
     </svg>
   );
 }
@@ -205,4 +214,14 @@ export function Head({ draw = 1 }: { draw?: number }) {
       />
     </svg>
   );
+}
+
+// The heart tab circling the loop in scenes 8 and 9 – one motion across the
+// change: the angle is counted from scene 8's first frame on the video clock.
+export const LOOP_FROM = 1152; // scene 8's startFrame (set from the project)
+export function loopAngle(videoFrame: number, from: number) {
+  const f = Math.max(0, videoFrame - from - 4);
+  // gathers speed over the first second, then 4.2° a frame
+  const ramp = Math.min(f, 30);
+  return -90 + (ramp * ramp) / 60 * 4.2 + Math.max(0, f - 30) * 4.2;
 }
