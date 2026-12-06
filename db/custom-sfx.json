@@ -1356,5 +1356,19 @@
     "file": "vo-reflect-story-waiter-take-mxbqhfsz.mp3",
     "src": "/assets/voice/vo-reflect-story-waiter-take-mxbqhfsz.mp3",
     "group": "voice"
+  },
+  {
+    "id": "vo-reflect-story-waiter-take-mxbrgkvx",
+    "label": "reflect-story-waiter take",
+    "file": "vo-reflect-story-waiter-take-mxbrgkvx.mp3",
+    "src": "/assets/voice/vo-reflect-story-waiter-take-mxbrgkvx.mp3",
+    "group": "voice"
+  },
+  {
+    "id": "vo-reflect-story-geese-take-mxbrkepm",
+    "label": "reflect-story-geese take",
+    "file": "vo-reflect-story-geese-take-mxbrkepm.mp3",
+    "src": "/assets/voice/vo-reflect-story-geese-take-mxbrkepm.mp3",
+    "group": "voice"
   }
 ]

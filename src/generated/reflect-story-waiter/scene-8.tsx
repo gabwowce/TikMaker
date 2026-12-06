@@ -1,5 +1,5 @@
 import { useCurrentFrame } from "remotion";
-import { ease, Moment, R, useVideoFrame } from "../../video/brand/reflect";
+import { ease, Moment, R, SANS, useVideoFrame } from "../../video/brand/reflect";
 import type { CodeSceneProps } from "../../video/code/types";
 import { Head, LOOP, Slip, loopAngle } from "./shared";
 
@@ -41,9 +41,14 @@ export function Loop({ angle, closed = 0, ring = 1 }: { angle: number; closed?: 
 export default function Scene8(p: CodeSceneProps) {
   const frame = useCurrentFrame();
   const vf = useVideoFrame();
+  const angle = loopAngle(vf, p.startFrame ?? 0);
+  const laps = Math.floor((angle + 90) / 360) + 1;
   return (
     <Moment p={p} phrase="again, and *again*" on="again" size={104} y={980} keepIn stay={<Head />}>
-      <Loop angle={loopAngle(vf, p.startFrame ?? 0)} ring={ease(frame, 2, 18)} />
+      <Loop angle={angle} ring={ease(frame, 2, 18)} />
+      <div style={{ position: "absolute", left: 700, top: 330, fontFamily: SANS, fontSize: 34, letterSpacing: 4, color: R.goldSoft, opacity: ease(frame, 14, 12) }}>
+        replay ×{laps}
+      </div>
     </Moment>
   );
 }

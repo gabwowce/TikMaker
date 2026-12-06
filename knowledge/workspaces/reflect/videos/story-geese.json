@@ -1,0 +1,988 @@
+{
+  "id": "reflect-story-geese",
+  "folder": "reflect-story-geese",
+  "title": "Why you keep falling for the same wrong person – Lorenz's goslings",
+  "premise": "Psychology story format: hook alone; Konrad Lorenz (Austria, 1930s) – goslings that first see him instead of their mother follow him everywhere, some later court humans (imprinting); Zajonc 1968 – the more often people saw a strange symbol, the more they liked it (mere exposure); so what felt like love early becomes what feels like chemistry; the spark is sometimes recognition; ask 'who does this remind me of?'; CTA – comment 'pattern' for the worksheet.",
+  "speed": 1.1,
+  "scenes": [
+    {
+      "role": "hook",
+      "vo": "Why do you keep falling for the same kind of wrong person?",
+      "brief": "Only the hook phrase",
+      "sfx": [
+        [
+          "^",
+          "reflect-bowl"
+        ]
+      ],
+      "hold": 0.6
+    },
+    {
+      "role": "setup",
+      "vo": "Austria, the nineteen-thirties. A scientist named Konrad Lorenz sits next to a nest of goose eggs.",
+      "brief": "'Austria, 1930s'; a nest of three eggs; a pair of boots walks in and stops beside it"
+    },
+    {
+      "role": "setup",
+      "vo": "The eggs hatch. And the first thing the goslings see is not their mother. It's him.",
+      "brief": "Eggs crack, goslings pop out and turn to the boots; a faint mother goose far away",
+      "sfx": [
+        [
+          "hatch",
+          "reflect-air"
+        ]
+      ]
+    },
+    {
+      "role": "escalation",
+      "vo": "From that moment, they follow him everywhere. In a line. Across the fields. Into the water.",
+      "brief": "The boots walk, the goslings follow in a hopping line; waves on 'water'"
+    },
+    {
+      "role": "reveal",
+      "vo": "Some of them, fully grown, ignored other geese, and courted humans instead.",
+      "brief": "Grown geese; one turns from the other geese to the boots, a heart rises",
+      "sfx": [
+        [
+          "courted",
+          "reflect-bell"
+        ]
+      ]
+    },
+    {
+      "role": "mechanism",
+      "vo": "He called it imprinting. Whatever comes first starts to feel like home.",
+      "brief": "A house outline draws itself around the boots and a goose: 'feels like home'"
+    },
+    {
+      "role": "proof",
+      "vo": "Humans do a version of this. In nineteen sixty-eight, Robert Zajonc showed people strange symbols. The more often they saw one, the more they liked it.",
+      "brief": "A grid of strange symbols; one keeps flashing, a counter rises, a row of hearts fills",
+      "sfx": [
+        [
+          "liked",
+          "reflect-bell"
+        ]
+      ]
+    },
+    {
+      "role": "mechanism",
+      "vo": "So if love once felt unpredictable, unpredictable is what feels like chemistry now.",
+      "brief": "Two lines: calm and wild; the heart goes to the wild one – 'chemistry?'"
+    },
+    {
+      "role": "payoff",
+      "tone": "cream",
+      "vo": "That spark isn't always attraction. Sometimes it's recognition.",
+      "brief": "Cream: a heart outline, and inside it, faintly, the same boots – 'recognition'",
+      "sfx": [
+        [
+          "recognition",
+          "reflect-shimmer"
+        ]
+      ],
+      "hold": 0.3
+    },
+    {
+      "role": "example",
+      "vo": "Next time you feel it, ask yourself one question. Who does this remind me of?",
+      "brief": "A journal page writes 'Who does this remind me of?'"
+    },
+    {
+      "role": "cta",
+      "vo": "I made a worksheet to spot your pattern. Comment pattern, and I'll send it to you.",
+      "brief": "The worksheet; a comment box types 'pattern'; the sheet flies into it",
+      "sfx": [
+        [
+          "comment",
+          "reflect-bell"
+        ]
+      ],
+      "hold": 2
+    }
+  ],
+  "take": {
+    "text": "Why do you keep falling for the same kind of wrong person?\n\nAustria, the nineteen-thirties. A scientist named Konrad Lorenz sits next to a nest of goose eggs.\n\nThe eggs hatch. And the first thing the goslings see is not their mother. It's him.\n\nFrom that moment, they follow him everywhere. In a line. Across the fields. Into the water.\n\nSome of them, fully grown, ignored other geese, and courted humans instead.\n\nHe called it imprinting. Whatever comes first starts to feel like home.\n\nHumans do a version of this. In nineteen sixty-eight, Robert Zajonc showed people strange symbols. The more often they saw one, the more they liked it.\n\nSo if love once felt unpredictable, unpredictable is what feels like chemistry now.\n\nThat spark isn't always attraction. Sometimes it's recognition.\n\nNext time you feel it, ask yourself one question. Who does this remind me of?\n\nI made a worksheet to spot your pattern. Comment pattern, and I'll send it to you.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1.1,
+    "sfxId": "vo-reflect-story-geese-take-mxbrkepm",
+    "parts": [
+      {
+        "start": 0,
+        "end": 3.1985,
+        "words": [
+          {
+            "text": "Why",
+            "start": 0,
+            "end": 0.348
+          },
+          {
+            "text": "do",
+            "start": 0.406,
+            "end": 0.476
+          },
+          {
+            "text": "you",
+            "start": 0.522,
+            "end": 0.592
+          },
+          {
+            "text": "keep",
+            "start": 0.639,
+            "end": 0.801
+          },
+          {
+            "text": "falling",
+            "start": 0.859,
+            "end": 1.207
+          },
+          {
+            "text": "for",
+            "start": 1.265,
+            "end": 1.37
+          },
+          {
+            "text": "the",
+            "start": 1.416,
+            "end": 1.486
+          },
+          {
+            "text": "same",
+            "start": 1.533,
+            "end": 1.753
+          },
+          {
+            "text": "kind",
+            "start": 1.811,
+            "end": 2.032
+          },
+          {
+            "text": "of",
+            "start": 2.09,
+            "end": 2.136
+          },
+          {
+            "text": "wrong",
+            "start": 2.194,
+            "end": 2.438
+          },
+          {
+            "text": "person?",
+            "start": 2.496,
+            "end": 3.088
+          }
+        ]
+      },
+      {
+        "start": 3.1985,
+        "end": 9.183499999999999,
+        "words": [
+          {
+            "text": "Austria,",
+            "start": 3.309,
+            "end": 3.924
+          },
+          {
+            "text": "the",
+            "start": 3.959,
+            "end": 4.04
+          },
+          {
+            "text": "nineteen-thirties.",
+            "start": 4.098,
+            "end": 5.074
+          },
+          {
+            "text": "A",
+            "start": 5.329,
+            "end": 5.399
+          },
+          {
+            "text": "scientist",
+            "start": 5.468,
+            "end": 5.933
+          },
+          {
+            "text": "named",
+            "start": 5.979,
+            "end": 6.188
+          },
+          {
+            "text": "Konrad",
+            "start": 6.246,
+            "end": 6.664
+          },
+          {
+            "text": "Lorenz",
+            "start": 6.722,
+            "end": 7.14
+          },
+          {
+            "text": "sits",
+            "start": 7.245,
+            "end": 7.488
+          },
+          {
+            "text": "next",
+            "start": 7.546,
+            "end": 7.744
+          },
+          {
+            "text": "to",
+            "start": 7.767,
+            "end": 7.825
+          },
+          {
+            "text": "a",
+            "start": 7.895,
+            "end": 7.918
+          },
+          {
+            "text": "nest",
+            "start": 7.976,
+            "end": 8.185
+          },
+          {
+            "text": "of",
+            "start": 8.231,
+            "end": 8.29
+          },
+          {
+            "text": "goose",
+            "start": 8.348,
+            "end": 8.615
+          },
+          {
+            "text": "eggs.",
+            "start": 8.649,
+            "end": 9.091
+          }
+        ]
+      },
+      {
+        "start": 9.183499999999999,
+        "end": 14.437000000000001,
+        "words": [
+          {
+            "text": "The",
+            "start": 9.276,
+            "end": 9.404
+          },
+          {
+            "text": "eggs",
+            "start": 9.474,
+            "end": 9.694
+          },
+          {
+            "text": "hatch.",
+            "start": 9.752,
+            "end": 10.228
+          },
+          {
+            "text": "And",
+            "start": 10.31,
+            "end": 10.461
+          },
+          {
+            "text": "the",
+            "start": 10.507,
+            "end": 10.577
+          },
+          {
+            "text": "first",
+            "start": 10.623,
+            "end": 10.855
+          },
+          {
+            "text": "thing",
+            "start": 10.89,
+            "end": 11.053
+          },
+          {
+            "text": "the",
+            "start": 11.099,
+            "end": 11.169
+          },
+          {
+            "text": "goslings",
+            "start": 11.204,
+            "end": 11.668
+          },
+          {
+            "text": "see",
+            "start": 11.703,
+            "end": 11.97
+          },
+          {
+            "text": "is",
+            "start": 12.028,
+            "end": 12.179
+          },
+          {
+            "text": "not",
+            "start": 12.237,
+            "end": 12.446
+          },
+          {
+            "text": "their",
+            "start": 12.481,
+            "end": 12.69
+          },
+          {
+            "text": "mother.",
+            "start": 12.748,
+            "end": 13.27
+          },
+          {
+            "text": "It's",
+            "start": 13.456,
+            "end": 13.677
+          },
+          {
+            "text": "him.",
+            "start": 13.746,
+            "end": 14.327
+          }
+        ]
+      },
+      {
+        "start": 14.437000000000001,
+        "end": 20.103,
+        "words": [
+          {
+            "text": "From",
+            "start": 14.547,
+            "end": 14.733
+          },
+          {
+            "text": "that",
+            "start": 14.791,
+            "end": 14.954
+          },
+          {
+            "text": "moment,",
+            "start": 15.012,
+            "end": 15.325
+          },
+          {
+            "text": "they",
+            "start": 15.349,
+            "end": 15.476
+          },
+          {
+            "text": "follow",
+            "start": 15.546,
+            "end": 15.825
+          },
+          {
+            "text": "him",
+            "start": 15.883,
+            "end": 15.987
+          },
+          {
+            "text": "everywhere.",
+            "start": 16.045,
+            "end": 16.707
+          },
+          {
+            "text": "In",
+            "start": 16.997,
+            "end": 17.16
+          },
+          {
+            "text": "a",
+            "start": 17.218,
+            "end": 17.241
+          },
+          {
+            "text": "line.",
+            "start": 17.299,
+            "end": 17.775
+          },
+          {
+            "text": "Across",
+            "start": 17.798,
+            "end": 18.147
+          },
+          {
+            "text": "the",
+            "start": 18.181,
+            "end": 18.251
+          },
+          {
+            "text": "fields.",
+            "start": 18.297,
+            "end": 18.797
+          },
+          {
+            "text": "Into",
+            "start": 19.017,
+            "end": 19.238
+          },
+          {
+            "text": "the",
+            "start": 19.296,
+            "end": 19.366
+          },
+          {
+            "text": "water.",
+            "start": 19.424,
+            "end": 19.993
+          }
+        ]
+      },
+      {
+        "start": 20.103,
+        "end": 24.84,
+        "words": [
+          {
+            "text": "Some",
+            "start": 20.213,
+            "end": 20.434
+          },
+          {
+            "text": "of",
+            "start": 20.469,
+            "end": 20.538
+          },
+          {
+            "text": "them,",
+            "start": 20.596,
+            "end": 20.886
+          },
+          {
+            "text": "fully",
+            "start": 20.945,
+            "end": 21.223
+          },
+          {
+            "text": "grown,",
+            "start": 21.27,
+            "end": 21.722
+          },
+          {
+            "text": "ignored",
+            "start": 21.862,
+            "end": 22.291
+          },
+          {
+            "text": "other",
+            "start": 22.349,
+            "end": 22.582
+          },
+          {
+            "text": "geese,",
+            "start": 22.64,
+            "end": 22.976
+          },
+          {
+            "text": "and",
+            "start": 23.011,
+            "end": 23.162
+          },
+          {
+            "text": "courted",
+            "start": 23.232,
+            "end": 23.568
+          },
+          {
+            "text": "humans",
+            "start": 23.615,
+            "end": 24.021
+          },
+          {
+            "text": "instead.",
+            "start": 24.079,
+            "end": 24.695
+          }
+        ]
+      },
+      {
+        "start": 24.84,
+        "end": 29.205,
+        "words": [
+          {
+            "text": "He",
+            "start": 24.985,
+            "end": 25.089
+          },
+          {
+            "text": "called",
+            "start": 25.147,
+            "end": 25.391
+          },
+          {
+            "text": "it",
+            "start": 25.426,
+            "end": 25.507
+          },
+          {
+            "text": "imprinting.",
+            "start": 25.565,
+            "end": 26.413
+          },
+          {
+            "text": "Whatever",
+            "start": 26.703,
+            "end": 27.04
+          },
+          {
+            "text": "comes",
+            "start": 27.098,
+            "end": 27.33
+          },
+          {
+            "text": "first",
+            "start": 27.388,
+            "end": 27.678
+          },
+          {
+            "text": "starts",
+            "start": 27.783,
+            "end": 28.096
+          },
+          {
+            "text": "to",
+            "start": 28.143,
+            "end": 28.201
+          },
+          {
+            "text": "feel",
+            "start": 28.259,
+            "end": 28.444
+          },
+          {
+            "text": "like",
+            "start": 28.479,
+            "end": 28.642
+          },
+          {
+            "text": "home.",
+            "start": 28.677,
+            "end": 29.095
+          }
+        ]
+      },
+      {
+        "start": 29.205,
+        "end": 38.0225,
+        "words": [
+          {
+            "text": "Humans",
+            "start": 29.315,
+            "end": 29.756
+          },
+          {
+            "text": "do",
+            "start": 29.814,
+            "end": 29.919
+          },
+          {
+            "text": "a",
+            "start": 29.977,
+            "end": 30
+          },
+          {
+            "text": "version",
+            "start": 30.047,
+            "end": 30.372
+          },
+          {
+            "text": "of",
+            "start": 30.418,
+            "end": 30.465
+          },
+          {
+            "text": "this.",
+            "start": 30.511,
+            "end": 30.848
+          },
+          {
+            "text": "In",
+            "start": 31.068,
+            "end": 31.254
+          },
+          {
+            "text": "nineteen",
+            "start": 31.312,
+            "end": 31.695
+          },
+          {
+            "text": "sixty-eight,",
+            "start": 31.753,
+            "end": 32.357
+          },
+          {
+            "text": "Robert",
+            "start": 32.427,
+            "end": 32.74
+          },
+          {
+            "text": "Zajonc",
+            "start": 32.798,
+            "end": 33.344
+          },
+          {
+            "text": "showed",
+            "start": 33.402,
+            "end": 33.704
+          },
+          {
+            "text": "people",
+            "start": 33.75,
+            "end": 34.064
+          },
+          {
+            "text": "strange",
+            "start": 34.11,
+            "end": 34.505
+          },
+          {
+            "text": "symbols.",
+            "start": 34.54,
+            "end": 35.12
+          },
+          {
+            "text": "The",
+            "start": 35.306,
+            "end": 35.422
+          },
+          {
+            "text": "more",
+            "start": 35.468,
+            "end": 35.654
+          },
+          {
+            "text": "often",
+            "start": 35.712,
+            "end": 35.968
+          },
+          {
+            "text": "they",
+            "start": 36.002,
+            "end": 36.119
+          },
+          {
+            "text": "saw",
+            "start": 36.177,
+            "end": 36.362
+          },
+          {
+            "text": "one,",
+            "start": 36.432,
+            "end": 36.734
+          },
+          {
+            "text": "the",
+            "start": 36.873,
+            "end": 36.978
+          },
+          {
+            "text": "more",
+            "start": 37.024,
+            "end": 37.163
+          },
+          {
+            "text": "they",
+            "start": 37.198,
+            "end": 37.314
+          },
+          {
+            "text": "liked",
+            "start": 37.372,
+            "end": 37.616
+          },
+          {
+            "text": "it.",
+            "start": 37.674,
+            "end": 37.895
+          }
+        ]
+      },
+      {
+        "start": 38.0225,
+        "end": 43.444,
+        "words": [
+          {
+            "text": "So",
+            "start": 38.15,
+            "end": 38.29
+          },
+          {
+            "text": "if",
+            "start": 38.348,
+            "end": 38.441
+          },
+          {
+            "text": "love",
+            "start": 38.522,
+            "end": 38.8
+          },
+          {
+            "text": "once",
+            "start": 38.859,
+            "end": 39.091
+          },
+          {
+            "text": "felt",
+            "start": 39.137,
+            "end": 39.381
+          },
+          {
+            "text": "unpredictable,",
+            "start": 39.485,
+            "end": 40.46
+          },
+          {
+            "text": "unpredictable",
+            "start": 40.623,
+            "end": 41.412
+          },
+          {
+            "text": "is",
+            "start": 41.47,
+            "end": 41.563
+          },
+          {
+            "text": "what",
+            "start": 41.61,
+            "end": 41.749
+          },
+          {
+            "text": "feels",
+            "start": 41.807,
+            "end": 42.086
+          },
+          {
+            "text": "like",
+            "start": 42.132,
+            "end": 42.318
+          },
+          {
+            "text": "chemistry",
+            "start": 42.353,
+            "end": 42.84
+          },
+          {
+            "text": "now.",
+            "start": 42.898,
+            "end": 43.351
+          }
+        ]
+      },
+      {
+        "start": 43.444,
+        "end": 47.4435,
+        "words": [
+          {
+            "text": "That",
+            "start": 43.537,
+            "end": 43.757
+          },
+          {
+            "text": "spark",
+            "start": 43.816,
+            "end": 44.117
+          },
+          {
+            "text": "isn't",
+            "start": 44.175,
+            "end": 44.419
+          },
+          {
+            "text": "always",
+            "start": 44.477,
+            "end": 44.779
+          },
+          {
+            "text": "attraction.",
+            "start": 44.826,
+            "end": 45.534
+          },
+          {
+            "text": "Sometimes",
+            "start": 45.696,
+            "end": 46.242
+          },
+          {
+            "text": "it's",
+            "start": 46.3,
+            "end": 46.451
+          },
+          {
+            "text": "recognition.",
+            "start": 46.509,
+            "end": 47.298
+          }
+        ]
+      },
+      {
+        "start": 47.4435,
+        "end": 51.942499999999995,
+        "words": [
+          {
+            "text": "Next",
+            "start": 47.589,
+            "end": 47.809
+          },
+          {
+            "text": "time",
+            "start": 47.833,
+            "end": 48.007
+          },
+          {
+            "text": "you",
+            "start": 48.042,
+            "end": 48.123
+          },
+          {
+            "text": "feel",
+            "start": 48.181,
+            "end": 48.378
+          },
+          {
+            "text": "it,",
+            "start": 48.436,
+            "end": 48.552
+          },
+          {
+            "text": "ask",
+            "start": 48.599,
+            "end": 48.819
+          },
+          {
+            "text": "yourself",
+            "start": 48.877,
+            "end": 49.226
+          },
+          {
+            "text": "one",
+            "start": 49.307,
+            "end": 49.47
+          },
+          {
+            "text": "question.",
+            "start": 49.504,
+            "end": 50.166
+          },
+          {
+            "text": "Who",
+            "start": 50.247,
+            "end": 50.422
+          },
+          {
+            "text": "does",
+            "start": 50.468,
+            "end": 50.607
+          },
+          {
+            "text": "this",
+            "start": 50.631,
+            "end": 50.77
+          },
+          {
+            "text": "remind",
+            "start": 50.828,
+            "end": 51.165
+          },
+          {
+            "text": "me",
+            "start": 51.223,
+            "end": 51.327
+          },
+          {
+            "text": "of?",
+            "start": 51.385,
+            "end": 51.768
+          }
+        ]
+      },
+      {
+        "start": 51.942499999999995,
+        "end": 57.21,
+        "words": [
+          {
+            "text": "I",
+            "start": 52.117,
+            "end": 52.175
+          },
+          {
+            "text": "made",
+            "start": 52.256,
+            "end": 52.43
+          },
+          {
+            "text": "a",
+            "start": 52.453,
+            "end": 52.477
+          },
+          {
+            "text": "worksheet",
+            "start": 52.523,
+            "end": 52.964
+          },
+          {
+            "text": "to",
+            "start": 52.999,
+            "end": 53.045
+          },
+          {
+            "text": "spot",
+            "start": 53.103,
+            "end": 53.324
+          },
+          {
+            "text": "your",
+            "start": 53.371,
+            "end": 53.487
+          },
+          {
+            "text": "pattern.",
+            "start": 53.545,
+            "end": 54.137
+          },
+          {
+            "text": "Comment",
+            "start": 54.357,
+            "end": 54.717
+          },
+          {
+            "text": "pattern,",
+            "start": 54.764,
+            "end": 55.251
+          },
+          {
+            "text": "and",
+            "start": 55.286,
+            "end": 55.449
+          },
+          {
+            "text": "I'll",
+            "start": 55.507,
+            "end": 55.658
+          },
+          {
+            "text": "send",
+            "start": 55.692,
+            "end": 55.855
+          },
+          {
+            "text": "it",
+            "start": 55.913,
+            "end": 55.971
+          },
+          {
+            "text": "to",
+            "start": 56.006,
+            "end": 56.064
+          },
+          {
+            "text": "you.",
+            "start": 56.145,
+            "end": 56.61
+          }
+        ]
+      }
+    ]
+  }
+}

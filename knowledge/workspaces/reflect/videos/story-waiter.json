@@ -3,6 +3,7 @@
   "folder": "reflect-story-waiter",
   "title": "Why you can't stop thinking about him – the waiter in Berlin",
   "premise": "Psychology story format (no tarot): hook on its own; the café story (1920s Berlin, a waiter remembers unpaid orders, forgets paid ones); Zeigarnik turns it into an experiment; why it works (the brain keeps a tab open for unfinished things); the turn – Masicampo & Baumeister 2011: the intrusive thoughts stop when people make a plan, not when the task is done; so write your own ending (three lines); CTA – comment 'ending' for the one-page worksheet.",
+  "speed": 1.1,
   "scenes": [
     {
       "role": "hook",
@@ -79,7 +80,7 @@
           "reflect-shimmer"
         ]
       ],
-      "hold": 1.0
+      "hold": 1
     },
     {
       "role": "payoff",
@@ -109,1003 +110,1003 @@
   "take": {
     "text": "Why can't you stop thinking about him? Even months later?\n\nBerlin, the nineteen-twenties. A group of psychology students sit down in a café.\n\nThe waiter takes their whole order. Writes nothing down. Gets every detail right.\n\nThey pay. A few minutes later, one of them asks him: what did we order?\n\nHe has no idea. Once an order was paid, he said, it was simply gone.\n\nOne of the students, Bluma Zeigarnik, turned it into an experiment. Unfinished tasks stayed in memory almost twice as well.\n\nYour brain keeps a tab open for anything unfinished, and it keeps reminding you, so you won't drop it.\n\nA breakup with no real ending is an unpaid order. So your mind replays it. Again, and again.\n\nBut in twenty eleven, researchers found the loop goes quiet before the task is done. The moment you make a plan for it.\n\nSo you don't need his answer. You need your own ending.\n\nWrite three lines. What happened. What I learned. What I'll do next time.\n\nI made a one-page worksheet for this. Comment ending, and I'll send it to you.",
     "voiceId": "EXAVITQu4vr4xnSDxMaL",
-    "speed": 1.06,
-    "sfxId": "vo-reflect-story-waiter-take-mxbqhfsz",
+    "speed": 1.1,
+    "sfxId": "vo-reflect-story-waiter-take-mxbrgkvx",
     "parts": [
       {
         "start": 0,
-        "end": 3.8369999999999997,
+        "end": 3.576,
         "words": [
           {
             "text": "Why",
             "start": 0,
-            "end": 0.453
+            "end": 0.383
           },
           {
             "text": "can't",
-            "start": 0.534,
+            "start": 0.441,
+            "end": 0.662
+          },
+          {
+            "text": "you",
+            "start": 0.708,
             "end": 0.778
           },
           {
-            "text": "you",
-            "start": 0.824,
-            "end": 0.906
-          },
-          {
             "text": "stop",
-            "start": 0.964,
-            "end": 1.231
+            "start": 0.824,
+            "end": 1.045
           },
           {
             "text": "thinking",
-            "start": 1.289,
-            "end": 1.614
+            "start": 1.103,
+            "end": 1.405
           },
           {
             "text": "about",
-            "start": 1.66,
-            "end": 1.916
+            "start": 1.451,
+            "end": 1.695
           },
           {
             "text": "him?",
-            "start": 1.985,
-            "end": 2.368
+            "start": 1.753,
+            "end": 2.101
           },
           {
             "text": "Even",
-            "start": 2.601,
-            "end": 2.844
+            "start": 2.264,
+            "end": 2.531
           },
           {
             "text": "months",
-            "start": 2.902,
-            "end": 3.158
+            "start": 2.601,
+            "end": 2.891
           },
           {
             "text": "later?",
-            "start": 3.216,
-            "end": 3.738
+            "start": 2.961,
+            "end": 3.483
           }
         ]
       },
       {
-        "start": 3.8369999999999997,
-        "end": 9.108,
+        "start": 3.576,
+        "end": 8.266,
         "words": [
           {
             "text": "Berlin,",
-            "start": 3.936,
-            "end": 4.574
+            "start": 3.669,
+            "end": 4.191
           },
           {
             "text": "the",
-            "start": 4.632,
-            "end": 4.748
+            "start": 4.226,
+            "end": 4.307
           },
           {
             "text": "nineteen-twenties.",
-            "start": 4.807,
-            "end": 5.851
+            "start": 4.354,
+            "end": 5.271
           },
           {
             "text": "A",
-            "start": 6.049,
-            "end": 6.13
+            "start": 5.433,
+            "end": 5.503
           },
           {
             "text": "group",
-            "start": 6.211,
-            "end": 6.42
+            "start": 5.561,
+            "end": 5.77
           },
           {
             "text": "of",
-            "start": 6.478,
-            "end": 6.536
+            "start": 5.817,
+            "end": 5.875
           },
           {
             "text": "psychology",
-            "start": 6.594,
-            "end": 7.233
+            "start": 5.921,
+            "end": 6.467
           },
           {
             "text": "students",
-            "start": 7.291,
-            "end": 7.709
+            "start": 6.525,
+            "end": 6.908
           },
           {
             "text": "sit",
-            "start": 7.744,
-            "end": 7.93
+            "start": 6.931,
+            "end": 7.094
           },
           {
             "text": "down",
-            "start": 7.976,
-            "end": 8.173
+            "start": 7.14,
+            "end": 7.326
           },
           {
             "text": "in",
-            "start": 8.22,
-            "end": 8.29
+            "start": 7.372,
+            "end": 7.442
           },
           {
             "text": "a",
-            "start": 8.336,
-            "end": 8.359
+            "start": 7.488,
+            "end": 7.512
           },
           {
             "text": "café.",
-            "start": 8.406,
-            "end": 9.009
+            "start": 7.546,
+            "end": 8.173
           }
         ]
       },
       {
-        "start": 9.108,
-        "end": 13.8045,
+        "start": 8.266,
+        "end": 13.183,
         "words": [
           {
             "text": "The",
-            "start": 9.207,
-            "end": 9.311
+            "start": 8.359,
+            "end": 8.475
           },
           {
             "text": "waiter",
-            "start": 9.358,
-            "end": 9.601
+            "start": 8.533,
+            "end": 8.8
           },
           {
             "text": "takes",
-            "start": 9.648,
-            "end": 9.868
+            "start": 8.858,
+            "end": 9.091
           },
           {
             "text": "their",
-            "start": 9.903,
-            "end": 10.066
+            "start": 9.125,
+            "end": 9.3
           },
           {
             "text": "whole",
-            "start": 10.112,
-            "end": 10.321
+            "start": 9.346,
+            "end": 9.625
           },
           {
             "text": "order.",
-            "start": 10.356,
-            "end": 10.832
+            "start": 9.683,
+            "end": 10.228
           },
           {
             "text": "Writes",
-            "start": 10.879,
-            "end": 11.204
+            "start": 10.333,
+            "end": 10.658
           },
           {
             "text": "nothing",
-            "start": 11.262,
-            "end": 11.529
+            "start": 10.716,
+            "end": 10.983
           },
           {
             "text": "down.",
-            "start": 11.587,
-            "end": 11.97
+            "start": 11.041,
+            "end": 11.459
           },
           {
             "text": "Gets",
-            "start": 12.132,
-            "end": 12.411
+            "start": 11.598,
+            "end": 11.807
           },
           {
             "text": "every",
-            "start": 12.504,
-            "end": 12.794
+            "start": 11.865,
+            "end": 12.144
           },
           {
             "text": "detail",
-            "start": 12.852,
-            "end": 13.224
+            "start": 12.202,
+            "end": 12.574
           },
           {
             "text": "right.",
-            "start": 13.293,
-            "end": 13.735
+            "start": 12.632,
+            "end": 13.073
           }
         ]
       },
       {
-        "start": 13.8045,
-        "end": 18.587,
+        "start": 13.183,
+        "end": 18.0075,
         "words": [
           {
             "text": "They",
-            "start": 13.874,
-            "end": 14.048
+            "start": 13.293,
+            "end": 13.468
           },
           {
             "text": "pay.",
-            "start": 14.106,
-            "end": 14.559
+            "start": 13.526,
+            "end": 13.979
           },
           {
             "text": "A",
-            "start": 14.919,
-            "end": 15
+            "start": 14.141,
+            "end": 14.199
           },
           {
             "text": "few",
-            "start": 15.081,
-            "end": 15.22
+            "start": 14.269,
+            "end": 14.408
           },
           {
             "text": "minutes",
-            "start": 15.267,
-            "end": 15.557
+            "start": 14.455,
+            "end": 14.733
           },
           {
             "text": "later,",
-            "start": 15.604,
-            "end": 15.952
+            "start": 14.792,
+            "end": 15.209
           },
           {
             "text": "one",
-            "start": 15.998,
-            "end": 16.161
+            "start": 15.372,
+            "end": 15.535
           },
           {
             "text": "of",
-            "start": 16.184,
-            "end": 16.231
+            "start": 15.569,
+            "end": 15.627
           },
           {
             "text": "them",
-            "start": 16.277,
-            "end": 16.393
+            "start": 15.674,
+            "end": 15.802
           },
           {
             "text": "asks",
-            "start": 16.463,
-            "end": 16.765
+            "start": 15.86,
+            "end": 16.127
           },
           {
             "text": "him:",
-            "start": 16.811,
-            "end": 17.09
+            "start": 16.173,
+            "end": 16.521
           },
           {
             "text": "what",
-            "start": 17.322,
-            "end": 17.508
+            "start": 16.928,
+            "end": 17.137
           },
           {
             "text": "did",
-            "start": 17.542,
-            "end": 17.647
+            "start": 17.183,
+            "end": 17.299
           },
           {
             "text": "we",
-            "start": 17.682,
-            "end": 17.775
+            "start": 17.346,
+            "end": 17.439
           },
           {
             "text": "order?",
-            "start": 17.844,
-            "end": 18.436
+            "start": 17.497,
+            "end": 17.926
           }
         ]
       },
       {
-        "start": 18.587,
-        "end": 23.1675,
+        "start": 18.0075,
+        "end": 22.657,
         "words": [
           {
             "text": "He",
-            "start": 18.738,
-            "end": 18.831
+            "start": 18.089,
+            "end": 18.193
           },
           {
             "text": "has",
-            "start": 18.878,
-            "end": 18.994
+            "start": 18.251,
+            "end": 18.391
           },
           {
             "text": "no",
-            "start": 19.052,
-            "end": 19.145
+            "start": 18.449,
+            "end": 18.542
           },
           {
             "text": "idea.",
-            "start": 19.214,
-            "end": 19.69
+            "start": 18.6,
+            "end": 19.134
           },
           {
             "text": "Once",
-            "start": 19.922,
-            "end": 20.178
+            "start": 19.424,
+            "end": 19.679
           },
           {
             "text": "an",
-            "start": 20.213,
-            "end": 20.271
+            "start": 19.714,
+            "end": 19.784
           },
           {
             "text": "order",
-            "start": 20.317,
-            "end": 20.538
+            "start": 19.819,
+            "end": 20.016
           },
           {
             "text": "was",
-            "start": 20.596,
-            "end": 20.712
+            "start": 20.062,
+            "end": 20.167
           },
           {
             "text": "paid,",
-            "start": 20.782,
-            "end": 21.095
+            "start": 20.225,
+            "end": 20.538
           },
           {
             "text": "he",
-            "start": 21.142,
-            "end": 21.223
+            "start": 20.573,
+            "end": 20.643
           },
           {
             "text": "said,",
-            "start": 21.292,
-            "end": 21.664
+            "start": 20.701,
+            "end": 21.061
           },
           {
             "text": "it",
-            "start": 21.827,
-            "end": 21.943
+            "start": 21.247,
+            "end": 21.374
           },
           {
             "text": "was",
-            "start": 21.989,
-            "end": 22.082
+            "start": 21.421,
+            "end": 21.549
           },
           {
             "text": "simply",
-            "start": 22.117,
-            "end": 22.407
+            "start": 21.607,
+            "end": 21.955
           },
           {
             "text": "gone.",
-            "start": 22.453,
-            "end": 22.988
+            "start": 22.025,
+            "end": 22.512
           }
         ]
       },
       {
-        "start": 23.1675,
-        "end": 31.381,
+        "start": 22.657,
+        "end": 30.174500000000002,
         "words": [
           {
             "text": "One",
-            "start": 23.347,
-            "end": 23.51
+            "start": 22.802,
+            "end": 22.965
           },
           {
             "text": "of",
-            "start": 23.533,
-            "end": 23.58
+            "start": 22.988,
+            "end": 23.046
           },
           {
             "text": "the",
-            "start": 23.626,
-            "end": 23.696
+            "start": 23.093,
+            "end": 23.162
           },
           {
             "text": "students,",
-            "start": 23.742,
-            "end": 24.334
+            "start": 23.209,
+            "end": 23.731
           },
           {
             "text": "Bluma",
-            "start": 24.416,
-            "end": 24.775
+            "start": 23.801,
+            "end": 24.126
           },
           {
             "text": "Zeigarnik,",
-            "start": 24.845,
-            "end": 25.577
+            "start": 24.172,
+            "end": 24.846
           },
           {
             "text": "turned",
-            "start": 25.716,
-            "end": 26.018
+            "start": 25.032,
+            "end": 25.322
           },
           {
             "text": "it",
-            "start": 26.053,
-            "end": 26.111
+            "start": 25.357,
+            "end": 25.426
           },
           {
             "text": "into",
-            "start": 26.157,
-            "end": 26.331
+            "start": 25.473,
+            "end": 25.647
           },
           {
             "text": "an",
-            "start": 26.424,
-            "end": 26.47
+            "start": 25.728,
+            "end": 25.786
           },
           {
             "text": "experiment.",
-            "start": 26.517,
-            "end": 27.295
+            "start": 25.821,
+            "end": 26.529
           },
           {
             "text": "Unfinished",
-            "start": 27.597,
-            "end": 28.2
+            "start": 26.785,
+            "end": 27.33
           },
           {
             "text": "tasks",
-            "start": 28.235,
-            "end": 28.781
+            "start": 27.365,
+            "end": 27.841
           },
           {
             "text": "stayed",
-            "start": 28.885,
-            "end": 29.175
+            "start": 27.957,
+            "end": 28.224
           },
           {
             "text": "in",
-            "start": 29.21,
-            "end": 29.268
+            "start": 28.259,
+            "end": 28.317
           },
           {
             "text": "memory",
-            "start": 29.326,
-            "end": 29.663
+            "start": 28.375,
+            "end": 28.712
           },
           {
             "text": "almost",
-            "start": 29.732,
-            "end": 30.139
+            "start": 28.77,
+            "end": 29.118
           },
           {
             "text": "twice",
-            "start": 30.22,
-            "end": 30.592
+            "start": 29.164,
+            "end": 29.466
           },
           {
             "text": "as",
-            "start": 30.626,
-            "end": 30.708
+            "start": 29.501,
+            "end": 29.582
           },
           {
             "text": "well.",
-            "start": 30.766,
-            "end": 31.23
+            "start": 29.64,
+            "end": 30.047
           }
         ]
       },
       {
-        "start": 31.381,
-        "end": 37.5985,
+        "start": 30.174500000000002,
+        "end": 35.916,
         "words": [
           {
             "text": "Your",
-            "start": 31.532,
-            "end": 31.741
+            "start": 30.302,
+            "end": 30.465
           },
           {
             "text": "brain",
-            "start": 31.799,
-            "end": 32.101
+            "start": 30.511,
+            "end": 30.732
           },
           {
             "text": "keeps",
-            "start": 32.171,
-            "end": 32.426
+            "start": 30.79,
+            "end": 31.034
           },
           {
             "text": "a",
-            "start": 32.461,
-            "end": 32.496
+            "start": 31.08,
+            "end": 31.103
           },
           {
             "text": "tab",
-            "start": 32.554,
-            "end": 32.809
+            "start": 31.161,
+            "end": 31.452
           },
           {
             "text": "open",
-            "start": 32.89,
-            "end": 33.169
+            "start": 31.521,
+            "end": 31.812
           },
           {
             "text": "for",
-            "start": 33.227,
-            "end": 33.343
+            "start": 31.87,
+            "end": 31.997
           },
           {
             "text": "anything",
-            "start": 33.424,
-            "end": 33.842
+            "start": 32.067,
+            "end": 32.45
           },
           {
             "text": "unfinished,",
-            "start": 33.912,
-            "end": 34.585
+            "start": 32.52,
+            "end": 33.17
           },
           {
             "text": "and",
-            "start": 34.783,
-            "end": 34.934
+            "start": 33.356,
+            "end": 33.495
           },
           {
             "text": "it",
-            "start": 34.992,
-            "end": 35.038
+            "start": 33.553,
+            "end": 33.599
           },
           {
             "text": "keeps",
-            "start": 35.085,
-            "end": 35.305
+            "start": 33.646,
+            "end": 33.866
           },
           {
             "text": "reminding",
-            "start": 35.363,
-            "end": 35.863
+            "start": 33.913,
+            "end": 34.366
           },
           {
             "text": "you,",
-            "start": 35.932,
-            "end": 36.13
+            "start": 34.424,
+            "end": 34.61
           },
           {
             "text": "so",
-            "start": 36.164,
-            "end": 36.385
+            "start": 34.644,
+            "end": 34.784
           },
           {
             "text": "you",
-            "start": 36.466,
-            "end": 36.548
+            "start": 34.842,
+            "end": 34.923
           },
           {
             "text": "won't",
-            "start": 36.606,
-            "end": 36.826
+            "start": 34.981,
+            "end": 35.19
           },
           {
             "text": "drop",
-            "start": 36.873,
-            "end": 37.151
+            "start": 35.236,
+            "end": 35.469
           },
           {
             "text": "it.",
-            "start": 37.221,
-            "end": 37.465
+            "start": 35.538,
+            "end": 35.771
           }
         ]
       },
       {
-        "start": 37.5985,
-        "end": 44.825,
+        "start": 35.916,
+        "end": 42.6435,
         "words": [
           {
             "text": "A",
-            "start": 37.732,
-            "end": 37.813
+            "start": 36.061,
+            "end": 36.13
           },
           {
             "text": "breakup",
-            "start": 37.883,
-            "end": 38.289
+            "start": 36.188,
+            "end": 36.583
           },
           {
             "text": "with",
-            "start": 38.347,
-            "end": 38.498
+            "start": 36.641,
+            "end": 36.792
           },
           {
             "text": "no",
-            "start": 38.579,
-            "end": 38.753
+            "start": 36.85,
+            "end": 37.013
           },
           {
             "text": "real",
-            "start": 38.858,
-            "end": 39.102
+            "start": 37.094,
+            "end": 37.326
           },
           {
             "text": "ending",
-            "start": 39.171,
-            "end": 39.578
+            "start": 37.384,
+            "end": 37.721
           },
           {
             "text": "is",
-            "start": 39.682,
-            "end": 39.833
+            "start": 37.825,
+            "end": 37.953
           },
           {
             "text": "an",
-            "start": 39.88,
-            "end": 39.938
+            "start": 38,
+            "end": 38.069
           },
           {
             "text": "unpaid",
-            "start": 40.007,
-            "end": 40.46
+            "start": 38.151,
+            "end": 38.627
           },
           {
             "text": "order.",
-            "start": 40.518,
-            "end": 41.087
+            "start": 38.685,
+            "end": 39.23
           },
           {
             "text": "So",
-            "start": 41.319,
-            "end": 41.459
+            "start": 39.451,
+            "end": 39.579
           },
           {
             "text": "your",
-            "start": 41.517,
-            "end": 41.633
+            "start": 39.637,
+            "end": 39.764
           },
           {
             "text": "mind",
-            "start": 41.691,
-            "end": 41.969
+            "start": 39.811,
+            "end": 40.066
           },
           {
             "text": "replays",
-            "start": 42.109,
-            "end": 42.654
+            "start": 40.147,
+            "end": 40.577
           },
           {
             "text": "it.",
-            "start": 42.724,
-            "end": 43.014
+            "start": 40.635,
+            "end": 40.856
           },
           {
             "text": "Again,",
-            "start": 43.177,
-            "end": 43.723
+            "start": 41.111,
+            "end": 41.645
           },
           {
             "text": "and",
-            "start": 43.862,
-            "end": 44.048
+            "start": 41.668,
+            "end": 41.912
           },
           {
             "text": "again.",
-            "start": 44.106,
-            "end": 44.616
+            "start": 41.97,
+            "end": 42.469
           }
         ]
       },
       {
-        "start": 44.825,
-        "end": 52.058499999999995,
+        "start": 42.6435,
+        "end": 49.383,
         "words": [
           {
             "text": "But",
-            "start": 45.034,
-            "end": 45.185
+            "start": 42.818,
+            "end": 42.98
           },
           {
             "text": "in",
-            "start": 45.232,
-            "end": 45.301
+            "start": 43.027,
+            "end": 43.096
           },
           {
             "text": "twenty",
-            "start": 45.348,
-            "end": 45.673
+            "start": 43.154,
+            "end": 43.445
           },
           {
             "text": "eleven,",
-            "start": 45.754,
-            "end": 46.323
+            "start": 43.503,
+            "end": 44.013
           },
           {
             "text": "researchers",
-            "start": 46.59,
-            "end": 47.159
+            "start": 44.118,
+            "end": 44.629
           },
           {
             "text": "found",
-            "start": 47.217,
-            "end": 47.414
+            "start": 44.675,
+            "end": 44.873
           },
           {
             "text": "the",
-            "start": 47.449,
-            "end": 47.519
+            "start": 44.907,
+            "end": 44.977
           },
           {
             "text": "loop",
-            "start": 47.577,
-            "end": 47.797
+            "start": 45.024,
+            "end": 45.209
           },
           {
             "text": "goes",
-            "start": 47.879,
-            "end": 48.123
+            "start": 45.267,
+            "end": 45.476
           },
           {
             "text": "quiet",
-            "start": 48.192,
-            "end": 48.645
+            "start": 45.534,
+            "end": 45.976
           },
           {
             "text": "before",
-            "start": 48.703,
-            "end": 48.958
+            "start": 46.034,
+            "end": 46.312
           },
           {
             "text": "the",
-            "start": 48.993,
-            "end": 49.063
+            "start": 46.347,
+            "end": 46.417
           },
           {
             "text": "task",
-            "start": 49.109,
-            "end": 49.388
+            "start": 46.452,
+            "end": 46.707
           },
           {
             "text": "is",
-            "start": 49.446,
-            "end": 49.539
+            "start": 46.765,
+            "end": 46.87
           },
           {
             "text": "done.",
-            "start": 49.597,
-            "end": 50.027
+            "start": 46.928,
+            "end": 47.369
           },
           {
             "text": "The",
-            "start": 50.259,
-            "end": 50.375
+            "start": 47.589,
+            "end": 47.717
           },
           {
             "text": "moment",
-            "start": 50.433,
-            "end": 50.7
+            "start": 47.775,
+            "end": 48.054
           },
           {
             "text": "you",
-            "start": 50.746,
-            "end": 50.828
+            "start": 48.1,
+            "end": 48.181
           },
           {
             "text": "make",
-            "start": 50.909,
-            "end": 51.083
+            "start": 48.239,
+            "end": 48.39
           },
           {
             "text": "a",
-            "start": 51.118,
-            "end": 51.141
+            "start": 48.425,
+            "end": 48.448
           },
           {
             "text": "plan",
-            "start": 51.188,
-            "end": 51.455
+            "start": 48.483,
+            "end": 48.739
           },
           {
             "text": "for",
-            "start": 51.524,
-            "end": 51.687
+            "start": 48.797,
+            "end": 48.959
           },
           {
             "text": "it.",
-            "start": 51.768,
-            "end": 52.012
+            "start": 49.017,
+            "end": 49.273
           }
         ]
       },
       {
-        "start": 52.058499999999995,
-        "end": 54.983999999999995,
+        "start": 49.383,
+        "end": 52.477000000000004,
         "words": [
           {
             "text": "So",
-            "start": 52.105,
-            "end": 52.244
+            "start": 49.493,
+            "end": 49.633
           },
           {
             "text": "you",
-            "start": 52.314,
-            "end": 52.383
+            "start": 49.691,
+            "end": 49.76
           },
           {
             "text": "don't",
-            "start": 52.43,
-            "end": 52.581
+            "start": 49.807,
+            "end": 49.946
           },
           {
             "text": "need",
-            "start": 52.616,
-            "end": 52.778
+            "start": 49.981,
+            "end": 50.144
           },
           {
             "text": "his",
-            "start": 52.813,
-            "end": 52.917
+            "start": 50.167,
+            "end": 50.26
           },
           {
             "text": "answer.",
-            "start": 52.976,
-            "end": 53.44
+            "start": 50.318,
+            "end": 50.724
           },
           {
             "text": "You",
-            "start": 53.637,
-            "end": 53.765
+            "start": 50.782,
+            "end": 50.898
           },
           {
             "text": "need",
-            "start": 53.823,
-            "end": 53.974
+            "start": 50.968,
+            "end": 51.165
           },
           {
             "text": "your",
-            "start": 54.009,
-            "end": 54.136
+            "start": 51.212,
+            "end": 51.339
           },
           {
             "text": "own",
-            "start": 54.195,
-            "end": 54.322
+            "start": 51.397,
+            "end": 51.606
           },
           {
             "text": "ending.",
-            "start": 54.38,
-            "end": 54.903
+            "start": 51.711,
+            "end": 52.303
           }
         ]
       },
       {
-        "start": 54.983999999999995,
-        "end": 60.052499999999995,
+        "start": 52.477000000000004,
+        "end": 57.1845,
         "words": [
           {
             "text": "Write",
-            "start": 55.065,
-            "end": 55.356
+            "start": 52.651,
+            "end": 52.942
           },
           {
             "text": "three",
-            "start": 55.39,
-            "end": 55.669
+            "start": 52.988,
+            "end": 53.255
           },
           {
             "text": "lines.",
-            "start": 55.727,
-            "end": 56.261
+            "start": 53.313,
+            "end": 53.766
           },
           {
             "text": "What",
-            "start": 56.366,
-            "end": 56.563
+            "start": 53.952,
+            "end": 54.126
           },
           {
             "text": "happened.",
-            "start": 56.633,
-            "end": 57.236
+            "start": 54.184,
+            "end": 54.706
           },
           {
             "text": "What",
-            "start": 57.399,
-            "end": 57.596
+            "start": 54.869,
+            "end": 55.043
           },
           {
             "text": "I",
-            "start": 57.654,
-            "end": 57.689
+            "start": 55.101,
+            "end": 55.124
           },
           {
             "text": "learned.",
-            "start": 57.794,
-            "end": 58.328
+            "start": 55.229,
+            "end": 55.681
           },
           {
             "text": "What",
-            "start": 58.467,
-            "end": 58.653
+            "start": 55.867,
+            "end": 56.041
           },
           {
             "text": "I'll",
-            "start": 58.7,
-            "end": 58.85
+            "start": 56.076,
+            "end": 56.203
           },
           {
             "text": "do",
-            "start": 58.897,
-            "end": 59.036
+            "start": 56.25,
+            "end": 56.343
           },
           {
             "text": "next",
-            "start": 59.141,
-            "end": 59.431
+            "start": 56.412,
+            "end": 56.621
           },
           {
             "text": "time.",
-            "start": 59.466,
-            "end": 59.919
+            "start": 56.656,
+            "end": 57.074
           }
         ]
       },
       {
-        "start": 60.052499999999995,
-        "end": 65.42999999999999,
+        "start": 57.1845,
+        "end": 61.9,
         "words": [
           {
             "text": "I",
-            "start": 60.186,
-            "end": 60.232
+            "start": 57.295,
+            "end": 57.353
           },
           {
             "text": "made",
-            "start": 60.337,
-            "end": 60.522
+            "start": 57.434,
+            "end": 57.597
           },
           {
             "text": "a",
-            "start": 60.557,
-            "end": 60.592
+            "start": 57.62,
+            "end": 57.643
           },
           {
             "text": "one-page",
-            "start": 60.696,
-            "end": 61.207
+            "start": 57.713,
+            "end": 58.166
           },
           {
             "text": "worksheet",
-            "start": 61.242,
-            "end": 61.66
+            "start": 58.2,
+            "end": 58.607
           },
           {
             "text": "for",
-            "start": 61.707,
-            "end": 61.799
+            "start": 58.653,
+            "end": 58.758
           },
           {
             "text": "this.",
-            "start": 61.846,
-            "end": 62.264
+            "start": 58.792,
+            "end": 59.164
           },
           {
             "text": "Comment",
-            "start": 62.496,
-            "end": 62.914
+            "start": 59.35,
+            "end": 59.71
           },
           {
             "text": "ending,",
-            "start": 62.972,
-            "end": 63.367
+            "start": 59.768,
+            "end": 60.104
           },
           {
             "text": "and",
-            "start": 63.402,
-            "end": 63.587
+            "start": 60.139,
+            "end": 60.255
           },
           {
             "text": "I'll",
-            "start": 63.657,
-            "end": 63.831
+            "start": 60.302,
+            "end": 60.418
           },
           {
             "text": "send",
-            "start": 63.889,
-            "end": 64.075
+            "start": 60.453,
+            "end": 60.604
           },
           {
             "text": "it",
-            "start": 64.121,
-            "end": 64.203
+            "start": 60.65,
+            "end": 60.72
           },
           {
             "text": "to",
-            "start": 64.237,
-            "end": 64.296
+            "start": 60.755,
+            "end": 60.824
           },
           {
             "text": "you.",
-            "start": 64.388,
-            "end": 64.83
+            "start": 60.894,
+            "end": 61.3
           }
         ]
       }

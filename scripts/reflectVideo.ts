@@ -52,6 +52,7 @@ type Spec = {
   title: string;
   premise: string;
   voiceId?: string;
+  speed?: number; // the voice's speed (default 1.06)
   scenes: SpecScene[];
   take?: { text: string; voiceId: string; speed: number; sfxId: string; parts: Part[] };
 };
@@ -62,7 +63,7 @@ if (!specPath) {
   process.exit(1);
 }
 const spec = JSON.parse(fs.readFileSync(specPath, "utf-8")) as Spec;
-const voice = { ...VOICE, ...(spec.voiceId ? { voiceId: spec.voiceId } : {}) };
+const voice = { ...VOICE, ...(spec.voiceId ? { voiceId: spec.voiceId } : {}), ...(spec.speed ? { speed: spec.speed } : {}) };
 const lines = spec.scenes.map((s) => s.vo);
 const text = lines.join("\n\n");
 

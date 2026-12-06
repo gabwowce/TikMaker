@@ -9,7 +9,7 @@ const GLOW = "drop-shadow(0 0 10px rgba(230,201,148,0.45))";
 // The waiter: tray with a steaming cup on the raised hand, a towel on the
 // other arm. His head's centre is at (515, 730), his feet at y 1250.
 export const WAITER = { x: 515, headY: 730 };
-export function Waiter({ opacity = 1, blank = 0 }: { opacity?: number; blank?: number }) {
+export function Waiter({ opacity = 1, blank = 0, dx = 0 }: { opacity?: number; blank?: number; dx?: number }) {
   const vf = useVideoFrame();
   const bob = Math.sin(vf / 22) * 3;
   const steam = (k: number) => 0.35 + 0.35 * Math.sin(vf / 10 + k);
@@ -19,7 +19,7 @@ export function Waiter({ opacity = 1, blank = 0 }: { opacity?: number; blank?: n
       width={440}
       height={640}
       viewBox="0 0 440 640"
-      style={{ position: "absolute", left: WAITER.x - 200, top: WAITER.headY - 90 + bob, opacity, filter: GLOW, overflow: "visible" }}
+      style={{ position: "absolute", left: WAITER.x - 200 + dx, top: WAITER.headY - 90 + bob - Math.abs(Math.sin(dx / 40)) * 10, opacity, filter: GLOW, overflow: "visible" }}
     >
       {/* legs */}
       <path d="M172 428 L166 582 M228 428 L234 582" {...s} />
@@ -218,10 +218,86 @@ export function Head({ draw = 1 }: { draw?: number }) {
 
 // The heart tab circling the loop in scenes 8 and 9 – one motion across the
 // change: the angle is counted from scene 8's first frame on the video clock.
-export const LOOP_FROM = 1152; // scene 8's startFrame (set from the project)
+export const LOOP_FROM = 1101; // scene 8's startFrame (set from the project)
 export function loopAngle(videoFrame: number, from: number) {
   const f = Math.max(0, videoFrame - from - 4);
   // gathers speed over the first second, then 4.2° a frame
   const ramp = Math.min(f, 30);
   return -90 + (ramp * ramp) / 60 * 4.2 + Math.max(0, f - 30) * 4.2;
+}
+
+const line = { fill: "none", stroke: R.goldSoft, strokeWidth: 4, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+
+// The students' table, left of the waiter: three round heads behind a café
+// table. `show` brings them in one by one, `coins` 0–1 drops three coins.
+export function Cafe({ show = 1, coins = 0, look = 0 }: { show?: number; coins?: number; look?: number }) {
+  const heads = [
+    { x: 175, y: 1040 },
+    { x: 265, y: 1015 },
+    { x: 355, y: 1040 },
+  ];
+  return (
+    <svg width={1080} height={1400} style={{ position: "absolute", left: 0, top: 0, filter: GLOW, overflow: "visible" }}>
+      {heads.map((h, i) => {
+        const t = Math.max(0, Math.min(1, show * 3 - i));
+        return (
+          <g key={i} opacity={t} transform={`translate(0 ${(1 - t) * 20})`}>
+            <path d={`M${h.x - 40} ${h.y + 130} C${h.x - 40} ${h.y + 60} ${h.x + 40} ${h.y + 60} ${h.x + 40} ${h.y + 130}`} {...line} fill={R.night} />
+            <circle cx={h.x} cy={h.y} r={34} {...line} fill={R.night} />
+            <circle cx={h.x - 10 + look * 8} cy={h.y - 2} r={3.5} fill={R.goldSoft} />
+            <circle cx={h.x + 10 + look * 8} cy={h.y - 2} r={3.5} fill={R.goldSoft} />
+          </g>
+        );
+      })}
+      <g opacity={Math.min(1, show * 2)}>
+        <ellipse cx={265} cy={1150} rx={160} ry={22} {...line} fill={R.night} />
+        <path d="M265 1172 L265 1290 M215 1295 L315 1295" {...line} />
+        <path d="M200 1140 L204 1122 L224 1122 L228 1140 M300 1140 L304 1118 L326 1118 L330 1140" {...line} strokeWidth={3} />
+      </g>
+      {[0, 1, 2].map((i) => {
+        const t = Math.max(0, Math.min(1, coins * 3 - i));
+        const y = 1000 + t * 142;
+        return t > 0 ? (
+          <ellipse key={i} cx={240 + i * 26} cy={Math.min(y, 1142 - i * 4)} rx={14} ry={t >= 1 ? 5 : 14} fill={R.gold} stroke={R.goldSoft} strokeWidth={2} />
+        ) : null;
+      })}
+    </svg>
+  );
+}
+
+// A small notepad, crossed out on `cross` 0–1 – "writes nothing down".
+export function Notepad({ x, y, show = 1, cross = 0 }: { x: number; y: number; show?: number; cross?: number }) {
+  return (
+    <svg width={140} height={160} style={{ position: "absolute", left: x - 70, top: y - 80, opacity: show, transform: `scale(${0.8 + 0.2 * show})`, filter: GLOW, overflow: "visible" }}>
+      <rect x={20} y={20} width={100} height={124} rx={8} {...line} fill={R.night} />
+      <path d="M40 56 L100 56 M40 80 L100 80 M40 104 L80 104" {...line} strokeWidth={3} opacity={0.6} />
+      <path d={`M10 10 L${10 + 120 * cross} ${10 + 140 * cross}`} stroke={R.gold} strokeWidth={7} strokeLinecap="round" />
+      <path d={`M130 10 L${130 - 120 * cross} ${10 + 140 * cross}`} stroke={R.gold} strokeWidth={7} strokeLinecap="round" opacity={cross > 0 ? 1 : 0} />
+    </svg>
+  );
+}
+
+// A gold tick that draws itself.
+export function Tick({ x, y, t, size = 40 }: { x: number; y: number; t: number; size?: number }) {
+  return t > 0 ? (
+    <svg width={size * 2} height={size * 2} viewBox="0 0 80 80" style={{ position: "absolute", left: x - size, top: y - size, overflow: "visible", filter: "drop-shadow(0 0 8px rgba(209,160,79,0.8))" }}>
+      <circle cx={40} cy={40} r={34} fill={R.gold} opacity={t} />
+      <path d="M24 41 L35 52 L57 29" fill="none" stroke={R.night} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${t} 1`} />
+    </svg>
+  ) : null;
+}
+
+// A heartbeat-like line: `wild` 1 = jagged, 0 = calm and flat.
+export function Pulse({ y, wild, show = 1, phase = 0 }: { y: number; wild: number; show?: number; phase?: number }) {
+  const pts: string[] = [];
+  for (let i = 0; i <= 120; i++) {
+    const x = 160 + i * 6;
+    const a = Math.sin(i * 0.9 + phase) * 0.6 + Math.sin(i * 2.3 + phase * 1.7) * 0.4;
+    pts.push(`${x},${y + a * 60 * wild * Math.sin((i / 120) * Math.PI)}`);
+  }
+  return (
+    <svg width={1080} height={300} style={{ position: "absolute", left: 0, top: 0, opacity: show, overflow: "visible", filter: GLOW }}>
+      <polyline points={pts.join(" ")} fill="none" stroke={R.goldSoft} strokeWidth={4} strokeLinejoin="round" />
+    </svg>
+  );
 }

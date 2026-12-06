@@ -15,12 +15,14 @@ export default function Scene12(p: CodeSceneProps) {
   const typed = word.slice(0, Math.max(0, Math.min(word.length, Math.floor((frame - typeAt) / 3))));
   const caret = Math.floor(vf / 15) % 2 === 0;
   const pulse = 0.5 + 0.5 * Math.sin(vf / 10);
+  // on "send" the worksheet flies down into the comment box, as a DM
+  const send = ease(frame, onWord(p, "send", typeAt + 40), 22);
   return (
     <Moment p={p} phrase="comment *“ending”*" on="comment" size={112} y={1200}>
       <div style={{ position: "absolute", left: 130, top: 270, width: 770, display: "flex", justifyContent: "center" }}>
         <Eyebrow text="free · one-page worksheet" at={2} />
       </div>
-      <Slip x={515} y={560 + Math.sin(vf / 16) * 6} width={240} rot={-3} icon="heart" no={1} show={sheet} stamp={sheet} stampText="MY ENDING" />
+      <Slip x={515 + send * 200} y={560 + Math.sin(vf / 16) * 6 + send * 365} width={240 - send * 190} rot={-3 + send * 20} icon="heart" no={1} show={sheet * (1 - ease(frame, onWord(p, "send", typeAt + 40) + 16, 8))} stamp={sheet} stampText="MY ENDING" />
       <div
         style={{
           position: "absolute",
