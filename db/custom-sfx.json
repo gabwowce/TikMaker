@@ -1342,5 +1342,12 @@
     "file": "vo-reflect-c-mirror-v2-take-mxa596c1.mp3",
     "src": "/assets/voice/vo-reflect-c-mirror-v2-take-mxa596c1.mp3",
     "group": "voice"
+  },
+  {
+    "id": "vo-reflect-story-waiter-take-mxbpbysu",
+    "label": "reflect-story-waiter take",
+    "file": "vo-reflect-story-waiter-take-mxbpbysu.mp3",
+    "src": "/assets/voice/vo-reflect-story-waiter-take-mxbpbysu.mp3",
+    "group": "voice"
   }
 ]

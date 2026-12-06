@@ -1,0 +1,821 @@
+{
+  "id": "reflect-story-waiter",
+  "folder": "reflect-story-waiter",
+  "title": "Why you can't stop thinking about him – the waiter in Berlin (Zeigarnik effect)",
+  "premise": "Story format: a true story carries the insight. 1920s Berlin – a waiter remembers every unpaid order and forgets it the moment it is paid; Bluma Zeigarnik tests it (unfinished tasks are remembered about twice as well). A relationship that ended without an ending is an unpaid order – the mind keeps it open. You can close it yourself: write the ending. Six of Swords, a real user's words, Reflect. Every beat drawn in thin gold lines so it reads without sound.",
+  "scenes": [
+    {
+      "role": "hook",
+      "vo": "You can't stop thinking about him. A waiter in Berlin explained why, a hundred years ago.",
+      "brief": "Hook phrase on frame 0 over a line-drawn waiter with a tray",
+      "sfx": [
+        [
+          "^",
+          "reflect-bowl"
+        ]
+      ]
+    },
+    {
+      "role": "setup",
+      "vo": "He remembered every order in the café, without writing anything down.",
+      "brief": "The waiter; order slips pop up around his head one by one",
+      "sfx": [
+        [
+          "every",
+          "reflect-bell"
+        ]
+      ]
+    },
+    {
+      "role": "setup",
+      "vo": "But the moment a table paid, the order was gone from his head. Completely.",
+      "brief": "One slip is stamped PAID and dissolves into dust; then the others",
+      "sfx": [
+        [
+          "paid",
+          "reflect-air"
+        ]
+      ]
+    },
+    {
+      "role": "proof",
+      "vo": "A young psychologist, Bluma Zeigarnik, tested it. We remember unfinished things almost twice as well.",
+      "brief": "Two bars: finished vs unfinished, the unfinished grows to twice the height",
+      "sfx": [
+        [
+          "twice",
+          "reflect-bell"
+        ]
+      ]
+    },
+    {
+      "role": "bridge",
+      "vo": "Now look at him. No real ending. No answer. An order that was never paid.",
+      "brief": "A single slip with a small heart on it, UNPAID, glowing inside a head outline"
+    },
+    {
+      "role": "mechanism",
+      "vo": "So your mind keeps it open, and plays it again, and again.",
+      "brief": "The slip circles round an open gold loop, over and over"
+    },
+    {
+      "role": "payoff",
+      "tone": "cream",
+      "vo": "You don't need him to close it. You can pay the bill yourself.",
+      "brief": "Cream: the slip gets a gold seal – 'pay the bill yourself'",
+      "sfx": [
+        [
+          "yourself",
+          "reflect-shimmer"
+        ]
+      ],
+      "hold": 0.3
+    },
+    {
+      "role": "example",
+      "vo": "Tonight, write the ending he never gave you. Then sign it.",
+      "brief": "A journal page writes 'The ending:' and a signature line"
+    },
+    {
+      "role": "reveal",
+      "vo": "In Reflect, this is the Six of Swords. It asks: what am I ready to leave behind?",
+      "brief": "Six of Swords turns over, its question",
+      "sfx": [
+        [
+          "six",
+          "reflect-card"
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "vo": "Pull your own card on Reflect.",
+      "brief": "A real user's quote and the Reflect wordmark",
+      "sfx": [
+        [
+          "pull",
+          "reflect-bowl"
+        ]
+      ],
+      "hold": 2.2
+    }
+  ],
+  "take": {
+    "text": "You can't stop thinking about him. A waiter in Berlin explained why, a hundred years ago.\n\nHe remembered every order in the café, without writing anything down.\n\nBut the moment a table paid, the order was gone from his head. Completely.\n\nA young psychologist, Bluma Zeigarnik, tested it. We remember unfinished things almost twice as well.\n\nNow look at him. No real ending. No answer. An order that was never paid.\n\nSo your mind keeps it open, and plays it again, and again.\n\nYou don't need him to close it. You can pay the bill yourself.\n\nTonight, write the ending he never gave you. Then sign it.\n\nIn Reflect, this is the Six of Swords. It asks: what am I ready to leave behind?\n\nPull your own card on Reflect.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1.06,
+    "sfxId": "vo-reflect-story-waiter-take-mxbpbysu",
+    "parts": [
+      {
+        "start": 0,
+        "end": 5.7875,
+        "words": [
+          {
+            "text": "You",
+            "start": 0,
+            "end": 0.151
+          },
+          {
+            "text": "can't",
+            "start": 0.197,
+            "end": 0.441
+          },
+          {
+            "text": "stop",
+            "start": 0.488,
+            "end": 0.743
+          },
+          {
+            "text": "thinking",
+            "start": 0.813,
+            "end": 1.115
+          },
+          {
+            "text": "about",
+            "start": 1.149,
+            "end": 1.393
+          },
+          {
+            "text": "him.",
+            "start": 1.451,
+            "end": 1.776
+          },
+          {
+            "text": "A",
+            "start": 2.009,
+            "end": 2.113
+          },
+          {
+            "text": "waiter",
+            "start": 2.218,
+            "end": 2.566
+          },
+          {
+            "text": "in",
+            "start": 2.647,
+            "end": 2.752
+          },
+          {
+            "text": "Berlin",
+            "start": 2.821,
+            "end": 3.251
+          },
+          {
+            "text": "explained",
+            "start": 3.344,
+            "end": 3.843
+          },
+          {
+            "text": "why,",
+            "start": 3.889,
+            "end": 4.354
+          },
+          {
+            "text": "a",
+            "start": 4.389,
+            "end": 4.458
+          },
+          {
+            "text": "hundred",
+            "start": 4.563,
+            "end": 4.899
+          },
+          {
+            "text": "years",
+            "start": 4.946,
+            "end": 5.178
+          },
+          {
+            "text": "ago.",
+            "start": 5.213,
+            "end": 5.654
+          }
+        ]
+      },
+      {
+        "start": 5.7875,
+        "end": 9.6305,
+        "words": [
+          {
+            "text": "He",
+            "start": 5.921,
+            "end": 6.026
+          },
+          {
+            "text": "remembered",
+            "start": 6.107,
+            "end": 6.502
+          },
+          {
+            "text": "every",
+            "start": 6.571,
+            "end": 6.885
+          },
+          {
+            "text": "order",
+            "start": 6.966,
+            "end": 7.256
+          },
+          {
+            "text": "in",
+            "start": 7.314,
+            "end": 7.372
+          },
+          {
+            "text": "the",
+            "start": 7.419,
+            "end": 7.488
+          },
+          {
+            "text": "café,",
+            "start": 7.523,
+            "end": 7.895
+          },
+          {
+            "text": "without",
+            "start": 7.93,
+            "end": 8.243
+          },
+          {
+            "text": "writing",
+            "start": 8.29,
+            "end": 8.58
+          },
+          {
+            "text": "anything",
+            "start": 8.626,
+            "end": 8.928
+          },
+          {
+            "text": "down.",
+            "start": 8.986,
+            "end": 9.497
+          }
+        ]
+      },
+      {
+        "start": 9.6305,
+        "end": 14.977,
+        "words": [
+          {
+            "text": "But",
+            "start": 9.764,
+            "end": 9.927
+          },
+          {
+            "text": "the",
+            "start": 9.961,
+            "end": 10.031
+          },
+          {
+            "text": "moment",
+            "start": 10.101,
+            "end": 10.414
+          },
+          {
+            "text": "a",
+            "start": 10.461,
+            "end": 10.484
+          },
+          {
+            "text": "table",
+            "start": 10.542,
+            "end": 10.844
+          },
+          {
+            "text": "paid,",
+            "start": 10.879,
+            "end": 11.297
+          },
+          {
+            "text": "the",
+            "start": 11.459,
+            "end": 11.587
+          },
+          {
+            "text": "order",
+            "start": 11.68,
+            "end": 12.005
+          },
+          {
+            "text": "was",
+            "start": 12.109,
+            "end": 12.272
+          },
+          {
+            "text": "gone",
+            "start": 12.365,
+            "end": 12.655
+          },
+          {
+            "text": "from",
+            "start": 12.701,
+            "end": 12.864
+          },
+          {
+            "text": "his",
+            "start": 12.922,
+            "end": 13.05
+          },
+          {
+            "text": "head.",
+            "start": 13.108,
+            "end": 13.572
+          },
+          {
+            "text": "Completely.",
+            "start": 13.874,
+            "end": 14.826
+          }
+        ]
+      },
+      {
+        "start": 14.977,
+        "end": 22.140500000000003,
+        "words": [
+          {
+            "text": "A",
+            "start": 15.128,
+            "end": 15.198
+          },
+          {
+            "text": "young",
+            "start": 15.291,
+            "end": 15.488
+          },
+          {
+            "text": "psychologist,",
+            "start": 15.546,
+            "end": 16.487
+          },
+          {
+            "text": "Bluma",
+            "start": 16.556,
+            "end": 16.963
+          },
+          {
+            "text": "Zeigarnik,",
+            "start": 17.032,
+            "end": 17.74
+          },
+          {
+            "text": "tested",
+            "start": 17.775,
+            "end": 18.205
+          },
+          {
+            "text": "it.",
+            "start": 18.263,
+            "end": 18.518
+          },
+          {
+            "text": "We",
+            "start": 18.751,
+            "end": 18.89
+          },
+          {
+            "text": "remember",
+            "start": 18.971,
+            "end": 19.389
+          },
+          {
+            "text": "unfinished",
+            "start": 19.494,
+            "end": 20.121
+          },
+          {
+            "text": "things",
+            "start": 20.167,
+            "end": 20.48
+          },
+          {
+            "text": "almost",
+            "start": 20.527,
+            "end": 20.887
+          },
+          {
+            "text": "twice",
+            "start": 20.956,
+            "end": 21.409
+          },
+          {
+            "text": "as",
+            "start": 21.444,
+            "end": 21.537
+          },
+          {
+            "text": "well.",
+            "start": 21.595,
+            "end": 22.071
+          }
+        ]
+      },
+      {
+        "start": 22.140500000000003,
+        "end": 27.771500000000003,
+        "words": [
+          {
+            "text": "Now",
+            "start": 22.21,
+            "end": 22.373
+          },
+          {
+            "text": "look",
+            "start": 22.443,
+            "end": 22.605
+          },
+          {
+            "text": "at",
+            "start": 22.64,
+            "end": 22.698
+          },
+          {
+            "text": "him.",
+            "start": 22.733,
+            "end": 23.011
+          },
+          {
+            "text": "No",
+            "start": 23.371,
+            "end": 23.545
+          },
+          {
+            "text": "real",
+            "start": 23.638,
+            "end": 23.847
+          },
+          {
+            "text": "ending.",
+            "start": 23.905,
+            "end": 24.347
+          },
+          {
+            "text": "No",
+            "start": 24.648,
+            "end": 24.834
+          },
+          {
+            "text": "answer.",
+            "start": 24.927,
+            "end": 25.484
+          },
+          {
+            "text": "An",
+            "start": 25.844,
+            "end": 25.995
+          },
+          {
+            "text": "order",
+            "start": 26.065,
+            "end": 26.355
+          },
+          {
+            "text": "that",
+            "start": 26.425,
+            "end": 26.552
+          },
+          {
+            "text": "was",
+            "start": 26.61,
+            "end": 26.75
+          },
+          {
+            "text": "never",
+            "start": 26.889,
+            "end": 27.156
+          },
+          {
+            "text": "paid.",
+            "start": 27.226,
+            "end": 27.655
+          }
+        ]
+      },
+      {
+        "start": 27.771500000000003,
+        "end": 31.4055,
+        "words": [
+          {
+            "text": "So",
+            "start": 27.888,
+            "end": 28.131
+          },
+          {
+            "text": "your",
+            "start": 28.201,
+            "end": 28.352
+          },
+          {
+            "text": "mind",
+            "start": 28.41,
+            "end": 28.677
+          },
+          {
+            "text": "keeps",
+            "start": 28.758,
+            "end": 28.991
+          },
+          {
+            "text": "it",
+            "start": 29.025,
+            "end": 29.095
+          },
+          {
+            "text": "open,",
+            "start": 29.13,
+            "end": 29.443
+          },
+          {
+            "text": "and",
+            "start": 29.478,
+            "end": 29.617
+          },
+          {
+            "text": "plays",
+            "start": 29.699,
+            "end": 29.977
+          },
+          {
+            "text": "it",
+            "start": 30.024,
+            "end": 30.082
+          },
+          {
+            "text": "again,",
+            "start": 30.117,
+            "end": 30.57
+          },
+          {
+            "text": "and",
+            "start": 30.604,
+            "end": 30.802
+          },
+          {
+            "text": "again.",
+            "start": 30.86,
+            "end": 31.289
+          }
+        ]
+      },
+      {
+        "start": 31.4055,
+        "end": 34.691,
+        "words": [
+          {
+            "text": "You",
+            "start": 31.522,
+            "end": 31.649
+          },
+          {
+            "text": "don't",
+            "start": 31.696,
+            "end": 31.847
+          },
+          {
+            "text": "need",
+            "start": 31.882,
+            "end": 32.056
+          },
+          {
+            "text": "him",
+            "start": 32.114,
+            "end": 32.218
+          },
+          {
+            "text": "to",
+            "start": 32.265,
+            "end": 32.311
+          },
+          {
+            "text": "close",
+            "start": 32.358,
+            "end": 32.648
+          },
+          {
+            "text": "it.",
+            "start": 32.694,
+            "end": 32.88
+          },
+          {
+            "text": "You",
+            "start": 32.985,
+            "end": 33.101
+          },
+          {
+            "text": "can",
+            "start": 33.147,
+            "end": 33.252
+          },
+          {
+            "text": "pay",
+            "start": 33.298,
+            "end": 33.472
+          },
+          {
+            "text": "the",
+            "start": 33.53,
+            "end": 33.6
+          },
+          {
+            "text": "bill",
+            "start": 33.635,
+            "end": 33.809
+          },
+          {
+            "text": "yourself.",
+            "start": 33.879,
+            "end": 34.61
+          }
+        ]
+      },
+      {
+        "start": 34.691,
+        "end": 38.841499999999996,
+        "words": [
+          {
+            "text": "Tonight,",
+            "start": 34.772,
+            "end": 35.307
+          },
+          {
+            "text": "write",
+            "start": 35.376,
+            "end": 35.666
+          },
+          {
+            "text": "the",
+            "start": 35.701,
+            "end": 35.783
+          },
+          {
+            "text": "ending",
+            "start": 35.864,
+            "end": 36.154
+          },
+          {
+            "text": "he",
+            "start": 36.235,
+            "end": 36.305
+          },
+          {
+            "text": "never",
+            "start": 36.409,
+            "end": 36.642
+          },
+          {
+            "text": "gave",
+            "start": 36.711,
+            "end": 36.932
+          },
+          {
+            "text": "you.",
+            "start": 36.978,
+            "end": 37.28
+          },
+          {
+            "text": "Then",
+            "start": 37.512,
+            "end": 37.826
+          },
+          {
+            "text": "sign",
+            "start": 38.023,
+            "end": 38.348
+          },
+          {
+            "text": "it.",
+            "start": 38.406,
+            "end": 38.708
+          }
+        ]
+      },
+      {
+        "start": 38.841499999999996,
+        "end": 44.8445,
+        "words": [
+          {
+            "text": "In",
+            "start": 38.975,
+            "end": 39.126
+          },
+          {
+            "text": "Reflect,",
+            "start": 39.196,
+            "end": 39.788
+          },
+          {
+            "text": "this",
+            "start": 39.927,
+            "end": 40.252
+          },
+          {
+            "text": "is",
+            "start": 40.357,
+            "end": 40.508
+          },
+          {
+            "text": "the",
+            "start": 40.577,
+            "end": 40.647
+          },
+          {
+            "text": "Six",
+            "start": 40.717,
+            "end": 40.937
+          },
+          {
+            "text": "of",
+            "start": 41.007,
+            "end": 41.065
+          },
+          {
+            "text": "Swords.",
+            "start": 41.112,
+            "end": 41.715
+          },
+          {
+            "text": "It",
+            "start": 41.947,
+            "end": 42.11
+          },
+          {
+            "text": "asks:",
+            "start": 42.18,
+            "end": 42.772
+          },
+          {
+            "text": "what",
+            "start": 42.969,
+            "end": 43.155
+          },
+          {
+            "text": "am",
+            "start": 43.178,
+            "end": 43.259
+          },
+          {
+            "text": "I",
+            "start": 43.317,
+            "end": 43.352
+          },
+          {
+            "text": "ready",
+            "start": 43.445,
+            "end": 43.677
+          },
+          {
+            "text": "to",
+            "start": 43.724,
+            "end": 43.793
+          },
+          {
+            "text": "leave",
+            "start": 43.863,
+            "end": 44.049
+          },
+          {
+            "text": "behind?",
+            "start": 44.084,
+            "end": 44.711
+          }
+        ]
+      },
+      {
+        "start": 44.8445,
+        "end": 47.876000000000005,
+        "words": [
+          {
+            "text": "Pull",
+            "start": 44.978,
+            "end": 45.256
+          },
+          {
+            "text": "your",
+            "start": 45.338,
+            "end": 45.488
+          },
+          {
+            "text": "own",
+            "start": 45.547,
+            "end": 45.767
+          },
+          {
+            "text": "card",
+            "start": 45.848,
+            "end": 46.197
+          },
+          {
+            "text": "on",
+            "start": 46.278,
+            "end": 46.429
+          },
+          {
+            "text": "Reflect.",
+            "start": 46.51,
+            "end": 47.276
+          }
+        ]
+      }
+    ]
+  }
+}
