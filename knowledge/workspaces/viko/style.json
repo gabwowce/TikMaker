@@ -1,0 +1,9 @@
+{
+  "backgrounds": ["solid-dark", "soft-grid", "dot-grid"],
+  "surface": "#0B2A4A",
+  "textPrimary": "#FFFFFF",
+  "textSecondary": "#B9CCE0",
+  "accent": "#00B260",
+  "headlineFont": "clashBold",
+  "bodyFont": "clash"
+}

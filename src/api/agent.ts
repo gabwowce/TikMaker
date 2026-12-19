@@ -90,6 +90,11 @@ export function useTemplates() {
     trpc.agent.templates.queryOptions(undefined, { staleTime: Infinity }),
   );
 }
+export function useWorkspaces() {
+  return useQuery(
+    trpc.agent.workspaces.queryOptions(undefined, { staleTime: Infinity }),
+  );
+}
 // Swaps the run's template, then asks for the run again so the card shows it
 // at once (a run waiting for the user is no longer polled).
 export function useChangeTemplate() {

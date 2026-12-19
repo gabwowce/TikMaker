@@ -1,0 +1,22 @@
+{
+  "id": "viko",
+  "name": "Vilniaus kolegija – Faculty of Electronics and Informatics",
+  "brief": "Short videos that invite future students to study at Vilniaus kolegija (VIKO), Faculty of Electronics and Informatics (EIF) in Vilnius: what you study, what you can build and become, and why it is worth applying. Real campus photos and the real VIKO logo, shown on screen rather than told.",
+  "audience": "Future students choosing where to study IT and engineering: school graduates and people changing careers, including international applicants. Not technical yet – curious about what studying IT really looks like.",
+  "tone": "Friendly, confident and concrete: real buildings, real projects, real study programmes. Inspiring, never pushy; no invented numbers or promises.",
+  "direction": "Each video gives one clear reason to study at VIKO EIF – a study programme, what students build, what careers it leads to – and ends with an invitation to apply. Show the real campus and the real VIKO identity so the viewer can picture studying there.",
+  "offTopic": [
+    "Anything that criticises other schools or compares them by name",
+    "Numbers, rankings or prices that are not given as facts"
+  ],
+  "language": "en",
+  "facts": [
+    "Vilniaus kolegija (VIKO) is a higher education institution in Vilnius, Lithuania; the Faculty of Electronics and Informatics (EIF) is at J. Jasinskio g. 15, 01111 Vilnius; contact info@eif.viko.lt.",
+    "EIF professional bachelor study programmes: Software Engineering (Programų sistemos), Information Systems and Security (Informacijos sistemos ir sauga), Computer Engineering (Kompiuterių inžinerija) and Electronics Engineering (Elektronikos inžinerija); short-cycle studies: Software Testing (Programinės įrangos testavimas).",
+    "Example of what a student builds: a Software Engineering (Programų sistemos) student built, as her final project, an AI agent that turns one video idea into a short video – the agent this video is made with.",
+    "Where to apply and read more: www.viko.lt (study programmes) and eif.viko.lt.",
+    "VIKO brand colours – use them in every scene instead of the style's orange accent: green #00B260, blue #005BAA, light blue #00C2F3; the logo gradient runs green → light blue → blue.",
+    "VIKO logo (use the real file, never draw it): asset(\"/assets/viko/viko-logo.png\") – the 'Vik O' mark with the words VILNIAUS KOLEGIJA, blue on a transparent background; best on a light card or a light scene. Small round emblem: asset(\"/assets/viko/viko-emblem.jpg\") (white background).",
+    "Real campus photos to use (never draw a building): asset(\"/assets/viko/building-front.jpg\") – the faculty's classical front with columns and trees; asset(\"/assets/viko/buildings.png\") – two VIKO buildings side by side with the college name on the walls; asset(\"/assets/viko/eif-programs-page.png\") – the faculty website page listing the study programmes."
+  ]
+}
