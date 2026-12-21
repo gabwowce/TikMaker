@@ -7,7 +7,7 @@ import {
 } from "@mantine/core";
 import { useState } from "react";
 import { ideaFromUser } from "../../agent/run/1-idea";
-import { useStartRun, useTemplates } from "../../api/agent";
+import { useStartRun, useTemplates, useWorkspaces } from "../../api/agent";
 import {
   VISUAL_STYLES,
   type VisualStyleId,
@@ -16,6 +16,10 @@ import {
 // has a default (ideaFromUser), so the form stays one box and a button.
 export function IdeaForm({ projectId }: { projectId: string }) {
   const [idea, setIdea] = useState("");
+  // Which channel the video is for (knowledge/workspaces/<id>/): its audience,
+  // direction and facts – e.g. "dev" (TikMaker) or "viko" (the college).
+  const [workspaceId, setWorkspaceId] = useState("dev");
+  const { data: workspaces = [] } = useWorkspaces();
   const [targetSeconds, setTargetSeconds] = useState(40);
   const [withFace, setWithFace] = useState(false);
   const [motionOnly, setMotionOnly] = useState(false);
@@ -31,7 +35,7 @@ export function IdeaForm({ projectId }: { projectId: string }) {
   // something the server would refuse.
   const input = ideaFromUser.safeParse({
     idea,
-    workspaceId: "dev",
+    workspaceId,
     targetSeconds,
     withFace,
     motionOnly,
@@ -43,6 +47,14 @@ export function IdeaForm({ projectId }: { projectId: string }) {
 
   return (
     <div className="flex flex-col gap-3">
+      {workspaces.length > 1 && (
+        <NativeSelect
+          label="Channel"
+          value={workspaceId}
+          onChange={(event) => setWorkspaceId(event.currentTarget.value)}
+          data={workspaces.map((w) => ({ value: w.id, label: w.name }))}
+        />
+      )}
       <Textarea
         label="Video idea"
         description="One problem the video solves, 20–2000 characters"
